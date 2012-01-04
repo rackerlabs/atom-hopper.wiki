@@ -7,8 +7,11 @@ Based on the Atom Publishing Protocol, RFC 5023: [http://bitworking.org/projects
 The Atom Protocol uses the response status codes defined in HTTP to indicate the success or failure of an operation. Consult the HTTP specification [RFC2616|http://tools.ietf.org/html/rfc2616] for detailed definitions of each status code. Implementers are asked to note that according to the HTTP specification, HTTP 4xx and 5xx response entities SHOULD include a human-readable explanation of the error.
 
 The following codes may be returned by Atom Hopper:
-|| Code Category || Code || Code Description || Example Request/Response Contents || Tested || Notes ||
-| Successful | 200 | OK | _Request:_ GET to Collection URI. _Response:_ 200 + Atom Feed Document | Passed | |
+<table>
+<th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request/Response Contents</th><th>Tested</th><th>Notes</th>
+<td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Collection URI. _Response:_ 200 + Atom Feed Document</td><td> Passed</td><td> </td>
+</table>
+
 | Successful | 200 | OK | _Request:_ GET to Member URI. _Response:_ 200 + Member Representation | Passed | |
 | Successful | 201 | Created | _Request:_ POST to Collection URI with Member Representation. _Response:_ Location: Member Entry URI | | |
 | Successful | 204 | No Content | | | Valid response, but only for DELETE. \\ |
