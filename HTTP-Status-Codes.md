@@ -8,8 +8,8 @@ The Atom Protocol uses the response status codes defined in HTTP to indicate the
 
 The following codes may be returned by Atom Hopper:
 <table>
-<th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request/Response Contents</th><th>Tested</th><th>Notes</th>
-<td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Collection URI. _Response:_ 200 + Atom Feed Document</td><td> Passed</td><td> </td>
+<tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request/Response Contents</th><th>Tested</th><th>Notes</th></tr>
+<tr><td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Collection URI. _Response:_ 200 + Atom Feed Document</td><td> Passed</td><td> </td></tr>
 </table>
 
 | Successful | 200 | OK | _Request:_ GET to Member URI. _Response:_ 200 + Member Representation | Passed | |
