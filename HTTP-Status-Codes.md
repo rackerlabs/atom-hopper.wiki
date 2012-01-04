@@ -10,16 +10,15 @@ The following codes may be returned by Atom Hopper:
 <table>
 <tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request/Response Contents</th><th>Tested</th><th>Notes</th></tr>
 <tr><td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Collection URI. _Response:_ 200 + Atom Feed Document</td><td> Passed</td><td> </td></tr>
+<tr><td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Member URI. _Response:_ 200 + Member Representation </td><td>Passed </td><td> </td>
+<tr><td>Successful</td><td>201</td><td>Created</td><td>_Request:_ POST to Collection URI with Member Representation. _Response:_ Location: Member Entry URI</td><td> </td><td> </td></tr>
+<tr><td>Successful</td><td>204</td><td>No Content</td><td> </td><td> </td><td>Valid response, but only for DELETE. </td></tr>
+<tr><td>Redirection</td><td>304</td><td>Not Modified</td><td> </td><td> </td><td>Valid response.&nbsp; We don't do PUT, so not sure here.  </td></tr>
+<tr><td>Client Error</td><td>405</td><td>Method Not Allowed</td><td> </td><td> </td><td>Valid response.&nbsp; A PUT or DELETE trigger possibly.  </td></tr>
+<tr><td>Client Error</td><td>422</td><td> </td><td>Typically this error occurs when malformed ATOM XML is passed to Atom Hopper  </td></tr>Passed</td><td>Valid response, but should be a 422.  Syntax errors in body may trigger this. </td></tr>
+<tr><td>Server Error</td><td>500</td><td>Internal Server Error</td><td>_Request:_ POST while database is offline.</td><td>Passed</td><td>This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. </td></tr>
+
 </table>
-
-| Successful | 200 | OK | _Request:_ GET to Member URI. _Response:_ 200 + Member Representation | Passed | |
-| Successful | 201 | Created | _Request:_ POST to Collection URI with Member Representation. _Response:_ Location: Member Entry URI | | |
-| Successful | 204 | No Content | | | Valid response, but only for DELETE. \\ |
-| Redirection | 304 | Not Modified | | | Valid response.&nbsp; We don't do PUT, so not sure here. \\ |
-| Client Error | 405 | Method Not Allowed | | | Valid response.&nbsp; A PUT or DELETE trigger possibly. \\ |
-| Client Error | 422 |  | Typically this error occurs when malformed ATOM XML is passed to Atom Hopper \\ | Passed| Valid response, but should be a 422.&nbsp; Syntax errors in body may trigger this. \\ |
-| Server Error | 500 | Internal Server Error | _Request:_ POST while database is offline.  | Passed |This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. |
-
 
 *What's returned for a PUT to Member URI with Member Representation?* AH doesn't support PUT, so return 405 or 501?
 *What's returned for a DELETE to Member URI?* AH doesn't support DELETE, so return 405 or 501?
