@@ -8,7 +8,7 @@ The Atom Protocol uses the response status codes defined in HTTP to indicate the
 
 The following codes may be returned by Atom Hopper:
 <table>
-<tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request/Response Contents</th><th>Tested</th><th>Notes</th></tr>
+<tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request/Response Contents</th><th>Test ID</th><th>Notes</th></tr>
 <tr><td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Collection URI. _Response:_ 200 + Atom Feed Document</td><td> Passed</td><td> </td></tr>
 <tr><td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Member URI. _Response:_ 200 + Member Representation </td><td>Passed </td><td> </td>
 <tr><td>Successful</td><td>201</td><td>Created</td><td>_Request:_ POST to Collection URI with Member Representation. _Response:_ Location: Member Entry URI</td><td> </td><td> </td></tr>
@@ -24,42 +24,43 @@ The following codes may be returned by Atom Hopper:
 *What's returned for a DELETE to Member URI?* AH doesn't support DELETE, so return 405 or 501?
 
 The following codes will never be returned by Atom Hopper:
-|| Code Category || Code || Code Description || Notes ||
-| Informational | 100 | Continue | |
-| Informational | 101 | Switching Protocols | |
-| Successful | 202 | Accepted | |
-| Successful | 203 | Non-Authoritative Information | |
-| Successful | 205 | Reset Content | |
-| Successful | 206 | Partial Content | |
-| Redirection | 300 | Multiple Choices | |
-| Redirection | 301 | Moved Permanently | |
-| Redirection | 302 | Found | |
-| Redirection | 303 | See Other | |
-| Redirection | 305 | Use Proxy | |
-| Redirection | 306 | (Unused) | |
-| Redirection | 307 | Temporary Redirect | |
-| Client Error | 401 | Unauthorized | |
-| Client Error | 402 | Payment Required | |
-| Client Error | 403 | Forbidden | |
-| Client Error | 404 | Not Found | |
-| Client Error | 406 | Not Acceptable | |
-| Client Error | 407 | Proxy Authentication Required | |
-| Client Error | 408 | Request Timeout | |
-| Client Error | 409 | Conflict | |
-| Client Error | 410 | Gone | |
-| Client Error | 411 | Length Required | |
-| Client Error | 412 | Precondition Failed | |
-| Client Error | 413 | Request Entity Too Large | |
-| Client Error | 414 | Request-URI Too Long | |
-| Client Error | 415 | Unsupported Media Type | |
-| Client Error | 416 | Requested Range Not Satisfiable | |
-| Client Error | 417 | Expectation Failed | |
-| Server Error | 501 | Not Implemented | |
-| Server Error | 502 | Bad Gateway | |
-| Server Error | 503 | Service Unavailable | |
-| Server Error | 504 | Gateway Timeout | |
-| Server Error | 505 | HTTP Version Not Supported | |
-
+<table>
+<tr><th>Code Category<th></th>Code<th></th>Code Description</th></tr>
+<tr><td>Informational</td><td>100</td><td>Continue</td></tr>
+<tr><td>Informational</td><td>101</td><td>Switching Protocols</td></tr>
+<tr><td>Successful</td><td>202</td><td>Accepted</td></tr>
+<tr><td>Successful</td><td>203</td><td>Non-Authoritative Information</td></tr>
+<tr><td>Successful</td><td>205</td><td>Reset Content</td></tr>
+<tr><td>Successful</td><td>206</td><td>Partial Content</td></tr>
+<tr><td>Redirection</td><td>300</td><td>Multiple Choices</td></tr>
+<tr><td>Redirection</td><td>301</td><td>Moved Permanently</td></tr>
+<tr><td>Redirection</td><td>302</td><td>Found</td></tr>
+<tr><td>Redirection</td><td>303</td><td>See Other</td></tr>
+<tr><td>Redirection</td><td>305</td><td>Use Proxy</td></tr>
+<tr><td>Redirection</td><td>306</td><td>(Unused)</td></tr>
+<tr><td>Redirection</td><td>307</td><td>Temporary Redirect</td></tr>
+<tr><td>Client Error</td><td>401</td><td>Unauthorized</td></tr>
+<tr><td>Client Error</td><td>402</td><td>Payment Required</td></tr>
+<tr><td>Client Error</td><td>403</td><td>Forbidden</td></tr>
+<tr><td>Client Error</td><td>404</td><td>Not Found</td></tr>
+<tr><td>Client Error</td><td>406</td><td>Not Acceptable</td></tr>
+<tr><td>Client Error</td><td>407</td><td>Proxy Authentication Required</td></tr>
+<tr><td>Client Error</td><td>408</td><td>Request Timeout</td></tr>
+<tr><td>Client Error</td><td>409</td><td>Conflict</td></tr>
+<tr><td>Client Error</td><td>410</td><td>Gone</td></tr>
+<tr><td>Client Error</td><td>411</td><td>Length Required</td></tr>
+<tr><td>Client Error</td><td>412</td><td>Precondition Failed</td></tr>
+<tr><td>Client Error</td><td>413</td><td>Request Entity Too Large</td></tr>
+<tr><td>Client Error</td><td>414</td><td>Request-URI Too Long </td></tr>
+<tr><td>Client Error</td><td>415</td><td>Unsupported Media Type</td></tr>
+<tr><td>Client Error</td><td>416</td><td>Requested Range Not Satisfiable</td></tr>
+<tr><td>Client Error</td><td>417</td><td>Expectation Failed</td></tr>
+<tr><td>Server Error</td><td>501</td><td>Not Implemented </td></tr>
+<tr><td>Server Error</td><td>502</td><td>Bad Gateway</td></tr>
+<tr><td>Server Error</td><td>503</td><td>Service Unavailable</td></tr>
+<tr><td>Server Error</td><td>504</td><td>Gateway Timeout </td></tr>
+<tr><td>Server Error</td><td>505</td><td>HTTP Version Not Supported</td></tr>
+</table>
 Note 1:
 POST with malformed request could be 400 or 422. AtomServer uses the following codes:
 * 400 BAD REQUEST Invalid request URI or header, or unsupported nonstandard parameter.
