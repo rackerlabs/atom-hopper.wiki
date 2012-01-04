@@ -8,15 +8,15 @@ The Atom Protocol uses the response status codes defined in HTTP to indicate the
 
 The following codes may be returned by Atom Hopper:
 <table>
-<tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request/Response Contents</th><th>Test ID</th><th>Notes</th></tr>
-<tr><td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Collection URI. _Response:_ 200 + Atom Feed Document</td><td> Passed</td><td> </td></tr>
-<tr><td>Successful</td><td>200</td><td>OK</td><td>_Request:_ GET to Member URI. _Response:_ 200 + Member Representation </td><td>Passed </td><td> </td>
-<tr><td>Successful</td><td>201</td><td>Created</td><td>_Request:_ POST to Collection URI with Member Representation. _Response:_ Location: Member Entry URI</td><td> </td><td> </td></tr>
-<tr><td>Successful</td><td>204</td><td>No Content</td><td> </td><td> </td><td>Valid response, but only for DELETE. </td></tr>
-<tr><td>Redirection</td><td>304</td><td>Not Modified</td><td> </td><td> </td><td>Valid response.&nbsp; We don't do PUT, so not sure here.  </td></tr>
-<tr><td>Client Error</td><td>405</td><td>Method Not Allowed</td><td> </td><td> </td><td>Valid response.&nbsp; A PUT or DELETE trigger possibly.  </td></tr>
-<tr><td>Client Error</td><td>422</td><td> </td><td>Typically this error occurs when malformed ATOM XML is passed to Atom Hopper  </td><td>Passed</td><td>Valid response.  Syntax errors in body may trigger this. </td></tr>
-<tr><td>Server Error</td><td>500</td><td>Internal Server Error</td><td>_Request:_ POST while database is offline.</td><td>Passed</td><td>This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. </td></tr>
+<tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request</th><th>Example Response </th><th>Test ID</th><th>Notes</th></tr>
+<tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Collection URI.</td><td>200 + Atom Feed Document</td><td> Passed</td><td> </td></tr>
+<tr><td>Successful</td><td>200</td><td>OK</td><td></td><td>GET to Member URI.</td><td>200 + Member Representation </td><td>Passed </td><td> </td>
+<tr><td>Successful</td><td>201</td><td>Created</td><td>POST to Collection URI with Member Representation.</td><td>Location: Member Entry URI</td><td> </td><td> </td></tr>
+<tr><td>Successful</td><td>204</td><td>No Content</td><td> </td><td> </td><td> </td><td>Valid response, but only for DELETE. </td></tr>
+<tr><td>Redirection</td><td>304</td><td>Not Modified</td><td> </td><td> </td><td> </td><td>Valid response. We don't do PUT, so not sure here.  </td></tr>
+<tr><td>Client Error</td><td>405</td><td>Method Not Allowed</td><td> </td><td> </td><td> </td><td>Valid response.&nbsp; A PUT or DELETE trigger possibly.  </td></tr>
+<tr><td>Client Error</td><td>422</td><td> </td><td>Typically this error occurs when malformed ATOM XML is passed to Atom Hopper </td><td> </td><td>Passed</td><td>Valid response.  Syntax errors in body may trigger this. </td></tr>
+<tr><td>Server Error</td><td>500</td><td>Internal Server Error</td><td>POST while database is offline. </td><td> </td><td>Passed</td><td>This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. </td></tr>
 
 </table>
 
