@@ -17,8 +17,8 @@ An HTTP POST is used to insert new ATOM entries into Atom Hopper.
 The following is an example of a simple ATOM entry (with three categories):
 
 
-`<entry xmlns="http://www.w3.org/2005/Atom">`
-`  <title type="text">This is the title</title>`
+`<entry xmlns="http://www.w3.org/2005/Atom">\n
+  <title type="text">This is the title</title>`
 `  <updated>2011-09-22T21:39:49.904Z</updated>`
 `  <author>`
 `    <name>John Doe</name>`
