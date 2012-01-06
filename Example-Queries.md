@@ -1,7 +1,9 @@
 # Query Parameters
 
-|| Parameter Name || Description || Acceptable Values || Default || Required ||
-| marker | The unique ID of an Atom Entry | Valid ID | (none) | No|
+<table>
+<tr><th>Parameter Name</th><th>Description</th><th>Acceptable Values</th><th>Default</th><th>Required</th></tr>
+<tr><td>marker</td><td>The unique ID of an Atom Entry</td><td>Valid ID</td><td>(none)</td><td>No</td></tr>
+</table>
 | direction | The direction from the current marker (or entry) to start getting more entries from | *forward* or *backward* | forward | No \\ |
 | limit |How many entries are returned.  If the entered limit is greater than the actual number of entries, the actual number of entries will be used.|0 to n| 25 | No |
 | format \\ | Returns the feed in JSON format \\ | *json* \\ | (none)| No |
