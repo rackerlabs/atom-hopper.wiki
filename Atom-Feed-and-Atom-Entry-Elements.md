@@ -12,7 +12,8 @@ element can appear as a child of the atom:feed element, or it can
 appear as the document (i.e., top-level) element of a stand-alone
 Atom Entry Document.
 
-{code:title=Atom Entry|borderStyle=solid}   atomEntry =
+
+    atomEntry =
       element atom:entry {
          atomCommonAttributes,
          (atomAuthor*
@@ -29,7 +30,6 @@ Atom Entry Document.
           & atomUpdated
           & extensionElement*)
       }
-{code}
 
 This specification assigns no significance to the order of appearance of the child elements of atom:entry.
 
