@@ -15,11 +15,12 @@ The specs of the testing hardware is as follows:
 
 The **POST** tests (inserts) used a 4K payload.
 
-|| Database || POST (Requests Per Second) || GET (Requests Per Second) ||
-| Postgresql | 1341.0 | 13.6 |
-| MySQL | 746.0 | 40.3 |
-| H2 | 654.0 | 6.7 - 50.1 * |
-
+<table>
+<tr><th>Database</th><th>POST (Requests Per Second)</th><th>GET (Requests Per Second)</th></tr>
+<tr><td>Postgresql</td><td>1341.0</td><td>13.6</td></tr>
+<tr><td>MySQL</td><td>746.0</td><td>40.3</td></tr>
+<tr><td>H2</td><td>654.0</td><td>6.7 - 50.1 *</td></tr>
+</table>
 
 *H2 performance greatly varied on the size of the database - the larger it grew the worse performance.
 
