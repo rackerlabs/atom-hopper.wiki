@@ -1,4 +1,5 @@
-# Atom Syndication Format
+# Atom Feed and Atom Entry Elements
+
 Refer to the Atom Syndication Format: [RFC 4287](http://tools.ietf.org/html/rfc4287)
 
 The following are relevant sections from RFC 4287.
