@@ -66,8 +66,7 @@ The "atom:updated" element is a Date construct indicating the most recent instan
 Atom Hopper will generate the timestamp for the entry at the time the entry is received.
 
 Example:
-
-'<updated>2011-09-14T18:50:13.128Z</updated>'
+`<updated>2011-09-14T18:50:13.128Z</updated>`
 
 
 ## Atom Feed Order
