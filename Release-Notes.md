@@ -5,6 +5,7 @@ Release 0.9.8 is mainly focused on adding the ability to split reads/writes to d
 ## New Features
 
 The following features have been added and tested for this release:
+
 * Ability to split reads/writes to database servers
 
 ## Bug Fixes
@@ -15,10 +16,10 @@ The following features have been added and tested for this release:
 
 * None
 
-
 ## Known Bugs
 
 The following bugs are known and will be fixed in future releases:
+
 * The author value for the feed is not displayed
 
 ----
@@ -30,6 +31,7 @@ Release 0.9.7 is mainly focused on removing the ascending feed order configurati
 ## New Features
 
 The following features have been added and tested for this release:
+
 * Removed ASC order configuration
 * Modified the RPM to match the custom built Apache Tomcat 7 RPM
 
@@ -41,10 +43,10 @@ The following features have been added and tested for this release:
 
 * None
 
-
 ## Known Bugs
 
 The following bugs are known and will be fixed in future releases:
+
 * The author value for the feed is not displayed
 
 ----
@@ -55,6 +57,7 @@ Release 0.9.6 is mainly focused on bug fixes.
 ## New Features
 
 The following features have been added and tested for this release:
+
 * No new features are planned for this release.
 
 ## Bug Fixes
@@ -67,10 +70,10 @@ The following features have been added and tested for this release:
 
 * None
 
-
 ## Known Bugs
 
 The following bugs are known and will be fixed in future releases:
+
 * The author value for the feed is not displayed
 
 ----
@@ -80,10 +83,11 @@ Improved database read/write speed of Atom entries.&nbsp; Tested against H2, MyS
 
 ## New Features
 
-No new features were added.
+* None
 
 ## Known Bugs
 
 The following bugs are known and will be fixed in future releases:
+
 * The author value for the feed is not displayed
 * Changing the Servlet URL Pattern value from the default of /\* causes the ATOM entry self links to be incorrect
