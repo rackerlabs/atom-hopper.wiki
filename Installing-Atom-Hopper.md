@@ -2,7 +2,7 @@
 
 You can install Atom Hopper by several methods:
 
-* [embedded|#EMBEDDED] (for demo and evaluation purposes)
+* [embedded](#EMBEDDED) (for demo and evaluation purposes)
 * via [WAR file|#WAR]
 * via [source code (JAR)|#JAR]
 * via [Resource Package Manager (RPM)|#RPM]
@@ -13,7 +13,7 @@ All ATOM Hopper sources can be found [here|https://github.com/rackspace/atom-hop
 For background information, see:[https://wiki.mosso.com/display/CT/Deployment+Options]
 
 ----
-{anchor:EMBEDDED}
+<a name="EMBEDDED"/>
 ## Embedded Installation Method
 
 
