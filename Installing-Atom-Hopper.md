@@ -143,7 +143,7 @@ This section pertains to you only if Atom Hopper will *NOT* be the only WAR mana
 
 Assuming Atom Hopper needs to have it's own *url-pattern* mapping you will also need to set the *atomhopper-url-pattern* value to ensure your ATOM entry self links are correct. Below is an example of using *atom* as a *url-pattern* and corresponding setting for *atomhopper-url-pattern*.
 
-{code}<?xml version="1.0" encoding="UTF-8"?>
+    <?xml version="1.0" encoding="UTF-8"?>
 
     <web-app version="2.5" xmlns="http://java.sun.com/xml/ns/javaee"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -211,30 +211,30 @@ The *whatsnew* is the namespace and the *products* is the feed.  The correspondi
 
 Now, lets assume I also wanted to add not just new products but also a feed with the latest *news* inside Rackspace.  My configuration could look like the following:
 
-{code}http://mydomain.com/whatsnew/news/
-{code}
-{code}<?xml version="1.0" encoding="UTF-8"?>
-<atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://w$
-    <defaults>
-        <author name="Atom Hopper" />
-    </defaults>
+`http://mydomain.com/whatsnew/news/`
 
-    <host domain="mydomain.com" />
+    <?xml version="1.0" encoding="UTF-8"?>
+    <atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://w$
+        <defaults>
+            <author name="Atom Hopper" />
+        </defaults>
 
-    <workspace title="Whats New" resource="/whatsnew/">
-        <categories-descriptor reference="workspace-categories-descriptor" />
+        <host domain="mydomain.com" />
 
-        <feed title="New Products" resource="/products">
-            <feed-source reference="hibernate-feed-source" />
-            <publisher reference="hibernate-feed-publisher" />
-        </feed>
-        <feed title="Inside News" resource="/news">
-            <feed-source reference="hibernate-feed-source" />
-            <publisher reference="hibernate-feed-publisher" />
-        </feed>
-    </workspace>
-</atom-hopper-config>
-{code}
+        <workspace title="Whats New" resource="/whatsnew/">
+            <categories-descriptor reference="workspace-categories-descriptor" />
+
+            <feed title="New Products" resource="/products">
+                <feed-source reference="hibernate-feed-source" />
+                <publisher reference="hibernate-feed-publisher" />
+            </feed>
+            <feed title="Inside News" resource="/news">
+                <feed-source reference="hibernate-feed-source" />
+                <publisher reference="hibernate-feed-publisher" />
+            </feed>
+        </workspace>
+    </atom-hopper-config>
+
 ----
 ## Database Configuration
 
@@ -244,59 +244,60 @@ By default Atom Hopper is configured by default to connect to a local \[H2 Datab
 
 Here is the default settings in the \*application-context.xml\* file with H2 enabled:
 
-{code}<!-- Start H2 Config -->
-<entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" />
-<entry key="hibernate.connection.driver_class" value="org.h2.Driver" />
-<entry key="hibernate.dialect" value="org.hibernate.dialect.H2Dialect" />
-<entry key="hibernate.connection.username" value="sa" />
-<entry key="hibernate.connection.password" value="" />
-<!-- End H2 Config -->
+    <!-- Start H2 Config -->
+    <entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" />
+    <entry key="hibernate.connection.driver_class" value="org.h2.Driver" />
+    <entry key="hibernate.dialect" value="org.hibernate.dialect.H2Dialect" />
+    <entry key="hibernate.connection.username" value="sa" />
+    <entry key="hibernate.connection.password" value="" />
+    <!-- End H2 Config -->
 
-<!-- Start MySQL Config -->
-<!--
-<entry key="hibernate.connection.driver_class" value="com.mysql.jdbc.Driver" />
-<entry key="hibernate.dialect" value="org.hibernate.dialect.MySQL5InnoDBDialect" />
-<entry key="hibernate.connection.url" value="jdbc:mysql://localhost:8889/atomhopper?createDatabaseIfNotExist=true" />
-<entry key="hibernate.connection.username" value="root" />
-<entry key="hibernate.connection.password" value="root" />
--->
-<!-- End MySQL Config -->
+    <!-- Start MySQL Config -->
+    <!--
+    <entry key="hibernate.connection.driver_class" value="com.mysql.jdbc.Driver" />
+    <entry key="hibernate.dialect" value="org.hibernate.dialect.MySQL5InnoDBDialect" />
+    <entry key="hibernate.connection.url" value="jdbc:mysql://localhost:8889/atomhopper?createDatabaseIfNotExist=true" />
+    <entry key="hibernate.connection.username" value="root" />
+    <entry key="hibernate.connection.password" value="root" />
+    -->
+    <!-- End MySQL Config -->
 
-<!-- Start PostgreSQL Config -->
-<!--
-<entry key="hibernate.connection.driver_class" value="org.postgresql.Driver" />
-<entry key="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect" />
-<entry key="hibernate.connection.url" value="jdbc:postgresql://localhost:5432/atomhopper" />
-<entry key="hibernate.connection.username" value="postgres" />
-<entry key="hibernate.connection.password" value="password" />
--->
-<!-- End PostgreSQL Config -->
-{code}To enable MySQL instead, simply modify the \*application-context.xml\* file to look like the following:
+    <!-- Start PostgreSQL Config -->
+    <!--
+    <entry key="hibernate.connection.driver_class" value="org.postgresql.Driver" />
+    <entry key="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect" />
+    <entry key="hibernate.connection.url" value="jdbc:postgresql://localhost:5432/atomhopper" />
+    <entry key="hibernate.connection.username" value="postgres" />
+    <entry key="hibernate.connection.password" value="password" />
+    -->
+    <!-- End PostgreSQL Config -->
 
-{code}<!-- Start H2 Config -->
-<!--
-<entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" />
-<entry key="hibernate.connection.driver_class" value="org.h2.Driver" />
-<entry key="hibernate.dialect" value="org.hibernate.dialect.H2Dialect" />
-<entry key="hibernate.connection.username" value="sa" />
-<entry key="hibernate.connection.password" value="" />
--->
-<!-- End H2 Config -->
+To enable MySQL instead, simply modify the \*application-context.xml\* file to look like the following:
 
-<!-- Start MySQL Config -->
-<entry key="hibernate.connection.driver_class" value="com.mysql.jdbc.Driver" />
-<entry key="hibernate.dialect" value="org.hibernate.dialect.MySQL5InnoDBDialect" />
-<entry key="hibernate.connection.url" value="jdbc:mysql://localhost:8889/atomhopper?createDatabaseIfNotExist=true" />
-<entry key="hibernate.connection.username" value="root" />
-<entry key="hibernate.connection.password" value="root" />
-<!-- End MySQL Config -->
-
-<!-- Start PostgreSQL Config -->
-<!--
-<entry key="hibernate.connection.driver_class" value="org.postgresql.Driver" />
-<entry key="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect" />
-<entry key="hibernate.connection.url" value="jdbc:postgresql://localhost:5432/atomhopper" />
-<entry key="hibernate.connection.username" value="postgres" />
-<entry key="hibernate.connection.password" value="password" />
--->
-<!-- End PostgreSQL Config -->
+    <!-- Start H2 Config -->
+    <!--
+    <entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" />
+    <entry key="hibernate.connection.driver_class" value="org.h2.Driver" />
+    <entry key="hibernate.dialect" value="org.hibernate.dialect.H2Dialect" />
+    <entry key="hibernate.connection.username" value="sa" />
+    <entry key="hibernate.connection.password" value="" />
+    -->
+    <!-- End H2 Config -->
+    
+    <!-- Start MySQL Config -->
+    <entry key="hibernate.connection.driver_class" value="com.mysql.jdbc.Driver" />
+    <entry key="hibernate.dialect" value="org.hibernate.dialect.MySQL5InnoDBDialect" />
+    <entry key="hibernate.connection.url" value="jdbc:mysql://localhost:8889/atomhopper?createDatabaseIfNotExist=true" />
+    <entry key="hibernate.connection.username" value="root" />
+    <entry key="hibernate.connection.password" value="root" />
+    <!-- End MySQL Config -->
+    
+    <!-- Start PostgreSQL Config -->
+    <!--
+    <entry key="hibernate.connection.driver_class" value="org.postgresql.Driver" />
+    <entry key="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect" />
+    <entry key="hibernate.connection.url" value="jdbc:postgresql://localhost:5432/atomhopper" />
+    <entry key="hibernate.connection.username" value="postgres" />
+    <entry key="hibernate.connection.password" value="password" />
+    -->
+    <!-- End PostgreSQL Config -->
