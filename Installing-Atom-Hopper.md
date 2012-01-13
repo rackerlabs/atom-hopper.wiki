@@ -103,6 +103,7 @@ _After successfully completing the yum installation process you will have these 
 <tr><td>Atom Hopper WAR</td><td>{{/var/lib/tomcat6/webapps}} </td></tr>
 <tr><td>Atom Hopper [H2 database|http://www.h2database.com/html/main.html] </td><td> {{/opt/atomhopper}} </td></tr>
 <tr><td>config file for setting up namespaces and feeds </td><td> {{/etc/atomhopper}} </td></tr>
+</table>
 
 ### Notes
 
@@ -128,11 +129,12 @@ _With this method, a single_ *{_}dpkg{_}* _command installs Atom Hopper._
 ### File locations
 
 _After successfully completing the dpkg installation process you will have these files in the following locations:_
-|| file purpose \\ || file location \\ ||
-| Atom Hopper WAR \\ | {{/var/lib/tomcat6/webapps}} |
-| Atom Hopper [H2 database|http://www.h2database.com/html/main.html] \\ | {{/opt/atomhopper}} |
-| config file for setting up namespaces and feeds \\ | {{/etc/atomhopper}} |
-
+<table>
+<tr><th>file purpose</th><th>file location</th></tr>
+<tr><td>Atom Hopper WAR</td><td>{{/var/lib/tomcat6/webapps}}</td></tr>
+<tr><td>Atom Hopper [H2 database|http://www.h2database.com/html/main.html] </td><td>{{/opt/atomhopper}}</td></tr>
+<tr><td>config file for setting up namespaces and feeds </td><td>{{/etc/atomhopper}}</td></tr>
+</table>
 
 ----
 ## Web.xml Configuration
@@ -143,40 +145,41 @@ Assuming Atom Hopper needs to have it's own *url-pattern* mapping you will also 
 
 {code}<?xml version="1.0" encoding="UTF-8"?>
 
-<web-app version="2.5" xmlns="http://java.sun.com/xml/ns/javaee"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
-    <display-name>Atom Hopper Server</display-name>
-    <description>ATOM</description>
+    <web-app version="2.5" xmlns="http://java.sun.com/xml/ns/javaee"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
+        <display-name>Atom Hopper Server</display-name>
+        <description>ATOM</description>
 
-... stuff omitted for brevity ...
+        ... stuff omitted for brevity ...
 
-        <!--
-            Use the atomhopper-url-pattern to match the url-pattern so ATOM entries
-            use valid self URLs.
+            <!--
+                Use the atomhopper-url-pattern to match the url-pattern so ATOM entries
+                use valid self URLs.
 
-            Ex: <url-pattern>/atom/*</url-pattern>
+                Ex: <url-pattern>/atom/*</url-pattern>
 
-            Map the above as:
-            <param-name>atomhopper-url-pattern</param-name>
-            <param-value></atom/param-value>
+                Map the above as:
+                <param-name>atomhopper-url-pattern</param-name>
+                <param-value></atom/param-value>
 
-            Note: There is not need for the asterix on the
-            atomhopper-url-pattern param-value
+                Note: There is not need for the asterix on the
+                atomhopper-url-pattern param-value
 
-        -->
-        <init-param>
-            <param-name>atomhopper-url-pattern</param-name>
-            <param-value>/atom/</param-value>
-        </init-param>
-    </servlet>
+            -->
 
-    <servlet-mapping id="atom-hopper-mapping">
-        <servlet-name>Atom-Hopper</servlet-name>
-        <url-pattern>/atom/*</url-pattern>
-    </servlet-mapping>
-</web-app>
-{code}
+            <init-param>
+                <param-name>atomhopper-url-pattern</param-name>
+                <param-value>/atom/</param-value>
+            </init-param>
+        </servlet>
+
+        <servlet-mapping id="atom-hopper-mapping">
+            <servlet-name>Atom-Hopper</servlet-name>
+            <url-pattern>/atom/*</url-pattern>
+        </servlet-mapping>
+    </web-app>
+
 ----
 ## Namespace and Feed Configuration
 
