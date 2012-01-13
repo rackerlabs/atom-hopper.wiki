@@ -8,7 +8,7 @@ You can install Atom Hopper by several methods:
 * via [Resource Package Manager (RPM)](#RPM)
 * via [Debian Package (DEB)](#DEB)
 
-For background information, see: [Deployment Options](https://wiki.mosso.com/display/CT/Deployment+Options)
+For background information, see: [Deployment Options](https://wiki.mosso.com/display/CT/Deployment+Options)  **TODO: Fix link**
 
 ----
 <a name="EMBEDDED"/>
