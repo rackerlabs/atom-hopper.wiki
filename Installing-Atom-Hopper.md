@@ -71,7 +71,7 @@ You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet co
 
 To build the actual RPM file you need to be on a Fedora or CentOS system.
 
-_With this method, a single_ _[yum](http://yum.baseurl.org/)_{_}command installs Atom Hopper._
+_With this method, a single_ _[yum](http://yum.baseurl.org/)_ _command installs Atom Hopper._
 
 ### Required operating environment
 
