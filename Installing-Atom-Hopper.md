@@ -1,4 +1,5 @@
 You can install Atom Hopper by several methods:
+
 * [embedded|#EMBEDDED] (for demo and evaluation purposes)
 * via [WAR file|#WAR]
 * via [source code (JAR)|#JAR]
@@ -6,7 +7,6 @@ You can install Atom Hopper by several methods:
 * via [Debian Package (DEB)|#DEB]
 
 All ATOM Hopper sources can be found [here|https://github.com/rackspace/atom-hopper|github] .
-
 
 For background information, see:[https://wiki.mosso.com/display/CT/Deployment+Options]
 
@@ -22,6 +22,7 @@ h6. Starting and Stopping Embedded Atom Hopper
 
 
 The AtomHopperServer.jar accepts two arguments:
+
 * {{start}}
 * {{stop}}
 
@@ -100,10 +101,11 @@ h6. Run from the command prompt
 h6. File locations
 
 _After successfully completing the yum installation process you will have these files in the following locations:_
-|| file purpose \\ || file location \\ ||
-| Atom Hopper WAR \\ | {{/var/lib/tomcat6/webapps}} |
-| Atom Hopper [H2 database|http://www.h2database.com/html/main.html] \\ | {{/opt/atomhopper}} |
-| config file for setting up namespaces and feeds \\ | {{/etc/atomhopper}} |
+<table>
+<tr><th>file purpose</th><th>file location</th></tr>
+<tr><td>Atom Hopper WAR</td><td>{{/var/lib/tomcat6/webapps}} </td></tr>
+<tr><td>Atom Hopper [H2 database|http://www.h2database.com/html/main.html] </td><td> {{/opt/atomhopper}} </td></tr>
+<tr><td>config file for setting up namespaces and feeds </td><td> {{/etc/atomhopper}} </td></tr>
 
 h6. Notes
 
