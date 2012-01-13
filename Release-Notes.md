@@ -123,3 +123,14 @@ Updates to Release 0, includes bug fixes.
 ## Release 0 (9/5/2011)
 
 Release 0, used for initial testing.
+
+# Version Number Methodology
+
+The version numbers consist of three parts: major.minor.patch
+
+**Major** The major number is the first integer in the version string. Changes in the major number typically indicate a
+    significant change in the code base and/or end-user
+    functionality. Major changes are not necessarily backwards compatible.
+
+**Minor** new features, feature improvements.
+**Patch** Bug: bug releases.
