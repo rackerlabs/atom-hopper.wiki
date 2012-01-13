@@ -6,7 +6,9 @@ Release 0.9.8 is mainly focused on adding the ability to split reads/writes to d
 
 The following features have been added and tested for this release:
 
-* Ability to split reads/writes to database servers
+* Updated dependencies with the latest versions
+* Added documentation back into build
+* Synched POM versions (for Jenkins build machine)
 
 ## Bug Fixes
 
