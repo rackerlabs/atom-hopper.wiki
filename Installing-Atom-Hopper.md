@@ -189,27 +189,27 @@ You will need to define one or more paths for your incoming and outgoing ATOM ba
 {code}
 The *whatsnew* is the namespace and the *products* is the feed.  The corresponding atom-server.cfg.xml would look like this:
 
-{code}<?xml version="1.0" encoding="UTF-8"?>
-<atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://w$
-    <defaults>
-        <author name="Atom Hopper" />
-    </defaults>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://w$
+        <defaults>
+            <author name="Atom Hopper" />
+        </defaults>
 
-    <host domain="mydomain.com" />
+        <host domain="mydomain.com" />
 
-    <workspace title="Whats New" resource="/whatsnew/">
-        <categories-descriptor reference="workspace-categories-descriptor" />
+        <workspace title="Whats New" resource="/whatsnew/">
+            <categories-descriptor reference="workspace-categories-descriptor" />
 
-        <feed title="New Products" resource="/products">
-            <feed-source reference="hibernate-feed-source" />
-            <publisher reference="hibernate-feed-publisher" />
-        </feed>
-    </workspace>
-</atom-hopper-config>
-{code}
-*NOTE:* This file by default lives in the following folder: /etc/atomhopper/atom-server.cfg.xml
+            <feed title="New Products" resource="/products">
+                <feed-source reference="hibernate-feed-source" />
+                <publisher reference="hibernate-feed-publisher" />
+            </feed>
+        </workspace>
+    </atom-hopper-config>
 
-Now, lets assume I also wanted to add not just new products but also a feed with the latest *news* inside Rackspace.  My configuration could look like the following:
+**NOTE:** This file by default lives in the following folder: /etc/atomhopper/atom-server.cfg.xml
+
+Now, lets assume I also wanted to add not just new products but also a feed with the latest **news** inside Rackspace.  My configuration could look like the following:
 
 `http://mydomain.com/whatsnew/news/`
 
@@ -239,7 +239,7 @@ Now, lets assume I also wanted to add not just new products but also a feed with
 ## Database Configuration
 
 The \*application-context.xml\* file also has the settings for connection pooling as well as some defaults to connect to other databases.
-By default Atom Hopper is configured by default to connect to a local \[H2 Database\|http://www.h2database.com\] (the database will be created if it doesn't exist).&nbsp; You can easily modify the \*application-context.xml\* file to support other databases and in fact MySQL and Postgresql databases are already in the file.&nbsp; Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.&nbsp; Once that is done ensure you have copied the MySQL or Postgresql JDBC driver into Apache Tomcat's *lib* folder.
+By default Atom Hopper is configured by default to connect to a local \[H2 Database\|http://www.h2database.com\] (the database will be created if it doesn't exist).  You can easily modify the \*application-context.xml\* file to support other databases and in fact MySQL and Postgresql databases are already in the file.&nbsp; Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.  Once that is done ensure you have copied the MySQL or Postgresql JDBC driver into Apache Tomcat's *lib* folder.
 
 
 Here is the default settings in the \*application-context.xml\* file with H2 enabled:
