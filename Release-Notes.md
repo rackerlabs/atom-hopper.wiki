@@ -95,3 +95,31 @@ The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed
 * Changing the Servlet URL Pattern value from the default of /\* causes the ATOM entry self links to be incorrect
+
+----
+## Release 0.9.4 (11/23/2011)
+
+----
+## Release 0.9.3 (11/1/2011)
+
+Updates: made category search case insensitive, debian package build, browser UI, and minor bug fixes.
+ 
+----
+## Release 0.9.2 (10/7/2011)
+
+Updates: Minor issue fixed with a single operator on the query string but no search criteria specified, added C3P0 connection pooling to Hibernate.
+
+----
+## Release 0.9.1 (9/30/2011)
+
+Updates to Release 0.9. Includes: bug fixes, weak eTag support, the ability to add categories and query/filter on those categories, ordering the ATOM feed (LIFO, FIFO), support for JSON feed returns, and the update of the default Jetty server (for the standalone version) to the final Jetty 8.x release.
+
+----
+## Release 0.9.0 (9/16/2011)
+
+Updates to Release 0, includes bug fixes.
+
+----
+## Release 0 (9/5/2011)
+
+Release 0, used for initial testing.
