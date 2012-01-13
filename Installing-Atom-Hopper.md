@@ -78,8 +78,8 @@ _With this method, a single_ _[yum](http://yum.baseurl.org/)_ _command installs 
 * a supported operating system:
 ** CentOS 6.0 or higher
 ** Fedora 15 or higher
-* [Java OpenJDK|http://openjdk.java.net/] _1.6_ (or the [Oracle JRE/JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html] ) _must be installed before running the RPM file_
-* [Apache Tomcat|http://tomcat.apache.org/] 6{_}must be installed before running the RPM file_
+* [Java OpenJDK](http://openjdk.java.net/) _1.6_ (or the [Oracle JRE/JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)) _must be installed before running the RPM file_
+* [Apache Tomcat](http://tomcat.apache.org/) 6 _must be installed before running the RPM file_
 
 ### Run from the command prompt
 
