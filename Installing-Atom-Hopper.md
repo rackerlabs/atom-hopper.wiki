@@ -26,6 +26,7 @@ The AtomHopperServer.jar accepts two arguments:
 Specify one or the other to start or stop Atom Hopper.
 
 _Example:_ `java \-jar AtomHopperServer.jar start`
+
 * Atom Hopper starts.
 
 ### Setting the Incoming Request Port for Embedded Atom Hopper
