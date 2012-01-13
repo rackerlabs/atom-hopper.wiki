@@ -55,7 +55,7 @@ _Example:_ `\-s 8090`
 
 This specifies the location and name of the Atom Hopper configuration file. If not set, it will use default settings.
 
-_Example:_ `\-c [file:///Users/joeatom/atomhopper/atomhopper.cfg.xml]`
+_Example:_ `\-c file:///Users/joeatom/atomhopper/atomhopper.cfg.xml`
 
 * Atom Hopper reads its configuration from: `/Users/joeatom/atomhopper/atomhopper.cfg.xml`
 
