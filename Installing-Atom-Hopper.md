@@ -3,10 +3,10 @@
 You can install Atom Hopper by several methods:
 
 * [embedded](#EMBEDDED) (for demo and evaluation purposes)
-* via [WAR file|#WAR]
-* via [source code (JAR)|#JAR]
-* via [Resource Package Manager (RPM)|#RPM]
-* via [Debian Package (DEB)|#DEB]
+* via [WAR file](#WAR)
+* via [source code (JAR)](#JAR)
+* via [Resource Package Manager (RPM)](#RPM)
+* via [Debian Package (DEB)](#DEB)
 
 All ATOM Hopper sources can be found [here|https://github.com/rackspace/atom-hopper|github] .
 
@@ -16,12 +16,9 @@ For background information, see:[https://wiki.mosso.com/display/CT/Deployment+Op
 <a name="EMBEDDED"/>
 ## Embedded Installation Method
 
-
 The embedded version of Atom Hopper is completely self-contained and requires nothing more than Oracle's JRE or the Open JDK version 1.6. Please keep in mind though that the embedded version is meant to be used to quickly get Atom Hopper up and running for testing and evaluation purposes, for production environments you should use the WAR or RPM version of Atom Hopper.
 
-
 ### Starting and Stopping Embedded Atom Hopper
-
 
 The AtomHopperServer.jar accepts two arguments:
 
@@ -30,9 +27,8 @@ The AtomHopperServer.jar accepts two arguments:
 
 Specify one or the other to start or stop Atom Hopper.
 
-_Example:_ {{java \-jar AtomHopperServer.jar start}}
+_Example:_ `java \-jar AtomHopperServer.jar start`
 * Atom Hopper starts.
-
 
 ### Setting the Incoming Request Port for Embedded Atom Hopper
 
@@ -40,12 +36,9 @@ _Example:_ {{java \-jar AtomHopperServer.jar start}}
 
 This specifies the port number that Atom Hopper will listen to for incoming requests. If not set, it will use the default port of 8080.
 
-
-
 _Example:_ `\-p 8088`
 
 * Atom Hopper listens to port 8088 for incoming requests.
-
 
 ### Setting the Shutdown Request Port for Embedded Atom Hopper
 
@@ -63,19 +56,18 @@ _Example:_ `\-s 8090`
 
 This specifies the location and name of the Atom Hopper configuration file. If not set, it will use default settings.
 
-
 _Example:_ `\-c [file:///Users/joeatom/atomhopper/atomhopper.cfg.xml]`
 
 * Atom Hopper reads its configuration from: `/Users/joeatom/atomhopper/atomhopper.cfg.xml`
 
 ----
-{anchor:WAR}
+<a name="WAR"/>
 ## WAR Installation Method
 
 You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet container such as Apache Tomcat, Eclipse Jetty, Glassfish, etc.&nbsp; Atom Hopper has been tested on Apache Tomcat and Eclipse Jetty.&nbsp; Follow the instructions of the HTTP server/servlet container and deploy the Atom Hopper WAR file just as you would any other application.
 
 ----
-{anchor:RPM}
+<a name="RPM"/>
 ## RPM Installation Method
 
 To build the actual RPM file you need to be on a Fedora or CentOS system.
@@ -109,7 +101,7 @@ _After successfully completing the yum installation process you will have these 
 * The Atom Hopper RPM is not signed, so you might need to override the warning that yum issues when attempting to install the RPM file.
 
 ----
-{anchor:DEB}
+<a name="DEB"/>
 ## DEB Installation Method
 
 _With this method, a single_ *{_}dpkg{_}* _command installs Atom Hopper._
@@ -186,7 +178,7 @@ You will need to define one or more paths for your incoming and outgoing ATOM ba
 
 {code}http://mydomain.com/whatsnew/products/
 {code}
-The *whatsnew* is the namespace and the *products* is the feed.  The corresponding atom-server.cfg.xml would look like this:
+The **whatsnew** is the namespace and the **products** is the feed.  The corresponding atom-server.cfg.xml would look like this:
 
     <?xml version="1.0" encoding="UTF-8"?>
     <atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://w$
