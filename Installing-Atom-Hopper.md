@@ -25,8 +25,8 @@ The embedded version of Atom Hopper is completely self-contained and requires no
 
 The AtomHopperServer.jar accepts two arguments:
 
-* {{start}}
-* {{stop}}
+* `start`
+* `stop`
 
 Specify one or the other to start or stop Atom Hopper.
 
@@ -36,38 +36,37 @@ _Example:_ {{java \-jar AtomHopperServer.jar start}}
 
 ### Setting the Incoming Request Port for Embedded Atom Hopper
 
-{{\-p (alias \--port)}}
+`\-p (alias \--port)`
 
 This specifies the port number that Atom Hopper will listen to for incoming requests. If not set, it will use the default port of 8080.
 
 
 
-_Example:_ {{\-p 8088}}
+_Example:_ `\-p 8088`
 
 * Atom Hopper listens to port 8088 for incoming requests.
 
 
 ### Setting the Shutdown Request Port for Embedded Atom Hopper
 
-{{\-s (alias \--shutdown-port)}}
+`\-s (alias \--shutdown-port)`
 
 This is the port used to communicate a shutdown request to the Atom Hopper Server. If not set, it will use the default port of 8818.
 
-_Example:_ {{\-s 8090}}
+_Example:_ `\-s 8090`
 
 * Atom Hopper listens to port 8090 for the shutdown command.
 
-
 ### Setting the Configuration File Location for Embedded Atom Hopper
 
-{{\-c (alias \--config-file)}}
+`\-c (alias \--config-file)`
 
 This specifies the location and name of the Atom Hopper configuration file. If not set, it will use default settings.
 
 
-_Example:_ {{\-c [file:///Users/joeatom/atomhopper/atomhopper.cfg.xml]}}
+_Example:_ `\-c [file:///Users/joeatom/atomhopper/atomhopper.cfg.xml]`
 
-* Atom Hopper reads its configuration from: {{/Users/joeatom/atomhopper/atomhopper.cfg.xml}}
+* Atom Hopper reads its configuration from: `/Users/joeatom/atomhopper/atomhopper.cfg.xml`
 
 ----
 {anchor:WAR}
@@ -81,7 +80,7 @@ You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet co
 
 To build the actual RPM file you need to be on a Fedora or CentOS system.
 
-_With this method, a single_ _[yum|http://yum.baseurl.org/]_{_}command installs Atom Hopper._
+_With this method, a single_ _[yum](http://yum.baseurl.org/)_{_}command installs Atom Hopper._
 
 ### Required operating environment
 
@@ -93,7 +92,7 @@ _With this method, a single_ _[yum|http://yum.baseurl.org/]_{_}command installs 
 
 ### Run from the command prompt
 
-{{$ yum install ah-war-VERSION-INFO-HERE.noarch.rpm}}
+`$ yum install ah-war-VERSION-INFO-HERE.noarch.rpm`
 
 ### File locations
 
@@ -124,7 +123,7 @@ _With this method, a single_ *{_}dpkg{_}* _command installs Atom Hopper._
 
 ### Run from the command prompt
 
-{{$ dpkg \-i ah-war-VERSION-INFO-HERE.deb}}
+`$ dpkg \-i ah-war-VERSION-INFO-HERE.deb`
 
 ### File locations
 
@@ -141,7 +140,7 @@ _After successfully completing the dpkg installation process you will have these
 
 This section pertains to you only if Atom Hopper will *NOT* be the only WAR managed by Apache Tomcat 6 or 7. If Atom Hopper is the only WAR then you do not need to do anything.
 
-Assuming Atom Hopper needs to have it's own *url-pattern* mapping you will also need to set the *atomhopper-url-pattern* value to ensure your ATOM entry self links are correct. Below is an example of using *atom* as a *url-pattern* and corresponding setting for *atomhopper-url-pattern*.
+Assuming Atom Hopper needs to have it's own **url-pattern** mapping you will also need to set the **atomhopper-url-pattern** value to ensure your ATOM entry self links are correct. Below is an example of using **atom** as a **url-pattern** and corresponding setting for *atomhopper-url-pattern*.
 
     <?xml version="1.0" encoding="UTF-8"?>
 
