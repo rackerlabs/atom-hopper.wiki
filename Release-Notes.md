@@ -2,7 +2,7 @@
 
 ## Release 0.9.8 (1/11/2012)
 
-Release 0.9.8 is mainly focused on packaging updates and ops features.
+Release 0.9.8 is mainly focused on packaging updates and bug fixes.
 
 ### New Features
 
