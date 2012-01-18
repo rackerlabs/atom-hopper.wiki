@@ -8,8 +8,6 @@ You can install Atom Hopper by several methods:
 * via [Resource Package Manager (RPM)](#RPM)
 * via [Debian Package (DEB)](#DEB)
 
-For background information, see: [Deployment Options](https://wiki.mosso.com/display/CT/Deployment+Options)  **TODO: Fix link**
-
 ----
 <a name="EMBEDDED"/>
 ## Embedded Installation Method
@@ -25,37 +23,37 @@ The AtomHopperServer.jar accepts two arguments:
 
 Specify one or the other to start or stop Atom Hopper.
 
-_Example:_ `java \-jar AtomHopperServer.jar start`
+_Example:_ `java -jar AtomHopperServer.jar start`
 
 * Atom Hopper starts.
 
 ### Setting the Incoming Request Port for Embedded Atom Hopper
 
-`\-p (alias \--port)`
+`-p (alias --port)`
 
 This specifies the port number that Atom Hopper will listen to for incoming requests. If not set, it will use the default port of 8080.
 
-_Example:_ `\-p 8088`
+_Example:_ `-p 8088`
 
 * Atom Hopper listens to port 8088 for incoming requests.
 
 ### Setting the Shutdown Request Port for Embedded Atom Hopper
 
-`\-s (alias \--shutdown-port)`
+`-s (alias --shutdown-port)`
 
 This is the port used to communicate a shutdown request to the Atom Hopper Server. If not set, it will use the default port of 8818.
 
-_Example:_ `\-s 8090`
+_Example:_ `-s 8090`
 
 * Atom Hopper listens to port 8090 for the shutdown command.
 
 ### Setting the Configuration File Location for Embedded Atom Hopper
 
-`\-c (alias \--config-file)`
+`-c (alias --config-file)`
 
 This specifies the location and name of the Atom Hopper configuration file. If not set, it will use default settings.
 
-_Example:_ `\-c file:///Users/joeatom/atomhopper/atomhopper.cfg.xml`
+_Example:_ `-c file:///Users/joeatom/atomhopper/atomhopper.cfg.xml`
 
 * Atom Hopper reads its configuration from: `/Users/joeatom/atomhopper/atomhopper.cfg.xml`
 
@@ -71,15 +69,15 @@ You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet co
 
 To build the actual RPM file you need to be on a Fedora or CentOS system.
 
-_With this method, a single_ _[yum](http://yum.baseurl.org/)_ _command installs Atom Hopper._
+With this method, a single [yum](http://yum.baseurl.org/) command installs Atom Hopper.
 
 ### Required operating environment
 
 * a supported operating system:
  * CentOS 6.0 or higher
  * Fedora 15 or higher
-* [Java OpenJDK](http://openjdk.java.net/) _1.6_ (or the [Oracle JRE/JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)) _must be installed before running the RPM file_
-* [Apache Tomcat](http://tomcat.apache.org/) 6 _must be installed before running the RPM file_
+* [Java OpenJDK](http://openjdk.java.net/) 1.6 or the [Oracle JRE/JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) must be installed before running the RPM file
+* [Apache Tomcat](http://tomcat.apache.org/) 6 must be installed before running the RPM file
 
 ### Run from the command prompt
 
@@ -87,12 +85,12 @@ _With this method, a single_ _[yum](http://yum.baseurl.org/)_ _command installs 
 
 ### File locations
 
-_After successfully completing the yum installation process you will have these files in the following locations:_
+After successfully completing the yum installation process you will have these files in the following locations:
 <table>
 <tr><th>file purpose</th><th>file location</th></tr>
-<tr><td>Atom Hopper WAR</td><td>{{/var/lib/tomcat6/webapps}} </td></tr>
-<tr><td>Atom Hopper [H2 database|http://www.h2database.com/html/main.html] </td><td> {{/opt/atomhopper}} </td></tr>
-<tr><td>config file for setting up namespaces and feeds </td><td> {{/etc/atomhopper}} </td></tr>
+<tr><td>Atom Hopper WAR</td><td>/opt/apache-tomcat/webapps (change this in the POM to /var/lib/tomcat6/webapps if your using the Apache Tomcat 6 RPM)</td></tr>
+<tr><td>Atom Hopper H2 Database </td><td> /opt/atomhopper </td></tr>
+<tr><td>config file for setting up namespaces and feeds </td><td> /etc/atomhopper </td></tr>
 </table>
 
 ### Notes
@@ -103,27 +101,27 @@ _After successfully completing the yum installation process you will have these 
 <a name="DEB"/>
 ## DEB Installation Method
 
-_With this method, a single_ *{_}dpkg{_}* _command installs Atom Hopper._
+With this method, a single *dpkg* command installs Atom Hopper.
 
 ### Required operating environment
 
 * a supported operating system:
 ** Debian 6.0 or higher
-* [Oracle JRE/JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html] _must be installed before running the DEB file_
-* [Apache Tomcat|http://tomcat.apache.org/] 6{_}must be installed before running the DEB file_
+* [Oracle JRE/JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) must be installed before running the DEB file
+* [Apache Tomcat](http://tomcat.apache.org/) 6 must be installed before running the DEB file
 
 ### Run from the command prompt
 
-`$ dpkg \-i ah-war-VERSION-INFO-HERE.deb`
+`$ dpkg -i ah-war-VERSION-INFO-HERE.deb`
 
 ### File locations
 
-_After successfully completing the dpkg installation process you will have these files in the following locations:_
+After successfully completing the dpkg installation process you will have these files in the following locations:
 <table>
 <tr><th>file purpose</th><th>file location</th></tr>
-<tr><td>Atom Hopper WAR</td><td>{{/var/lib/tomcat6/webapps}}</td></tr>
-<tr><td>Atom Hopper [H2 database|http://www.h2database.com/html/main.html] </td><td>{{/opt/atomhopper}}</td></tr>
-<tr><td>config file for setting up namespaces and feeds </td><td>{{/etc/atomhopper}}</td></tr>
+<tr><td>Atom Hopper WAR</td><td>/var/lib/tomcat6/webapps</td></tr>
+<tr><td>Atom Hopper H2 database </td><td>/opt/atomhopper</td></tr>
+<tr><td>config file for setting up namespaces and feeds </td><td>/etc/atomhopper</td></tr>
 </table>
 
 ----
@@ -173,10 +171,10 @@ Assuming Atom Hopper needs to have it's own **url-pattern** mapping you will als
 ----
 ## Namespace and Feed Configuration
 
-You will need to define one or more paths for your incoming and outgoing ATOM based data.  As an example let's say I wanted to create an ATOM feed about new product announcements here at Rackspace.  I would like my URL to look like the following:
+You will need to define one or more paths for your incoming and outgoing ATOM based data.  As an example let's say I wanted to create an ATOM feed about new product announcements at [Rackspace](http://www.rackspace.com).  I would like my URL to look like the following:
 
-{code}http://mydomain.com/whatsnew/products/
-{code}
+http://mydomain.com/whatsnew/products/
+
 The **whatsnew** is the namespace and the **products** is the feed.  The corresponding atom-server.cfg.xml would look like this:
 
     <?xml version="1.0" encoding="UTF-8"?>
@@ -229,10 +227,10 @@ Now, lets assume I also wanted to add not just new products but also a feed with
 ## Database Configuration
 
 The \*application-context.xml\* file also has the settings for connection pooling as well as some defaults to connect to other databases.
-By default Atom Hopper is configured by default to connect to a local \[H2 Database\|http://www.h2database.com\] (the database will be created if it doesn't exist).  You can easily modify the \*application-context.xml\* file to support other databases and in fact MySQL and Postgresql databases are already in the file.&nbsp; Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.  Once that is done ensure you have copied the MySQL or Postgresql JDBC driver into Apache Tomcat's *lib* folder.
+By default Atom Hopper is configured by default to connect to a local [H2 Database](http://www.h2database.com/) (the database will be created if it doesn't exist).  You can easily modify the **application-context.xml** file to support other databases and in fact MySQL and Postgresql databases are already in the file. Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.  Once that is done ensure you have copied the MySQL or Postgresql JDBC driver into Apache Tomcat's **lib** folder.
 
 
-Here is the default settings in the \*application-context.xml\* file with H2 enabled:
+Here is the default settings in the **application-context.xml** file with H2 enabled:
 
     <!-- Start H2 Config -->
     <entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" />
@@ -262,7 +260,7 @@ Here is the default settings in the \*application-context.xml\* file with H2 ena
     -->
     <!-- End PostgreSQL Config -->
 
-To enable MySQL instead, simply modify the \*application-context.xml\* file to look like the following:
+To enable MySQL instead, simply modify the **application-context.xml** file to look like the following:
 
     <!-- Start H2 Config -->
     <!--
