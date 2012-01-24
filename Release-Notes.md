@@ -8,6 +8,31 @@ This release is mainly focused on packaging updates and bug fixes.
 
 The following features have been added and tested for this release:
 
+* 
+
+### Bug Fixes
+
+* None
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed
+
+----
+## Release 0.9.13 (1/24/11)
+
+This release is mainly focused on packaging updates and bug fixes.
+
+### New Features
+
+The following features have been added and tested for this release:
+
 * Moved the application.context.xml file to /etc/atom-hopper to keep all config files in a consistent location.
 
 ### Bug Fixes
@@ -23,6 +48,11 @@ The following features have been added and tested for this release:
 The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed
+
+----
+## Release 0.9.9 through Release 0.9.12 (1/11/2012 through 1/24/2012)
+
+These releases involved changes and testing for the build.
 
 ----
 ## Release 0.9.8 (1/11/2012)
