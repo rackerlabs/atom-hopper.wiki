@@ -1,5 +1,30 @@
 # Release Notes
 
+## Release 0.9.X (In Progress)
+
+This release is mainly focused on packaging updates and bug fixes.
+
+### New Features
+
+The following features have been added and tested for this release:
+
+* Moved the application.context.xml file to /etc/atom-hopper to keep all config files in a consistent location.
+
+### Bug Fixes
+
+* None
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed
+
+----
 ## Release 0.9.8 (1/11/2012)
 
 Release 0.9.8 is mainly focused on packaging updates and bug fixes.
