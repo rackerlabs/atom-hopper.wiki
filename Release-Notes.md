@@ -25,7 +25,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed
 
 ----
-## Release 0.9.13 (1/24/11)
+## Release 0.9.13 (1/24/12)
 
 This release is mainly focused on packaging updates and bug fixes.
 
