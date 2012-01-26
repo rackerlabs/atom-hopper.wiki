@@ -7,7 +7,7 @@
 <tr><td>marker</td><td>The unique ID of an Atom Entry</td><td>Valid ID</td><td>(none)</td><td>No</td></tr>
 <tr><td>direction</td><td>The direction from the current marker (or entry) to start getting more entries from</td><td><b>forward</b> or <b>backward</b></td><td>forward</td><td>No</td></tr>
 <tr><td>limit</td><td>How many entries are returned.  If the entered limit is greater than the actual number of entries, the actual number of entries will be used.</td><td>0 to n</td><td>25</td><td>No</td></tr>
-<tr><td>format</td><td>Returns the feed in JSON format</td><td>*json*</td><td>(none)</td><td>No</td></tr>
+<tr><td>format</td><td>Returns the feed in JSON format</td><td>**json**</td><td>(none)</td><td>No</td></tr>
 </table>
 
 ## POST
