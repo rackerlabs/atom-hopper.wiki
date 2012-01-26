@@ -14,9 +14,7 @@
 
 An HTTP/HTTPS POST is used to insert new ATOM entries into Atom Hopper.
 
-### Add Entry
-
-#### HTTP/HTTPS
+### HTTP/HTTPS
 
 Depending on whether you use HTTP or HTTPS will determine how your self referencing ATOM entry links will appear.
 
@@ -28,6 +26,7 @@ With HTTP POST:
 
     <link href="http://domain.com/namespace/feed/entries/urn:uuid:9b850562-d357-4cf8-8811-048a6730e869" rel="self" />
 
+### Add Entry
 
 The following is an example of a simple ATOM entry (with three categories):
 
