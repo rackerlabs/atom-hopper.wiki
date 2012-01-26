@@ -59,7 +59,7 @@ An HTTP GET is used to retrieve ATOM entries from Atom Hopper.  The HTTP GET req
 
      http://localhost:8080/namespace/feed/ 
 
-Note: Entry order (LIFO or FIFO) is specified in the configuration file when Atom Hopper is installed.  See: [https://wiki.mosso.com/display/CT/Installing+Atom+Hopper]
+Note: Entry order (LIFO or FIFO) is specified in the configuration file when Atom Hopper is installed.  See: [Installing Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Installing-Atom-Hopper)
 
 
 ### Select Entry by Marker
