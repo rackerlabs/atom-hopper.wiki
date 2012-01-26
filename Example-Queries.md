@@ -1,4 +1,6 @@
-# Query Parameters
+# Example Queries
+
+## Query Parameters
 
 <table>
 <tr><th>Parameter Name</th><th>Description</th><th>Acceptable Values</th><th>Default</th><th>Required</th></tr>
@@ -8,11 +10,11 @@
 <tr><td>format</td><td>Returns the feed in JSON format</td><td>*json*</td><td>(none)</td><td>No</td></tr>
 </table>
 
-# POST
+## POST
 
 An HTTP POST is used to insert new ATOM entries into Atom Hopper.
 
-## Add Entry
+### Add Entry
 
 The following is an example of a simple ATOM entry (with three categories):
 
@@ -32,7 +34,7 @@ The ATOM XML is sent to Atom Hopper via an HTTP POST along with the following HT
 
     Content-Type: application/atom+xml
 
-## Add Category
+### Add Category
 
 To add categories to an ATOM entry you need to include the *category* element along with a *term* attribute:
 
@@ -51,7 +53,7 @@ It will be stored in the Atom Hopper database and sent to subscribers as:
 
     <category term="mycategory1" />
 
-# GET
+## GET
 
 An HTTP GET is used to retrieve ATOM entries from Atom Hopper.  The HTTP GET request supports asking for a specific entry, forward and backward paging, category search, and JSON feed returns.
 
@@ -60,7 +62,7 @@ An HTTP GET is used to retrieve ATOM entries from Atom Hopper.  The HTTP GET req
 Note: Entry order (LIFO or FIFO) is specified in the configuration file when Atom Hopper is installed.  See: [https://wiki.mosso.com/display/CT/Installing+Atom+Hopper]
 
 
-## Select Entry by Marker
+### Select Entry by Marker
 
 The *uuid* keyword is the unique ID of the entry.
 
@@ -70,7 +72,7 @@ The *direction* parameter is either *forward* or *backward*. If the *marker* is 
 
     http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward
 
-### Limiting Results in Forward and Backward Paging
+#### Limiting Results in Forward and Backward Paging
 
 The *limit* parameter may be used to specify the number of entries to return. When paging forward keep in mind the marker entry is also returned with the feed.  When paging backwards the marker entry is not returned with the feed.
 
@@ -80,13 +82,13 @@ To return the marker entry and the next two entries:
 To return the two entries prior to the marker entry:
     http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward&limit=2 
 
-## Return a Single Entry
+### Return a Single Entry
 
 The *entries* path may be used to return one specific ATOM XML entry, as opposed to a feed with multiple entries.
 
     http://localhost:8080/namespace/feed/entries/urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d
 
-## Filter Entries by Category
+### Filter Entries by Category
 
 *Single category:*
 The entry category must be an exact match, although it is not case sensitive. No wild cards are currently supported.*&nbsp;* The following is an example of searching on a category entered as *CAT1*.
@@ -102,7 +104,7 @@ To perform a search on multiple categories simply append additional categories e
 
     http://localhost:8080/namespace/feed/?search=%2BCAT1%2BCAT5
 
-## JSON Feed Returns
+### JSON Feed Returns
 
 You can receive a feed back in JSON format by doing the following:
 
@@ -111,7 +113,7 @@ You can receive a feed back in JSON format by doing the following:
 {*}Note:* If you do want to embed JSON into an ATOM XML entry then make sure to wrap the JSON content in an XML CDATA section.
 
 
-# Weak eTag Support
+## Weak eTag Support
 
 Atom Hopper supports weak eTags.&nbsp; Weak eTags are sent back in the HTTP header name of *Etag*.  A weak eTag for a feed containing more than one ATOM entry looks like this:
 
@@ -122,7 +124,7 @@ A weak eTag for a feed with only one ATOM entry looks like this:
     W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76" 
 
 
-# Complex ATOM Entry Example
+## Complex ATOM Entry Example
 
 
 This is an example of a complex ATOM entry:
