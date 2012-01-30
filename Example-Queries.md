@@ -71,8 +71,6 @@ An HTTP GET is used to retrieve ATOM entries from Atom Hopper.  The HTTP GET req
 
      http://localhost:8080/namespace/feed/ 
 
-Note: Entry order (LIFO or FIFO) is specified in the configuration file when Atom Hopper is installed.  See: [Installing Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Installing-Atom-Hopper)
-
 
 ### Select Entry by Marker
 
@@ -107,7 +105,7 @@ The entry category must be an exact match, although it is not case sensitive. No
 
     http://localhost:8080/namespace/feed/?search=%2BCAT1 
 
-{*}Note:* the *%2B* is the encoded value of the *+* operator.
+*Note:* the *%2B* is the encoded value of the *+* operator.
 
 
 *Multiple categories:*
@@ -122,7 +120,7 @@ You can receive a feed back in JSON format by doing the following:
 
     http://localhost:8080/namespace/feed/?format=json
 
-{*}Note:* If you do want to embed JSON into an ATOM XML entry then make sure to wrap the JSON content in an XML CDATA section.
+*Note:* If you do want to embed JSON into an ATOM XML entry then make sure to wrap the JSON content in an XML CDATA section.
 
 
 ## Weak eTag Support
