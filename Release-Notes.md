@@ -8,7 +8,7 @@ This release is mainly focused on packaging updates and bug fixes.
 
 The following features have been added and tested for this release:
 
-* 
+* NA
 
 ### Bug Fixes
 
