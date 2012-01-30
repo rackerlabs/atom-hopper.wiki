@@ -139,7 +139,7 @@ Assuming Atom Hopper needs to have it's own **url-pattern** mapping you will als
         <display-name>Atom Hopper Server</display-name>
         <description>ATOM</description>
 
-        ... stuff omitted for brevity ...
+        <!-- stuff omitted for brevity -->
 
             <!--
                 Use the atomhopper-url-pattern to match the url-pattern so ATOM entries
