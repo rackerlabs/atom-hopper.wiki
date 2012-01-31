@@ -5,6 +5,7 @@ To get started developing on the Atom Hopper project you will need to have insta
 1. Java SE JDK ([http://www.oracle.com/technetwork/java/javase/overview/index.html] \- 1.6 and up).
 1. Apache Maven ([http://maven.apache.org/] \- 3.0.3 in current use).
 1. Apache Tomcat ([http://tomcat.apache.org/] \- 7.0.21 in current use).
+1. Appropriate JDBC jars for Tomcat ([http://developers.sun.com/product/jdbc/drivers]).
 1. Git ([http://help.github.com/]).
 1. IDE of your choice (Intellij, Netbeans, Eclipse, MS Word '97, etc).
 
