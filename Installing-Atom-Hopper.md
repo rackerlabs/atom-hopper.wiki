@@ -12,7 +12,7 @@ You can install Atom Hopper by several methods:
 <a name="EMBEDDED"/>
 ## Embedded Installation Method
 
-The embedded version of Atom Hopper is completely self-contained and requires nothing more than Oracle's JRE or the Open JDK version 1.6. Please keep in mind though that the embedded version is meant to be used to quickly get Atom Hopper up and running for testing and evaluation purposes, for production environments you should use the WAR or RPM version of Atom Hopper.
+The embedded version of Atom Hopper is completely self-contained and requires nothing more than Oracle's JRE or the Open JDK version 1.7. Please keep in mind though that the embedded version is meant to be used to quickly get Atom Hopper up and running for testing and evaluation purposes, for production environments you should use the WAR or RPM version of Atom Hopper.
 
 ### Starting and Stopping Embedded Atom Hopper
 
@@ -77,7 +77,7 @@ With this method, a single [yum](http://yum.baseurl.org/) command installs Atom 
  * CentOS 6.0 or higher
  * Fedora 15 or higher
 * [Java OpenJDK](http://openjdk.java.net/) 1.6 or the [Oracle JRE/JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) must be installed before running the RPM file
-* [Apache Tomcat](http://tomcat.apache.org/) 6 must be installed before running the RPM file
+* [Apache Tomcat](http://tomcat.apache.org/) 7 must be installed before running the RPM file
 
 ### Run from the command prompt
 
@@ -88,7 +88,7 @@ With this method, a single [yum](http://yum.baseurl.org/) command installs Atom 
 After successfully completing the yum installation process you will have these files in the following locations:
 <table>
 <tr><th>file purpose</th><th>file location</th></tr>
-<tr><td>Atom Hopper WAR</td><td>/opt/apache-tomcat/webapps (change this in the POM to /var/lib/tomcat6/webapps if your using the Apache Tomcat 6 RPM)</td></tr>
+<tr><td>Atom Hopper WAR</td><td>/opt/apache-tomcat/webapps (change this in the POM to /var/lib/tomcat7/webapps if your using the Apache Tomcat 7 RPM)</td></tr>
 <tr><td>Atom Hopper H2 Database </td><td> /opt/atomhopper </td></tr>
 <tr><td>config file for setting up namespaces and feeds </td><td> /etc/atomhopper </td></tr>
 </table>
@@ -108,7 +108,7 @@ With this method, a single *dpkg* command installs Atom Hopper.
 * a supported operating system:
 ** Debian 6.0 or higher
 * [Oracle JRE/JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) must be installed before running the DEB file
-* [Apache Tomcat](http://tomcat.apache.org/) 6 must be installed before running the DEB file
+* [Apache Tomcat](http://tomcat.apache.org/) 7 must be installed before running the DEB file
 
 ### Run from the command prompt
 
@@ -119,7 +119,7 @@ With this method, a single *dpkg* command installs Atom Hopper.
 After successfully completing the dpkg installation process you will have these files in the following locations:
 <table>
 <tr><th>file purpose</th><th>file location</th></tr>
-<tr><td>Atom Hopper WAR</td><td>/var/lib/tomcat6/webapps</td></tr>
+<tr><td>Atom Hopper WAR</td><td>/var/lib/tomcat7/webapps</td></tr>
 <tr><td>Atom Hopper H2 database </td><td>/opt/atomhopper</td></tr>
 <tr><td>config file for setting up namespaces and feeds </td><td>/etc/atomhopper</td></tr>
 </table>
@@ -127,7 +127,7 @@ After successfully completing the dpkg installation process you will have these 
 ----
 ## Web.xml Configuration
 
-This section pertains to you only if Atom Hopper will *NOT* be the only WAR managed by Apache Tomcat 6 or 7. If Atom Hopper is the only WAR then you do not need to do anything.
+This section pertains to you only if Atom Hopper will *NOT* be the only WAR managed by Apache Tomcat. If Atom Hopper is the only WAR then you do not need to do anything.
 
 Assuming Atom Hopper needs to have it's own **url-pattern** mapping you will also need to set the **atomhopper-url-pattern** value to ensure your ATOM entry self links are correct. Below is an example of using **atom** as a **url-pattern** and corresponding setting for *atomhopper-url-pattern*.
 
