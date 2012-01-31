@@ -28,9 +28,6 @@ Once this is all done:
  1. Or changing the /ah-war/src/main/webapp/META-INF/application-context.xml file to point to a location with sufficient permissions already.&nbsp; To do this change <entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" /> to <entry key="hibernate.connection.url" value="jdbc:h2:~/atom-hopper-db" />. (TODO: Windows equivalent for this.)
 1. Build the project in maven, either through your IDE or CLI.
 1. Start tomcat with the generated war, also either through your IDE or CLI.
-1. Navigate to [http://localhost:8080/namespace/feed] to verify all is set up correctly. You should see something like:
-
-**TODO: Get image!**
-!2011-09-20_1514.png|thumbnail!
+1. Navigate to [http://localhost:8080/namespace/feed] to verify all is set up correctly. You should see a feed subscription page.
 
 At this point you should be ready to go!
