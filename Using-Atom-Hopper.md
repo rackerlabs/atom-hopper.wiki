@@ -1,0 +1,172 @@
+##Using Atom Hopper##
+
+###Adding a New Entry###
+
+The following is an example of a simple ATOM entry (with three categories):
+
+```xml
+<entry xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">This is the title</title>
+  <updated>2011-09-22T21:39:49.904Z</updated>
+  <author>
+    <name>John Doe</name>
+  </author>
+  <content type="text">Hello World</content>
+  <category term="MyCategory 1" />
+  <category term="MyCategory 2" />
+  <category term="MyCategory 3" />
+</entry>
+```
+
+The above ATOM XML can be sent to Atom Hopper via an **HTTP POST** along with the following HTTP Header:
+
+Content-Type: **application/atom+xml**
+
+* You can use whatever tool you feel comfortable with to POST this entry to Atom Hopper
+* An HTTP/HTTPS POST is used to insert new ATOM entries into Atom Hopper, you will need to make the appropriate changes to Apache Tomcat (or whatever application server your using) to support HTTPS/SSL.
+
+Once you have posted the above ATOM XML to the correct Atom Hopper endpoint you should receive an **HTTP 201** (Created) response back along with the ATOM XML you posted in the body.
+
+###Adding One or More Categories###
+
+Atom Hopper can query based upon **Categories** (see further below for an example).
+
+To add categories to an ATOM entry you need to include the category element along with a **term** attribute:
+
+**Single Category**
+```xml
+<category term="mycategory1" />
+```
+
+**Multiple Categories**
+
+```xml
+<category term="mycategory1" />
+<category term="mycategory2" />
+```
+
+###Getting the Feed###
+
+An **HTTP GET** is used to retrieve the ATOM feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for a specific entry, forward and backward paging, category searches, and JSON feed returns.
+
+To get the feed on a default installation perform an HTTP GET against the following URL:
+```
+http://localhost:8080/namespace/feed/ 
+```
+
+###Self Referencing Links with HTTP/HTTPS###
+
+You will notice when the ATOM feed is returned each ATOM entry will have a self-referencing link.  Depending on whether you use HTTP or HTTPS will determine how your self referencing ATOM entry links will appear.
+
+With HTTPS POST:
+
+```xml
+<link href="https://domain.com/namespace/feed/entries/urn:uuid:9b850562-d357-4cf8-8811-048a6730e869" rel="self" />
+```
+
+With HTTP POST:
+
+```xml
+<link href="http://domain.com/namespace/feed/entries/urn:uuid:9b850562-d357-4cf8-8811-048a6730e869" rel="self" />
+```
+
+##Query parameters that Atom Hopper understands##
+
+<table>
+  <tr>
+    <th>Paramter Name</th><th>Description</th><th>Data Type/Acceptable Values</th><th>Default</th>
+  </tr>
+  <tr>
+    <td>marker</td><td>The unique id of an ATOM entry</td><td>Valid ID</td><td>(none)</td>
+  </tr>
+  <tr>
+    <td>direction</td><td>The direction from the current marker (or entry) to start getting more entries from</td><td>forward | backward</td><td>forward</td>
+  </tr>
+  <tr>
+    <td>limit</td><td>How many entries are returned. If the entered limit is greater than the actual number of entries, the actual number of entries will be used.</td><td>0 to n</td><td>25</td>  
+  </tr>
+  <tr>
+      <td>format</td><td>Returns the feed in JSON format</td><td>json</td><td>(none)</td>
+  </tr>
+</table>
+
+###Select Entries by Marker and Forward and Backward Paging###
+
+The direction parameter is either **forward** or **backward**.  If the marker is used then the direction must be specified as well.
+
+**Forward**
+```
+http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=forward 
+```
+
+**Backward**
+```
+http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward 
+```
+
+The limit parameter may be used to specify the number of entries to return (by default this is set to 25).
+
+**This example shows a marker set and the limit set to 50 paging forward**
+```
+ http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=forward&limit=50
+```
+
+**This example shows a marker set and the limit set to 50 paging backward**
+```
+http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward&limit=50
+```
+
+###Getting a Single Entry###
+
+**Note:** The uuid keyword is the unique ID of the ATOM entry and will be entered by Atom Hopper.
+
+Entries return one ATOM XML entry which can be used to return a specific entry by itself.
+
+```
+http://localhost:8080/namespace/feed/entries/urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d 
+```
+
+###Filter Entries by Category###
+
+**Single category:**
+
+The entry category must be an exact match and is (currently) case sensitive. No wild cards are currently supported.  
+
+The following is an example of searching on a category entered as **CAT1**:
+
+```
+http://localhost:8080/namespace/feed/?search=%2BCAT1 
+```
+
+**Note:** The %2B is the urlencoded value of the **+** operator.
+
+**Multiple categories:**
+
+To perform a search on multiple categories simply append additional categories examine the following example that search for two categories (**CAT1** and **CAT5**):
+
+```
+http://localhost:8080/namespace/feed/?search=%2BCAT1%2BCAT5 
+```
+
+###JSON Feed Returns###
+
+You can receive a feed in [JSON](http://json.org/) format by doing the following:
+
+```
+http://localhost:8080/namespace/feed/?format=json
+```
+
+**Note:** If you want to embed JSON into an ATOM XML entry then make sure to wrap the JSON content in an XML CDATA section.
+
+###Weak eTag Support###
+
+Atom Hopper supports weak eTags.  Weak eTags are sent back in the HTTP header with a name of Etag.  A weak eTag for a feed containing more than one ATOM entry looks like this:
+
+```
+W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:def3ba91-799f-4347-833e-d9a97d3359dc"
+```
+
+A weak eTag for a feed with only one ATOM entry looks like this:
+```
+W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76"
+```
