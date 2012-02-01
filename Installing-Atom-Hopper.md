@@ -280,9 +280,4 @@ To enable MySQL instead, simply modify the **/etc/atomhopper/application-context
 
 **Note:** If you plan to use Postgres make sure to create an **atomhopper** database first.  Atom Hopper will create the tables for Postgres automatically once when **atomhopper** database exists.
 
-###Notes Regarding licensing###
-
-*All files contained with this distribution of Atom Hopper are licenced 
-under the Apache License v2.0 (http://www.apache.org/licenses/LICENSE-2.0).
-You must agree to the terms of this license and abide by them before
-viewing, utilizing or distributing the source code contained within this distribution.*
+Head on over the [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper) page now.
