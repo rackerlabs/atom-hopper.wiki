@@ -59,7 +59,7 @@ The following codes will never be returned by Atom Hopper:
 <tr><td>Server Error</td><td>505</td><td>HTTP Version Not Supported</td></tr>
 </table>
 
-***Note:** POST with malformed request could be 400 or 422. AtomServer uses the following codes:
+**Note:** POST with malformed request could be 400 or 422. AtomServer uses the following codes:
 * 400 BAD REQUEST Invalid request URI or header, or unsupported nonstandard parameter.
 * 422 BAD CONTENT The Entry <content> is not valid
 
@@ -76,4 +76,5 @@ The following codes will never be returned by Atom Hopper:
 * 409 CONFLICT                 Specified version number doesn't match resource's latest version number.
 * 422 BAD CONTENT              The Entry <content> is not valid
 * 500 INTERNAL SERVER ERROR Internal error. This is the default code that is used for all unrecognized errors.
+
 Details at: [AtomServer](http://atomserver.codehaus.org/docs/protocol_reference.html#http-status-codes)
