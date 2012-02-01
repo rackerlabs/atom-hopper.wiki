@@ -22,6 +22,6 @@ The **POST** tests (inserts) used a 4K payload.
 <tr><td>H2</td><td>654.0</td><td>6.7 - 50.1 *</td></tr>
 </table>
 
-*H2, MySQL and Postgres performance greatly varied on the size of the database - the larger it grew the worse performance (5+ million rows you should expect some read delays, with 30+ million rows a read could take up to 6 seconds to return the feed).
+*H2, MySQL and Postgres performance greatly varied on the size of the database - the larger it grew the worse performance (5+ million rows you should expect some read delays, with 30+ million rows a read could take up to 6 seconds to return the feed).  Write speeds seemed to be mostly unaffected as the database grew in size.
 
 The best results for **POST** against Postgresql was **1560 requests per second**.  Each test was conducted with JMeter.
