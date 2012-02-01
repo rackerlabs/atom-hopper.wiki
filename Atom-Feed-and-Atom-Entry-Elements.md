@@ -71,4 +71,4 @@ Example:
 
 ## Atom Feed Order
 
-Atom Feeds are returned in FIFO order only.
+Atom Feeds are returned in FIFO (first-in, first-out) order only.
