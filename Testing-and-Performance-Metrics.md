@@ -2,9 +2,9 @@
 
 These tests should not be taken as the absolute truth at this point but are some good **preliminary** numbers to look over.
 
-Something to keep in mind: This test used the default settings for the databases (H2, MySQL, Postgresql), Tomcat 7 and Atom Hopper version 0.9.5.  A production deployment of Atom Hopper will be using actual servers and tuned read/write databases in addition to a caching layer.
+Something to keep in mind: This test used the default settings for the databases (H2, MySQL, Postgresql), Tomcat 7 and Atom Hopper version 0.9.5.  A production deployment of Atom Hopper should be using actual servers and tuned read/write databases in addition to a caching layer.
 
-The specs of the testing hardware is as follows:
+The specs of the testing hardware was as follows:
 
 * MacBook Pro (2011)
 * 2.2 GHz Intel Core i7
@@ -22,7 +22,6 @@ The **POST** tests (inserts) used a 4K payload.
 <tr><td>H2</td><td>654.0</td><td>6.7 - 50.1 *</td></tr>
 </table>
 
-*H2 performance greatly varied on the size of the database - the larger it grew the worse performance.
-
+*H2, MySQL and Postgres performance greatly varied on the size of the database - the larger it grew the worse performance (5+ million rows you should expect some read delays, with 30+ million rows a read could take up to 6 seconds to return the feed).
 
 The best results for **POST** against Postgresql was **1560 requests per second**.  Each test was conducted with JMeter.
