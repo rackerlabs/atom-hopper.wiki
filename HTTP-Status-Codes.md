@@ -2,9 +2,9 @@
 
 AH will return the appropriate HTTP Status Codes based on the request.
 
-Based on the Atom Publishing Protocol, RFC 5023: [http://bitworking.org/projects/atom/rfc5023.html] and the HTTP specification, RFC 2616: [http://tools.ietf.org/html/rfc2616]
+Based on the Atom Publishing Protocol, [RFC 5023](http://bitworking.org/projects/atom/rfc5023.html) and the HTTP specification, [RFC 2616](http://tools.ietf.org/html/rfc2616)
 
-The Atom Protocol uses the response status codes defined in HTTP to indicate the success or failure of an operation. Consult the HTTP specification [RFC2616|http://tools.ietf.org/html/rfc2616] for detailed definitions of each status code. Implementers are asked to note that according to the HTTP specification, HTTP 4xx and 5xx response entities SHOULD include a human-readable explanation of the error.
+The Atom Protocol uses the response status codes defined in HTTP to indicate the success or failure of an operation. Consult the HTTP specification [RFC2616](http://tools.ietf.org/html/rfc2616) for detailed definitions of each status code. Implementers are asked to note that according to the HTTP specification, HTTP 4xx and 5xx response entities SHOULD include a human-readable explanation of the error.
 
 The following codes may be returned by Atom Hopper:
 <table>
@@ -19,9 +19,6 @@ The following codes may be returned by Atom Hopper:
 <tr><td>Server Error</td><td>500</td><td>Internal Server Error</td><td>POST while database is offline. </td><td> </td><td>Passed</td><td>This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. </td></tr>
 
 </table>
-
-*What's returned for a PUT to Member URI with Member Representation?* AH doesn't support PUT, so return 405 or 501?
-*What's returned for a DELETE to Member URI?* AH doesn't support DELETE, so return 405 or 501?
 
 The following codes will never be returned by Atom Hopper:
 <table>
@@ -61,12 +58,12 @@ The following codes will never be returned by Atom Hopper:
 <tr><td>Server Error</td><td>504</td><td>Gateway Timeout </td></tr>
 <tr><td>Server Error</td><td>505</td><td>HTTP Version Not Supported</td></tr>
 </table>
-Note 1:
-POST with malformed request could be 400 or 422. AtomServer uses the following codes:
+
+***Note:** POST with malformed request could be 400 or 422. AtomServer uses the following codes:
 * 400 BAD REQUEST Invalid request URI or header, or unsupported nonstandard parameter.
 * 422 BAD CONTENT The Entry <content> is not valid
 
-*AtomServer* HTTP STATUS CODES - may or may not correspond with Atom Hopper HTTP Status Codes
+**AtomServer** HTTP STATUS CODES - may or may not correspond with Atom Hopper HTTP Status Codes
 
 * Code                                     Explanation
 * 200 OK                     No error.
@@ -79,4 +76,4 @@ POST with malformed request could be 400 or 422. AtomServer uses the following c
 * 409 CONFLICT                 Specified version number doesn't match resource's latest version number.
 * 422 BAD CONTENT              The Entry <content> is not valid
 * 500 INTERNAL SERVER ERROR Internal error. This is the default code that is used for all unrecognized errors.
-Details at: [http://atomserver.codehaus.org/docs/protocol_reference.html#http-status-codes]
+Details at: [AtomServer](http://atomserver.codehaus.org/docs/protocol_reference.html#http-status-codes)
