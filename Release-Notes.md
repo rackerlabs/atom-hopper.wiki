@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 0.9.14 (In Progress)
+## Release 0.10.0 (In Progress)
 
 This release is mainly focused on packaging updates and bug fixes.
 
