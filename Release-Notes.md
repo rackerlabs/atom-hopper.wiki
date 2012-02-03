@@ -1,4 +1,29 @@
 # Release Notes
+## Release 0.10.1 (In Progress)
+
+This release is mainly focused on testing and bug fixes.
+
+### New Features
+
+The following features have been added and tested for this release:
+
+* 
+
+### Bug Fixes
+
+* 
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed
+
+----
 
 ## Release 0.10.0 (2/3/2012)
 
