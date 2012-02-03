@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 0.10.0 (In Progress)
+## Release 0.10.0 (2/3/2012)
 
 This release is mainly focused on packaging updates and bug fixes.
 
@@ -8,7 +8,8 @@ This release is mainly focused on packaging updates and bug fixes.
 
 The following features have been added and tested for this release:
 
-* None
+* Added a clean up script to remove old entries
+* GitHub ReadMe and Wiki were updated with latest information
 
 ### Bug Fixes
 
