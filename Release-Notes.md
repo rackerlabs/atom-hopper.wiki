@@ -1,5 +1,5 @@
 # Release Notes
-## Release 0.10.1 (In Progress)
+## Release 0.10.1 (2/14/2012)
 
 This release is mainly focused on testing and bug fixes.
 
@@ -7,11 +7,11 @@ This release is mainly focused on testing and bug fixes.
 
 The following features have been added and tested for this release:
 
-* 
+* Changed the file permissions on the RPM build to 644 from 755
 
 ### Bug Fixes
 
-* 
+* Issue when using the same feed name with differing namespaces has been fixed
 
 ### In-Flight Features
 
