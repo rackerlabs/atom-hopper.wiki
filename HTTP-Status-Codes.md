@@ -10,7 +10,7 @@ The following codes may be returned by Atom Hopper:
 <table>
 <tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request</th><th>Example Response </th><th>Test ID</th><th>Notes</th></tr>
 <tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Collection URI.</td><td>200 + Atom Feed Document</td><td> Passed</td><td> </td></tr>
-<tr><td>Successful</td><td>200</td><td>OK</td><td></td><td>GET to Member URI.</td><td>200 + Member Representation </td><td>Passed </td><td> </td>
+<tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Member URI.</td><td>200 + Member Representation </td><td>Passed </td><td> </td>
 <tr><td>Successful</td><td>201</td><td>Created</td><td>POST to Collection URI with Member Representation.</td><td>Location: Member Entry URI</td><td> </td><td> </td></tr>
 <tr><td>Successful</td><td>204</td><td>No Content</td><td> </td><td> </td><td> </td><td>Valid response, but only for DELETE. </td></tr>
 <tr><td>Redirection</td><td>304</td><td>Not Modified</td><td> </td><td> </td><td> </td><td>Valid response. We don't do PUT, so not sure here.  </td></tr>
