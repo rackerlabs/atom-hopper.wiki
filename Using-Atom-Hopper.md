@@ -129,7 +129,9 @@ Within the feed head are several links similar to those below:
 <link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/?marker=urn%3Auuid%3A75ff4c06-aeda-4981-a608-ea257149ee51" rel="next" />
 ```
 * The **oldest-entry** will link to oldest ATOM entry in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
+
 * The **current** link will bring back the feed your currently viewing.  Keep in mind in the example above we are hitting the feed with no options if any new ATOM entries have been entered then those will appear as well.
+
 * The **next** link allows you to page to the next page of ATOM entries.  Keep in mind if it's possible a **previous** link will also appear allowing you to page backwards if there are ATOM entries prior to the entries you're currently viewing.
 
 ###Self Referencing Links with HTTP/HTTPS###
