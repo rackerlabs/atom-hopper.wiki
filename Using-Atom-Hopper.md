@@ -128,6 +128,7 @@ Within the feed head are several links similar to those below:
 <link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/" rel="current" />
 <link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/?marker=urn%3Auuid%3A75ff4c06-aeda-4981-a608-ea257149ee51" rel="next" />
 ```
+
 * The **oldest-entry** will link to oldest ATOM entry in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
 
 * The **current** link will bring back the feed your currently viewing.  Keep in mind in the example above we are hitting the feed with no options if any new ATOM entries have been entered then those will appear as well.
