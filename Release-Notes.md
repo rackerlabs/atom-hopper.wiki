@@ -192,7 +192,7 @@ The following bugs are known and will be fixed in future releases:
 ----
 ## Release 0.9.5 (12/19/2011)
 
-Improved database read/write speed of Atom entries.&nbsp; Tested against H2, MySQL and Postgresql databases.&nbsp; Some [preliminary benchmarks|https://wiki.mosso.com/display/CT/Testing+and+Performance+Metrics] have been completed.
+Improved database read/write speed of Atom entries.&nbsp; Tested against H2, MySQL and Postgresql databases.&nbsp; Some [preliminary benchmarks](https://github.com/rackspace/atom-hopper/wiki/Testing-and-Performance-Metrics) have been completed.
 
 ### New Features
 
