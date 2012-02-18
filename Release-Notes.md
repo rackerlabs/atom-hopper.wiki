@@ -7,11 +7,12 @@ This release is mainly focused on adding the read oldest entry ID functionality 
 
 The following features have been added and tested for this release:
 
-* 
+* Added the ability to get the oldest entry from the feed data
+* Modified the RPM build to not overwrite existing configuration files
 
 ### Bug Fixes
 
-* 
+* None
 
 ### In-Flight Features
 
