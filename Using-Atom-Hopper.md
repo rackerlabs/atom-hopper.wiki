@@ -122,6 +122,16 @@ To get the feed on a default installation perform an HTTP GET against the follow
 http://localhost:8080/namespace/feed/ 
 ```
 
+Within the feed head are several links similar to those below:
+```
+<link href="http://localhost/ah-war-0.10.2-SNAPSHOT/namespace/feed/entries/urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel="oldest-entry" />
+<link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/" rel="current" />
+<link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/?marker=urn%3Auuid%3A75ff4c06-aeda-4981-a608-ea257149ee51" rel="next" />
+```
+* The **oldest-entry** will link to oldest ATOM entry in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
+* The **current** link will bring back the feed your currently viewing.  Keep in mind in the example above we are hitting the feed with no options if any new ATOM entries have been entered then those will appear as well.
+* The **next** link allows you to page to the next page of ATOM entries.  Keep in mind if it's possible a **previous** link will also appear allowing you to page backwards if there are ATOM entries prior to the entries you're currently viewing.
+
 ###Self Referencing Links with HTTP/HTTPS###
 
 You will notice when the ATOM feed is returned each ATOM entry will have a self-referencing link.  Depending on whether you use HTTP or HTTPS will determine how your self referencing ATOM entry links will appear.
