@@ -9,6 +9,7 @@ The following features have been added and tested for this release:
 
 * Added the ability to get the oldest entry from the feed data
 * Modified the RPM build to not overwrite existing configuration files
+* Documented how to setup Atom Hopper with multiple databases with multiple feeds
 
 ### Bug Fixes
 
