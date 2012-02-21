@@ -44,11 +44,13 @@ If you wish to use H2 as your database then ensure the following path exists wit
 
 Atom Hopper H2 database: **/opt/atomhopper**
 
-The following two paths also need to exist with permissions to read with the account you are using to run Apache Tomcat
+The following three paths (and files) need to exist with permissions to read with the account you are using to run Apache Tomcat:
 
 Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
 
 Config file for setting up the default data adapter: **/etc/atomhopper/application-context.xml**
+
+Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties**
 
 **Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  You will need to re-start Tomcat for the changes to take effect if Atom Hopper is already running.
 
@@ -81,6 +83,8 @@ Atom Hopper H2 database: **/opt/atomhopper**
 Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
 
 Config file for setting up the default data adapter: **/etc/atomhopper/application-context.xml**
+
+Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties**
 
 **Note:** The Atom Hopper RPM is not signed so you might need to override the warning that yum issues when attempting to install the RPM file.  Also, we rename the actual file as **ROOT.war** to simplify our deployment, you most likely want to change this in the Maven POM file to whatever suits you better.
 
@@ -279,5 +283,15 @@ To enable MySQL instead, simply modify the **/etc/atomhopper/application-context
 ```
 
 **Note:** If you plan to use Postgres make sure to create an **atomhopper** database first.  Atom Hopper will create the tables for Postgres automatically once when **atomhopper** database exists.
+
+## Logging ##
+
+Atom Hopper uses Log4J and by default looks for the **log4j.properties** file in this location:
+
+```
+/etc/atomhopper/log4j.properties
+```
+
+Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the file from [here](https://github.com/rackspace/atom-hopper/tree/master/server/src/main/resources) and just change its name to: **log4j.properties**
 
 Head on over the [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper) page now.
