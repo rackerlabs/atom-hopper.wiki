@@ -50,7 +50,7 @@ Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.c
 
 Config file for setting up the default data adapter: **/etc/atomhopper/application-context.xml**
 
-Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties**
+Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper.log**
 
 **Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  You will need to re-start Tomcat for the changes to take effect if Atom Hopper is already running.
 
@@ -293,5 +293,7 @@ Atom Hopper uses Log4J and by default looks for the **log4j.properties** file in
 ```
 
 Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the file from [here](https://github.com/rackspace/atom-hopper/tree/master/server/src/main/resources) and just change its name to: **log4j.properties**
+
+The log file will be located here: **/var/log/atomhopper.log**
 
 Head on over the [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper) page now.
