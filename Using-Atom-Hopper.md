@@ -251,3 +251,23 @@ A weak eTag for a feed with only one ATOM entry looks like this:
 ```
 W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76"
 ```
+
+###Getting the Atom Hopper Version Information###
+
+When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to find out what version of Atom Hopper your running by using the following URL (modify the URL to suit your environment):
+
+```
+http://localhost:8080/however-you-have-atomhopper-mapped/version
+```
+
+The important thing to note from above is:
+
+```
+/version
+```
+
+You will get a response similar to the following:
+
+```
+{"version":"0.10.2-SNAPSHOT","groupId":"org.atomhopper","artifactId":"ah-war"}
+```
