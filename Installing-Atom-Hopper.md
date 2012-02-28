@@ -214,6 +214,13 @@ http://mydomain.com/whatsnew/news/
         </workspace>
     </atom-hopper-config>
 ```
+
+**NOTE:** Make sure to properly set the domain information with the domain or ip address as well as port number that your Atom Hopper server lives.  For example, if my domain is atomhopper.org and the port is 8080 then I would need to set the following:
+
+```
+<host domain="atomhopper.org:8080" />
+```
+
 ----
 ## Database Configuration
 
