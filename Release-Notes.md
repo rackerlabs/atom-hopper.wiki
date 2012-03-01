@@ -11,10 +11,13 @@ The following features have been added and tested for this release:
 * Modified the RPM build to not overwrite existing configuration files
 * Documented how to setup Atom Hopper with multiple databases with multiple feeds
 * Log4j.properties file is now read from **/etc/atomhopper** and the log file stores to **/var/log/atomhopper.log**
+* General RPM clean-up (several scriptlets removed)
+* Update parent POM with latest H2 release
 
 ### Bug Fixes
 
-* None
+* (FIXED) Issue with forward paging not ordering the entries correctly
+* (FIXED) Issue with the current marker not being present in backward paging
 
 ### In-Flight Features
 
