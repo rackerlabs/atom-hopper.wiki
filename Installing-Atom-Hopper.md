@@ -71,8 +71,10 @@ Required operating environment:
 
 **Note:** Make sure to first examine the Maven POM file in the **ah-war** project, in the section where the RPM is built there are several comments you will want to read over and settings you will most likely want to change to suit your dependencies, etc.
 
+It's recommended you stop the application server (Apache Tomcat) before installing the RPM.
+
 Run from the command prompt:
-<pre><code>$ yum install ah-war-VERSION-INFO-HERE.noarch.rpm</code></pre>
+<pre><code>$ yum localinstall ah-war-VERSION-INFO-HERE.noarch.rpm --nogpgcheck</code></pre>
 
 After successfully completing the yum installation process you will have these files in the following locations:
 
