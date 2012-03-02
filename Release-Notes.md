@@ -1,5 +1,5 @@
 # Release Notes
-## Release 0.11.0 (In Progress)
+## Release 0.11.0 (3/2/2012)
 
 This release is mainly focused on adding the read oldest entry ID functionality to the Atom Hopper code, testing and bug fixes.
 
