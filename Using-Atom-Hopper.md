@@ -207,7 +207,9 @@ Entries return one ATOM XML entry which can be used to return a specific entry b
 http://localhost:8080/namespace/feed/entries/urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d 
 ```
 
-###Filter Entries by Category###
+###Filter Entries by Category (Experimental)###
+
+**Note:** The category search functionality is experimental at this time and does not work well with paging feeds
 
 **Single category:**
 
