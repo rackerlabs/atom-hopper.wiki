@@ -2,7 +2,7 @@
 
 You can install Atom Hopper by several methods:
 
-* Embedded version (for testing and evaluation purposes only)
+* embedded version (for testing and evaluation purposes only):#embedded
 * via a WAR file (recommended)
 * via the source code (JAR)
 * via Resource Package Manager (RPM)
@@ -10,7 +10,7 @@ You can install Atom Hopper by several methods:
 
 **Note:** Atom Hopper has been tested on Apple Mac OS X, Linux Centos 6+ and Ubuntu 10+.  Atom Hopper currently does not support Microsoft Windows and there are no current plans to do so.
 
-###Embedded Installation Method###
+###<a name="embedded">Embedded Installation Method</a>###
 
 The embedded version of Atom Hopper is completely self-contained and requires nothing more than Oracle's JRE or the Open JDK version 1.6. Please keep in mind though that the embedded version is meant to be used to quickly get Atom Hopper up and running for testing and evaluation purposes.  For production environments you should use the WAR or RPM version of Atom Hopper.
 
