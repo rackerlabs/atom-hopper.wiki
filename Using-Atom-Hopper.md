@@ -23,7 +23,7 @@ The above ATOM XML can be sent to Atom Hopper via an **HTTP POST** along with th
 Content-Type: **application/atom+xml**
 
 * You can use whatever tool you feel comfortable with to POST this entry to Atom Hopper
-* An HTTP/HTTPS POST is used to insert new ATOM entries into Atom Hopper, you will need to make the appropriate changes to Apache Tomcat (or whatever application server your using) to support HTTPS/SSL.
+* An HTTP/HTTPS POST is used to insert new ATOM entries into Atom Hopper. You will need to make the appropriate changes to Apache Tomcat (or whatever application server you are using) to support HTTPS/SSL.
 
 Once you have posted the above ATOM XML to the correct Atom Hopper endpoint you should receive an **HTTP 201** (Created) response back along with the ATOM XML you posted in the body.
 
@@ -99,7 +99,7 @@ The following is an example of a complex ATOM entry:
 
 Atom Hopper can query based upon **Categories** (see further below for an example).
 
-To add categories to an ATOM entry you need to include the category element along with a **term** attribute:
+To add categories to an ATOM entry you must include the category element along with a **term** attribute:
 
 **Single Category**
 ```xml
@@ -137,7 +137,7 @@ Within the feed head are several links similar to those below:
 
 ###Self Referencing Links with HTTP/HTTPS###
 
-You will notice when the ATOM feed is returned each ATOM entry will have a self-referencing link.  Depending on whether you use HTTP or HTTPS will determine how your self referencing ATOM entry links will appear.
+You will notice when the ATOM feed is returned each ATOM entry will have a self-referencing link. The appearance of your self-referencing ATOM entry links will depend upon whether you use HTTP or HTTPS.
 
 With HTTPS POST:
 
@@ -155,7 +155,7 @@ With HTTP POST:
 
 <table>
   <tr>
-    <th>Paramter Name</th><th>Description</th><th>Data Type/Acceptable Values</th><th>Default</th>
+    <th>Parameter Name</th><th>Description</th><th>Data Type/Acceptable Values</th><th>Default</th>
   </tr>
   <tr>
     <td>marker</td><td>The unique id of an ATOM entry</td><td>Valid ID</td><td>(none)</td>
@@ -164,7 +164,7 @@ With HTTP POST:
     <td>direction</td><td>The direction from the current marker (or entry) to start getting more entries from</td><td>forward | backward</td><td>forward</td>
   </tr>
   <tr>
-    <td>limit</td><td>How many entries are returned. If the entered limit is greater than the actual number of entries, the actual number of entries will be used.</td><td>0 to n</td><td>25</td>  
+    <td>limit</td><td>The number of entries returned. If the entered limit is greater than the actual number of entries, the actual number of entries will be used.</td><td>0 to n</td><td>25</td>  
   </tr>
   <tr>
       <td>format</td><td>Returns the feed in JSON format</td><td>json</td><td>(none)</td>
@@ -185,14 +185,14 @@ http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-28
 http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward 
 ```
 
-The limit parameter may be used to specify the number of entries to return (by default this is set to 25).
+The limit parameter may be used to specify the number of entries to return. By default this limit is set to 25.
 
-**This example shows a marker set and the limit set to 50 paging forward**
+**This example shows a marker set and the limit set to 50, paging forward**
 ```
  http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=forward&limit=50
 ```
 
-**This example shows a marker set and the limit set to 50 paging backward**
+**This example shows a marker set and the limit set to 50, paging backward**
 ```
 http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward&limit=50
 ```
@@ -213,7 +213,7 @@ http://localhost:8080/namespace/feed/entries/urn:uuid:8439541b-b40e-4c23-b290-28
 
 **Single category:**
 
-The entry category must be an exact match and is (currently) case sensitive. No wild cards are currently supported.  
+The entry category must be an exact match and is (currently) case sensitive. No wild cards are supported.  
 
 The following is an example of searching on a category entered as **CAT1**:
 
@@ -225,7 +225,7 @@ http://localhost:8080/namespace/feed/?search=%2BCAT1
 
 **Multiple categories:**
 
-To perform a search on multiple categories simply append additional categories examine the following example that search for two categories (**CAT1** and **CAT5**):
+To perform a search on multiple categories simply append additional categories. This is demonstrated in the following example that searches for two categories (**CAT1** and **CAT5**):
 
 ```
 http://localhost:8080/namespace/feed/?search=%2BCAT1%2BCAT5 
@@ -256,7 +256,7 @@ W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa
 
 ###Getting the Atom Hopper Version Information###
 
-When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to find out what version of Atom Hopper your running by using the following URL (modify the URL to suit your environment):
+When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to find out what version of Atom Hopper you are running by using the following URL (modify the URL to suit your environment):
 
 ```
 http://localhost:8080/however-you-have-atomhopper-mapped/buildinfo
