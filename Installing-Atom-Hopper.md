@@ -25,26 +25,26 @@ Example: java -jar AtomHopperServer.jar start
 ###Arguments###
 
 <pre><code>-p (alias --port)</code></pre>
-This specifies the port number that Atom Hopper will listen to for incoming requests, if its not set it will use the default port of 8080
+This specifies the port number that Atom Hopper will listen to for incoming requests. If the port is not set, Atom Hopper will use a default port of 8080.
 
 <pre><code>Example: -p 8088</code></pre>
-This would specify that Atom Hopper listen to port 8088 for incoming requests
+This would specify that Atom Hopper listen to port 8088 for incoming requests.
 
 <pre><code>-s (alias --shutdown-port)</code></pre>
-This is the port used to communicate a shutdown request to the Atom Hopper server, if its not set it will use a default port of 8818
+This is the port used to communicate a shutdown request to the Atom Hopper server. If the port is not set, Atom Hopper will use a default port of 8818.
 
 <pre><code>Example: -s 8090</code></pre>
-This would specify that Atom Hopper should listen to port 8090 for the shutdown command
+This would specify that Atom Hopper should listen to port 8090 for the shutdown command.
 
 ###WAR Installation Method (Recommended)###
 
-You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet container such as Apache Tomcat, Eclipse Jetty, Glassfish, etc.  Atom Hopper has been tested on Apache Tomcat and Eclipse Jetty.  Follow the instructions of the HTTP server/servlet container and deploy the Atom Hopper WAR file just as you would any other application.
+You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet container such as Apache Tomcat, Eclipse Jetty, Glassfish, etc.  Atom Hopper has been tested on Apache Tomcat and Eclipse Jetty.  Follow the instructions for the HTTP server/servlet container and deploy the Atom Hopper WAR file just as you would any other application.
 
 If you wish to use H2 as your database then ensure the following path exists with permissions to read and write with the account you are using to run Apache Tomcat.
 
 Atom Hopper H2 database: **/opt/atomhopper**
 
-The following three paths (and files) need to exist with permissions to read with the account you are using to run Apache Tomcat:
+The following three paths (and files) must exist with permissions to read with the account you are using to run Apache Tomcat:
 
 Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
 
@@ -52,11 +52,11 @@ Config file for setting up the default data adapter: **/etc/atomhopper/applicati
 
 Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper.log**
 
-**Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  You will need to re-start Tomcat for the changes to take effect if Atom Hopper is already running.
+**Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
 ###RPM Installation Method###
 
-**Note:** To build the actual RPM file you need to be on a Fedora or CentOS system.
+**Note:** To build the actual RPM file you must be on a Fedora or CentOS system.
 
 With this method, a single yum command installs Atom Hopper.
 
@@ -69,9 +69,9 @@ Required operating environment:
 * Apache Tomcat 6 must be installed before running the RPM file
 * If you are not using the H2 database then you need to ensure the appropriate JDBC driver is in Tomcat's **lib** folder
 
-**Note:** Make sure to first examine the Maven POM file in the **ah-war** project, in the section where the RPM is built there are several comments you will want to read over and settings you will most likely want to change to suit your dependencies, etc.
+**Note:** Make sure to first examine the Maven POM file in the **ah-war** project. In the section where the RPM is built there are several comments you will want to read over and settings you will most likely want to change to suit your dependencies, etc.
 
-It's recommended you stop the application server (Apache Tomcat) before installing the RPM.
+We recommend that you stop the application server (Apache Tomcat) before installing the RPM.
 
 Run from the command prompt:
 <pre><code>$ yum localinstall ah-war-VERSION-INFO-HERE.noarch.rpm --nogpgcheck</code></pre>
@@ -88,7 +88,7 @@ Config file for setting up the default data adapter: **/etc/atomhopper/applicati
 
 Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties**
 
-**Note:** The Atom Hopper RPM is not signed so you might need to override the warning that yum issues when attempting to install the RPM file.  Also, we rename the actual file as **ROOT.war** to simplify our deployment, you most likely want to change this in the Maven POM file to whatever suits you better.
+**Note:** The Atom Hopper RPM is not signed so you might need to override the warning that yum issues when attempting to install the RPM file.  Also, we rename the actual file as **ROOT.war** to simplify our deployment; you should probably change this in the Maven POM file to a name that suits you better.
 
 ###Debian Installation Method###
 
@@ -116,7 +116,7 @@ Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.c
 
 This section pertains to you only if Atom Hopper will NOT be the only WAR managed by Apache Tomcat 6 or 7. If Atom Hopper is the only WAR then you do not need to do anything.
 
-Assuming Atom Hopper needs to have it's own url-pattern mapping you will also need to set the atomhopper-url-pattern value to ensure your ATOM entry self links are correct. Below is an example of using "atom" as a url-pattern and corresponding setting for atomhopper-url-pattern.
+Assuming Atom Hopper needs to have its own url-pattern mapping you will also need to set the atomhopper-url-pattern value to ensure your ATOM entry self links are correct. Below is an example of using "atom" as a url-pattern and corresponding setting for atomhopper-url-pattern.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -217,7 +217,7 @@ http://mydomain.com/whatsnew/news/
     </atom-hopper-config>
 ```
 
-**NOTE:** Make sure to properly set the domain information with the domain or ip address as well as port number that your Atom Hopper server lives.  For example, if my domain is atomhopper.org and the port is 8080 then I would need to set the following:
+**NOTE:** Make sure to properly set the domain information with the domain or IP address as well as port number where your Atom Hopper server lives.  For example, if my domain is atomhopper.org and the port is 8080 then I would need to set the following:
 
 ```
 <host domain="atomhopper.org:8080" />
@@ -226,9 +226,9 @@ http://mydomain.com/whatsnew/news/
 ----
 ## Database Configuration
 
-The **/etc/atomhopper/application-context.xml** file also has the settings for connection pooling as well as some defaults to connect to other databases.  By default Atom Hopper is configured by default to connect to a local [H2 Database](http://www.h2database.com/) (the database will be created if it doesn't exist).  You can easily modify the **application-context.xml** file to support other databases and in fact MySQL and Postgresql databases are already in the file. Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.  Once that is done ensure you have copied the latest MySQL or Postgresql JDBC driver into Apache Tomcat's **lib** folder.
+The **/etc/atomhopper/application-context.xml** file also has the settings for connection pooling as well as some defaults to connect to other databases.  By default Atom Hopper is configured to connect to a local [H2 Database](http://www.h2database.com/); the database will be created if it doesn't exist.  You can easily modify the **application-context.xml** file to support other databases and in fact MySQL and Postgresql databases are already in the file. Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.  Once that is done ensure you have copied the latest MySQL or Postgresql JDBC driver into Apache Tomcat's **lib** folder.
 
-Here is the default settings in the **/etc/atomhopper/application-context.xml** file with H2 enabled:
+Here are the default settings in the **/etc/atomhopper/application-context.xml** file with H2 enabled:
 ```xml
     <!-- Start H2 Config -->
     <entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" />
@@ -305,4 +305,4 @@ Make sure this file exists and is readable by the user running the Atom Hopper i
 
 The log file will be located here: **/var/log/atomhopper.log**
 
-Head on over the [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper) page now.
+_Head on over to the [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper) page now._
