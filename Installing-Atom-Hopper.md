@@ -2,7 +2,7 @@
 
 You can install Atom Hopper by several methods:
 
-* embedded version (for testing and evaluation purposes only):#embedded
+* "embedded version (for testing and evaluation purposes only)":#embedded
 * via a WAR file (recommended)
 * via the source code (JAR)
 * via Resource Package Manager (RPM)
