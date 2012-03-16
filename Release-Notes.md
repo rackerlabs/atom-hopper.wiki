@@ -72,7 +72,7 @@ The following features have been added and tested for this release:
 
 ### Bug Fixes
 
-* Issue when using the same feed name with differing namespaces has been fixed
+* (FIXED) Issue when using the same feed name with differing namespaces
 
 ### In-Flight Features
 
@@ -209,9 +209,9 @@ The following features have been added and tested for this release:
 
 ### Bug Fixes
 
-* FIXED: Changing the servlet URL Pattern value from the default of /\* causes the ATOM entry self links to be incorrect
-* FIXED: When getting the feed page from the Hibernate data adapter there was no query criteria on the feed name (affects scenarios with multiple feeds)
-* FIXED: Criteria to query on feed name was not being applied to the getFeedPage method
+* (FIXED) Changing the servlet URL Pattern value from the default of /\* causes the ATOM entry self links to be incorrect
+* (FIXED) When getting the feed page from the Hibernate data adapter there was no query criteria on the feed name (affects scenarios with multiple feeds)
+* (FIXED) Criteria to query on feed name was not being applied to the getFeedPage method
 
 ### In-Flight Features
 
