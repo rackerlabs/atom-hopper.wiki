@@ -9,3 +9,4 @@ Welcome to the Atom Hopper wiki!
 * [Developer Set-Up Guide](https://github.com/rackspace/atom-hopper/wiki/Developer-Set-Up-Guide)
 * [HTTP Status Codes](https://github.com/rackspace/atom-hopper/wiki/HTTP-Status-Codes)
 * [Preliminary Performance Metrics](https://github.com/rackspace/atom-hopper/wiki/Testing-and-Performance-Metrics)
+* [FAQ](https://github.com/rackspace/atom-hopper/wiki/FAQ)
