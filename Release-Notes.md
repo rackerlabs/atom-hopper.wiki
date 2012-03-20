@@ -7,7 +7,7 @@ This release is focused on testing and bug fixes.
 
 The following features have been added and tested for this release:
 
-* In the feed head "oldest-entry" link has been renamed to "last" to be more ATOM complaint
+* In the feed head "oldest-entry" link has been renamed to "last" to be more ATOM compliant
 * Added "updated" element to the feed head
 * Added "self" link to the feed head
 * General code clean-up and adding of new tests
