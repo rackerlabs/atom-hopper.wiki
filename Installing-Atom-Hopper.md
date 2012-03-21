@@ -42,7 +42,7 @@ The first two arguments are not optional and must be set to either: **start** | 
 Example: java -jar AtomHopperServer.jar start
 </code></pre>
 
-###Arguments###
+####Arguments####
 
 <pre><code>-p (alias --port)</code></pre>
 This specifies the port number that Atom Hopper will listen to for incoming requests. If the port is not set, Atom Hopper will use a default port of 8080.
@@ -143,7 +143,7 @@ Assuming Atom Hopper needs to have its own url-pattern mapping you will also nee
             <param-name>atomhopper-url-pattern</param-name>
             <param-value></atom/param-value>
 
-            Note: There is not need for the asterix on the
+            Note: There is not need for the asterisk on the
             atomhopper-url-pattern param-value
 
         -->
