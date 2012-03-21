@@ -311,7 +311,7 @@ Atom Hopper uses Log4J and by default looks for the **log4j.properties** file in
 /etc/atomhopper/log4j.properties
 ```
 
-Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the file from [here](https://github.com/rackspace/atom-hopper/tree/master/server/src/main/resources) and just change its name to: **log4j.properties**
+Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the file template-log4j.properties from [here](https://github.com/rackspace/atom-hopper/tree/master/server/src/main/resources) and just change its name to: **log4j.properties**
 
 The log file will be located here: **/var/log/atomhopper.log**
 
