@@ -12,7 +12,7 @@ You can install Atom Hopper by several methods:
 
 Atom Hopper has been tested on Apple Mac OS X, Linux Centos 6+ and Ubuntu 10+.  
 
-Atom Hopper currently does not support Microsoft Windows and there are no current plans for it to do so.
+Atom Hopper does not support Microsoft Windows and there are no current plans for it to do so.
 
 ## Deployment Methods ##
 
