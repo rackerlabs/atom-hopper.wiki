@@ -173,7 +173,7 @@ With HTTP POST:
 
 ###Select Entries by Marker and Forward and Backward Paging###
 
-The direction parameter is either **forward** or **backward**.  If the marker is used then the direction must be specified as well.
+The direction parameter is either **forward** or **backward**.  If the marker is used then the direction should be specified or it will default to forward.
 
 **Forward**
 ```
