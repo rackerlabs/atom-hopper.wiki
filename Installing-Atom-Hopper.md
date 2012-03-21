@@ -195,7 +195,7 @@ The **whatsnew** is the namespace and the **products** is the feed.  The corresp
         </workspace>
     </atom-hopper-config>
 ```
-**NOTE:** The above file by default lives in the following folder: **/etc/atomhopper/atom-server.cfg.xml**
+**NOTE:** The above file by default lives in the following location: **/etc/atomhopper/atom-server.cfg.xml**
 
 Now, lets assume I also wanted to add not just new products but also a feed with the latest **news** inside Rackspace.  My configuration could look like the following:
 
