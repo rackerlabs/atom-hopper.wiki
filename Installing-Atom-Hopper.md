@@ -2,11 +2,11 @@
 
 You can install Atom Hopper by several methods:
 
-* [via a WAR file](#WAR) (recommended)
-* embedded version (for testing and evaluation purposes only)
-* via the source code (JAR)
-* via Resource Package Manager (RPM)
-* via Debian Package (DEB)
+* [WAR file](#WAR) (recommended)
+* [embedded version](#EMBED) (for testing and evaluation purposes only)
+* [source code](#JAR) (JAR)
+* [Resource Package Manager](#RPM) (RPM)
+* [Debian Package](#DEB) (DEB)
 
 **Note:** Atom Hopper has been tested on Apple Mac OS X, Linux Centos 6+ and Ubuntu 10+.  Atom Hopper currently does not support Microsoft Windows and there are no current plans to do so.
 
@@ -29,6 +29,7 @@ Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.propert
 
 **Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
+<a id="EMBED" />
 ###Embedded Installation Method###
 
 The embedded version of Atom Hopper is completely self-contained and requires nothing more than Oracle's JRE or the Open JDK version 1.6. Please keep in mind though that the embedded version is meant to be used to quickly get Atom Hopper up and running for testing and evaluation purposes.  For production environments you should use the WAR or RPM version of Atom Hopper.
@@ -55,6 +56,7 @@ This is the port used to communicate a shutdown request to the Atom Hopper serve
 <pre><code>Example: -s 8090</code></pre>
 This would specify that Atom Hopper should listen to port 8090 for the shutdown command.
 
+<a id="RPM" />
 ###RPM Installation Method###
 
 **Note:** To build the actual RPM file you must be on a Fedora or CentOS system.
@@ -91,6 +93,7 @@ Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.propert
 
 **Note:** The Atom Hopper RPM is not signed so you might need to override the warning that yum issues when attempting to install the RPM file.  Also, we rename the actual file as **ROOT.war** to simplify our deployment; you should probably change this in the Maven POM file to a name that suits you better.
 
+<a id="DEB" />
 ###Debian Installation Method###
 
 With this method, a single dpkg command installs Atom Hopper.
