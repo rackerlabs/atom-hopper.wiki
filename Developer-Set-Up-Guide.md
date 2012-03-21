@@ -18,7 +18,7 @@ Once this is all done:
 1. Clone the Atom Hopper project from github to a local working directory of your choice - for Mac users you can use the Mac Github tool (http://mac.github.com/)
 1. Open the project in your IDE, using the pom file as an external model.
 1. Copy the **/atomhopper/src/main/resources/META-INF/atom-server.cfg.xml** file from the code base to **/etc/atomhopper/atom-server.cfg.xml** locally.
-1. Copy the **/atomhopper/src/main/webapp/META-INF/application-context.xml** file from the code base to **/etc/atomhopper/application-context** locally.
+1. Copy the **/atomhopper/src/main/webapp/META-INF/application-context.xml** file from the code base to **/etc/atomhopper/application-context.xml** locally.
 1. Allow Tomcat to create files specific to the project by either:
  * Creating the directory **/opt/atomhopper/** and changing permissions to allow the account used to run Tomcat to read/write to it.
  * Changing the **/atomhopper/src/main/webapp/META-INF/application-context.xml** file to point to a location with sufficient permissions already. To do this change:
