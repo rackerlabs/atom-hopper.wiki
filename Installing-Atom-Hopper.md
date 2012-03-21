@@ -2,7 +2,7 @@
 
 You can install Atom Hopper by several methods:
 
-* via a WAR file (recommended)
+* [via a WAR file](#WAR) (recommended)
 * embedded version (for testing and evaluation purposes only)
 * via the source code (JAR)
 * via Resource Package Manager (RPM)
@@ -10,6 +10,7 @@ You can install Atom Hopper by several methods:
 
 **Note:** Atom Hopper has been tested on Apple Mac OS X, Linux Centos 6+ and Ubuntu 10+.  Atom Hopper currently does not support Microsoft Windows and there are no current plans to do so.
 
+<a id="WAR" />
 ###WAR Installation Method (Recommended)###
 
 You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet container such as Apache Tomcat, Eclipse Jetty, Glassfish, etc.  Atom Hopper has been tested on Apache Tomcat and Eclipse Jetty.  Follow the instructions for the HTTP server/servlet container and deploy the Atom Hopper WAR file just as you would any other application.
