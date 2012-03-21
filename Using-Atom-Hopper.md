@@ -167,7 +167,7 @@ With HTTP POST:
     <td>limit</td><td>The number of entries returned. If the entered limit is greater than the actual number of entries, the actual number of entries will be used.</td><td>0 to n</td><td>25</td>  
   </tr>
   <tr>
-      <td>format</td><td>Returns the feed in JSON format</td><td>json</td><td>(none)</td>
+      <td>format</td><td>Returns the feed in JSON format (Experimental)</td><td>json</td><td>(none)</td>
   </tr>
 </table>
 
@@ -231,13 +231,15 @@ To perform a search on multiple categories simply append additional categories. 
 http://localhost:8080/namespace/feed/?search=%2BCAT1%2BCAT5 
 ```
 
-###JSON Feed Returns###
+###JSON Feed Returns (Experimental)###
 
 You can receive a feed in [JSON](http://json.org/) format by doing the following:
 
 ```
 http://localhost:8080/namespace/feed/?format=json
 ```
+
+We use the [Abdera JSON Writer](https://cwiki.apache.org/ABDERA/json-serialization.html) to translate simple ATOM entries to JSON. Make sure to fully test this with your ATOM entries to ensure the JSON is properly matched.
 
 **Note:** If you want to embed JSON into an ATOM XML entry then make sure to wrap the JSON content in an XML CDATA section.
 
