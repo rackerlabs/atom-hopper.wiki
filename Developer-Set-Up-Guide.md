@@ -11,11 +11,7 @@ To get started developing on the Atom Hopper project you will need to have insta
 
 **Note:** If you are using Netbeans 7+ then you don't need to install Maven or Apache Tomcat as the Netbeans 7 installation already comes with those.
 
-If you are an Atom Hopper developer (committer) then make sure you have read-write access to:
-
-1. The Atom Hopper github account (https://github.com/rackspace/atom-hopper).
-1. The Version One Atom Hopper project (https://www15.v1host.com/RACKSPCE).
-1. The Atom Hopper wiki section (https://wiki.mosso.com/display/CT/Atom+Hopper).
+If you are an Atom Hopper developer (committer) then make sure you have read-write access to the Atom Hopper github account (https://github.com/rackspace/atom-hopper).
 
 Once this is all done:
 
