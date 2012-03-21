@@ -2,13 +2,31 @@
 
 You can install Atom Hopper by several methods:
 
-* embedded version (for testing and evaluation purposes only)
 * via a WAR file (recommended)
+* embedded version (for testing and evaluation purposes only)
 * via the source code (JAR)
 * via Resource Package Manager (RPM)
 * via Debian Package (DEB)
 
 **Note:** Atom Hopper has been tested on Apple Mac OS X, Linux Centos 6+ and Ubuntu 10+.  Atom Hopper currently does not support Microsoft Windows and there are no current plans to do so.
+
+###WAR Installation Method (Recommended)###
+
+You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet container such as Apache Tomcat, Eclipse Jetty, Glassfish, etc.  Atom Hopper has been tested on Apache Tomcat and Eclipse Jetty.  Follow the instructions for the HTTP server/servlet container and deploy the Atom Hopper WAR file just as you would any other application.
+
+If you wish to use H2 as your database then ensure the following path exists with permissions to read and write with the account you are using to run Apache Tomcat.
+
+Atom Hopper H2 database: **/opt/atomhopper**
+
+The following three paths (and files) must exist with permissions to read with the account you are using to run Apache Tomcat:
+
+Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
+
+Config file for setting up the default data adapter: **/etc/atomhopper/application-context.xml**
+
+Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper.log**
+
+**Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
 ###Embedded Installation Method###
 
@@ -35,24 +53,6 @@ This is the port used to communicate a shutdown request to the Atom Hopper serve
 
 <pre><code>Example: -s 8090</code></pre>
 This would specify that Atom Hopper should listen to port 8090 for the shutdown command.
-
-###WAR Installation Method (Recommended)###
-
-You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet container such as Apache Tomcat, Eclipse Jetty, Glassfish, etc.  Atom Hopper has been tested on Apache Tomcat and Eclipse Jetty.  Follow the instructions for the HTTP server/servlet container and deploy the Atom Hopper WAR file just as you would any other application.
-
-If you wish to use H2 as your database then ensure the following path exists with permissions to read and write with the account you are using to run Apache Tomcat.
-
-Atom Hopper H2 database: **/opt/atomhopper**
-
-The following three paths (and files) must exist with permissions to read with the account you are using to run Apache Tomcat:
-
-Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
-
-Config file for setting up the default data adapter: **/etc/atomhopper/application-context.xml**
-
-Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper.log**
-
-**Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
 ###RPM Installation Method###
 
