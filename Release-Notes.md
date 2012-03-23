@@ -16,7 +16,8 @@ The following features have been added and tested for this release:
 
 ### Bug Fixes
 
-* None
+* (FIXED) Issue where invalid values could be in limit parameter and cause HTTP 500 errors rather than HTTP 400
+* (FIXED) Issue where you could pass a UUID that is not valid in the current namespace/feed and it would still be returned
 
 ### In-Flight Features
 
