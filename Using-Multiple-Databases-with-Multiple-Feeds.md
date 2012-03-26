@@ -22,7 +22,7 @@ If I wanted to setup the above scenario my two configuration files would look li
         <author name="author"/>
     </defaults>
     <host domain="localhost"/>
-    <workspace resource="/myfeed/" title="My Feed>
+    <workspace resource="/myfeed/" title="My Feed">
         <feed resource="/events/" title="Events">
             <feed-source reference="hibernate-feed-source-pg1"/>
             <publisher reference="hibernate-feed-publisher-pg1"/>
