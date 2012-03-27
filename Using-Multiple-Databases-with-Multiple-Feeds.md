@@ -129,4 +129,4 @@ xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.sprin
 </beans>
 ```
 
-This sets up three databases which are then mapped to the three feeds.  In this case I have two PostgreSQL databases and one MySQL database.  Make sure if your using multiple databases that your Apache Tomcat (or whatever application server your using) has the JDBC drivers in the classpath.  For Apache Tomcat you can put the JDBC drivers for PostgreSQL and MySQL in the **lib** folder.
+This sets up three databases which are then mapped to the three feeds.  In this case I have two PostgreSQL databases and one MySQL database.  If you're using multiple databases, make sure that your Apache Tomcat (or whatever application server your using) has the JDBC drivers in the classpath.  For Apache Tomcat you can put the JDBC drivers for PostgreSQL and MySQL in the **lib** folder.
