@@ -124,7 +124,7 @@ http://localhost:8080/namespace/feed/
 
 Within the feed head are several links similar to those below:
 ```
-<link href="http://localhost/ah-war-0.10.2-SNAPSHOT/namespace/feed/entries/urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel=last" />
+<link href="http://localhost/ah-war-0.10.2-SNAPSHOT/namespace/feed/entries/urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel="last" />
 <link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/" rel="current" />
 <link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/?marker=urn%3Auuid%3A75ff4c06-aeda-4981-a608-ea257149ee51" rel="next" />
 ```
