@@ -1,5 +1,5 @@
 # Release Notes
-## Release 1.0.0 (In Progress)
+## Release 1.0.0 (3/29/2012)
 
 This release is focused on testing and bug fixes.
 
@@ -28,9 +28,9 @@ The following features have been added and tested for this release:
 
 The following bugs are known and will be fixed in future releases:
 
-* The author value for the feed is not displayed
-* Feed header links are getting &amp; values incrementally added
-* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon
+* The author value for the feed is not displayed (non-critical)
+* Feed header links are getting &amp; values incrementally added (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching is an experimental feature)
 
 ----
 ## Release 0.11.0 (3/2/2012)
