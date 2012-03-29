@@ -29,6 +29,8 @@ The following features have been added and tested for this release:
 The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed
+* Feed header links are getting &amp; values incrementally added
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon
 
 ----
 ## Release 0.11.0 (3/2/2012)
