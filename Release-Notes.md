@@ -1,7 +1,7 @@
 # Release Notes
 ## Release 1.0.0 (3/30/2012)
 
-This release is focused on testing and bug fixes.
+This release was focused on testing and bug fixes.
 
 ### New Features
 
