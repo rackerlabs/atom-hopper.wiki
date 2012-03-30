@@ -1,5 +1,5 @@
 # Release Notes
-## Release 1.0.0 (In Progress)
+## Release 1.0.0 (3/30/2012)
 
 This release is focused on testing and bug fixes.
 
