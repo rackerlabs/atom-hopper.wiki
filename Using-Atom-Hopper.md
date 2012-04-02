@@ -177,15 +177,19 @@ We use the [Abdera JSON Writer](https://cwiki.apache.org/ABDERA/json-serializati
 
 **Note:** If you want to embed JSON into an ATOM XML entry then make sure to wrap the JSON content in an XML CDATA section.
 
-###Weak eTag Support###
+###Weak ETag Support###
 
-Atom Hopper supports weak eTags.  Weak eTags are sent back in the HTTP header with a name of Etag.  A weak eTag for a feed containing more than one ATOM entry looks like this:
+Atom Hopper supports weak entity tags (ETags).  
+An ETag identitifies a specific version of a feed. When the content of the feed changes, a different ETag is assigned. This is an efficient way of checking whether a previously-processed feed has changed.
+Weak ETags are sent back in the HTTP header with a name of ETag.  
+
+A weak ETag for a feed containing more than one ATOM entry looks like this:
 
 ```
 W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:def3ba91-799f-4347-833e-d9a97d3359dc"
 ```
 
-A weak eTag for a feed with only one ATOM entry looks like this:
+A weak ETag for a feed with only one ATOM entry looks like this:
 ```
 W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76"
 ```
