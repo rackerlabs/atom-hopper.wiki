@@ -121,7 +121,7 @@ http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-28
 http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward 
 ```
 
-The limit parameter may be used to specify the number of entries to return. By default this limit is set to 25.  the minimum limit is 1 and te maximum is 10000.
+The limit parameter may be used to specify the number of entries to return. By default this limit is set to 25.  The minimum limit is 1 and the maximum is 10000.
 
 **This example shows a marker set and the limit set to 50, paging forward**
 ```
