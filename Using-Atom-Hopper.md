@@ -44,6 +44,8 @@ To add categories to an ATOM entry you must include the category element along w
 <category term="mycategory1" />
 <category term="mycategory2" />
 ```
+Note: Category tags are case sensitive.
+
 
 ###Getting the Feed###
 
