@@ -68,6 +68,8 @@ Atom Hopper will generate the timestamp for the entry at the time the entry is r
 Example:
 `<updated>2011-09-14T18:50:13.128Z</updated>`
 
+Note: this timestamp is in UTC, denoted by the z (zulu) on the end of the string. 
+
 
 ## Atom Feed Order
 
