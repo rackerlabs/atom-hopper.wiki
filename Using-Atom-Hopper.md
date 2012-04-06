@@ -100,7 +100,7 @@ With HTTP POST:
     <td>direction</td><td>The direction from the current marker (or entry) to start getting more entries from</td><td>forward | backward</td><td>forward</td>
   </tr>
   <tr>
-    <td>limit</td><td>The number of entries returned. If the entered limit is greater than the actual number of entries, the actual number of entries will be used.</td><td>1 to 10000</td><td>25</td>  
+    <td>limit</td><td>The number of entries returned. If the entered limit is greater than the actual number of entries, the actual number of entries will be used.</td><td>1 to 1000</td><td>25</td>  
   </tr>
   <tr>
       <td>format</td><td>Returns the feed in JSON format (Experimental)</td><td>json</td><td>(none)</td>
@@ -121,7 +121,7 @@ http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-28
 http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward 
 ```
 
-The limit parameter may be used to specify the number of entries to return. By default this limit is set to 25.  The minimum limit is 1 and the maximum is 10000.
+The limit parameter may be used to specify the number of entries to return. By default this limit is set to 25.  The minimum limit is 1 and the maximum is 1000.
 
 **This example shows a marker set and the limit set to 50, paging forward**
 ```
