@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 1.1.0 (In Progress - Support for Non-RDMS + Categories)
+## Release 1.1.0 (In Progress)
 
 This release is focused on support for a non-RDMS data adapter and full category search support.
 
