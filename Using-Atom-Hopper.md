@@ -196,6 +196,11 @@ A weak ETag for a feed with only one ATOM entry looks like this:
 W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76"
 ```
 
+There are a couple scenarios where an eTag will not be returned:
+
+1. If the feed is empty
+2. If you use a marker and set the direction as forward and no entries exists after that marker
+
 ###Getting the Atom Hopper Version Information###
 
 When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to find out what version of Atom Hopper you are running by using the following URL (modify the URL to suit your environment):
