@@ -1,4 +1,33 @@
 # Release Notes
+
+## Release 1.1.0 (In Progress - Support for Non-RDMS + Categories)
+
+This release is focused on support for a non-RDMS data adapter and full category search support.
+
+### New Features
+
+The following features have been added and tested for this release:
+
+* 
+
+### Bug Fixes
+
+* 
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* Feed header links are getting &amp; values incrementally added (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching is an experimental feature)
+
+----
+
 ## Release 1.0.0 (3/30/2012)
 
 This release was focused on testing and bug fixes.
