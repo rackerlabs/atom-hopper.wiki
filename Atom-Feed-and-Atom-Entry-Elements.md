@@ -73,4 +73,4 @@ Note: this timestamp is in UTC, denoted by the z (zulu) on the end of the string
 
 ## Atom Feed Order
 
-Atom Feeds are returned in FIFO (first-in, first-out) order only.
+Atom Feeds are returned in LIFO (last-in, first-out) order only.
