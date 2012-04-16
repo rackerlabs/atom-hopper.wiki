@@ -8,11 +8,36 @@ This release is focused on support for a non-RDMS data adapter and full category
 
 The following features have been added and tested for this release:
 
-* 
+* None
 
 ### Bug Fixes
 
-* Fixed bug: Feed header links are getting &amp; values incrementally added (non-critical)
+* None
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching is an experimental feature)
+
+----
+
+## Release 1.0.1 (4/16/2012)
+
+This release was focused on a bug fix.
+
+### New Features
+
+* None
+
+### Bug Fixes
+
+* (FIXED) Issue where the feed header links are getting &amp; values incrementally added
 
 ### In-Flight Features
 
