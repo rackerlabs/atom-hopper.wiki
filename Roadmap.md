@@ -1,4 +1,6 @@
-Upcoming Releases
+# Atom Hopper Roadmap
+
+The following table outlines our roadmap for future Atom Hopper releases. The order in which we complete this work is subject to change based on new feature requests and other factors.
 
 <table><tr><th>Release</th><th>Key Feature</th></tr>
 <tr><td>1.1.0</td><td>Support for Non-RDMS + Categories</td></tr>
