@@ -33,7 +33,7 @@ Config file for setting up the default data adapter: **/etc/atomhopper/applicati
 
 Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper.log**
 
-**Note:*** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
+**Note:** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
 <a name="EMBED" />
 ###Embedded Installation Method###
@@ -44,11 +44,9 @@ The AtomHopperServer.jar (this is the Jetty embedded version) currently takes th
 
 The first two arguments are not optional and must be set to either: **start** | **stop**
 
-<pre><code>
-Example: java -jar AtomHopperServer.jar start
-</code></pre>
+<pre><code>Example: java -jar AtomHopperServer.jar start</code></pre>
 
-####Arguments####
+**Arguments**
 
 <pre><code>-p (alias --port)</code></pre>
 This specifies the port number that Atom Hopper will listen to for incoming requests. If the port is not set, Atom Hopper will use a default port of 8080.
@@ -107,6 +105,7 @@ Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.propert
 With this method, a single dpkg command installs Atom Hopper.
 
 Required operating environment:
+
 * A supported operating system:
         Debian 6.0
 * Oracle's 1.6 JRE must be installed before running the DEB file
@@ -178,6 +177,7 @@ http://mydomain.com/whatsnew/products/
 ```
 
 The **whatsnew** is the namespace and the **products** is the feed.  The corresponding atom-server.cfg.xml would look like this:
+
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
     <atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://w$
@@ -197,6 +197,7 @@ The **whatsnew** is the namespace and the **products** is the feed.  The corresp
         </workspace>
     </atom-hopper-config>
 ```
+
 **NOTE:** The above file by default lives in the following location: **/etc/atomhopper/atom-server.cfg.xml**
 
 Now, lets assume I also wanted to add not just new products but also a feed with the latest **news** inside Rackspace.  My configuration could look like the following:
@@ -235,12 +236,12 @@ http://mydomain.com/whatsnew/news/
 <host domain="atomhopper.org:8080" />
 ```
 
-----
-## Database Configuration
+## Database Configuration ##
 
 The **/etc/atomhopper/application-context.xml** file also has the settings for connection pooling as well as some defaults to connect to other databases.  By default Atom Hopper is configured to connect to a local [H2 Database](http://www.h2database.com/); the database will be created if it doesn't exist.  You can easily modify the **application-context.xml** file to support other databases and in fact MySQL and Postgresql databases are already in the file. Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.  Once that is done ensure you have copied the latest MySQL or Postgresql JDBC driver into Apache Tomcat's **lib** folder.
 
 Here are the default settings in the **/etc/atomhopper/application-context.xml** file with H2 enabled:
+
 ```xml
     <!-- Start H2 Config -->
     <entry key="hibernate.connection.url" value="jdbc:h2:/opt/atomhopper/atom-hopper-db" />
