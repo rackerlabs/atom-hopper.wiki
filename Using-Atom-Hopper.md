@@ -34,6 +34,7 @@ Atom Hopper can query based upon **Categories** (see further below for an exampl
 To add categories to an ATOM entry you must include the category element along with a **term** attribute:
 
 **Single Category**
+
 ```xml
 <category term="mycategory1" />
 ```
