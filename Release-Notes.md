@@ -27,6 +27,31 @@ The following bugs are known and will be fixed in future releases:
 
 ----
 
+## Release 1.0.2 (4/19/2012)
+
+This release was focused on a bug fix.
+
+### New Features
+
+* None
+
+### Bug Fixes
+
+* (FIXED) Issue where multiple databases with same feed name were causing ATOM entries to persist to the same database
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching is an experimental feature)
+
+----
+
 ## Release 1.0.1 (4/16/2012)
 
 This release was focused on a bug fix.
