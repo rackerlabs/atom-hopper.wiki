@@ -29,7 +29,7 @@ The following three paths (and files) must exist with permissions to read with t
 
 Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
 
-Config file for setting up the default data adapter: **/etc/atomhopper/application-context.xml**
+Config file for setting up the Hibernate data adapter: **/etc/atomhopper/application-context.xml**
 
 Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper.log**
 
@@ -91,7 +91,7 @@ Atom Hopper H2 database: **/opt/atomhopper**
 
 Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
 
-Config file for setting up the default data adapter: **/etc/atomhopper/application-context.xml**
+Config file for setting up the Hibernate data adapter: **/etc/atomhopper/application-context.xml**
 
 Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties**
 
