@@ -1,4 +1,4 @@
-With the default data adapter you can setup Atom Hopper to use multiple databases per feed.  What this means is that you can have the following scenario:
+With the a supported data adapter you can setup Atom Hopper to use multiple databases per feed.  What this means is that you can have the following scenario:
 
 ```
 http://localhost/myfeed/events/ = maps to PostgreSQL Server 1
@@ -6,7 +6,7 @@ http://localhost/something/alerts/ = maps to MySQL Server 1
 http://localhost/hello/world/ = maps to PostgreSQL Server 2
 ```
 
-In the situation above you have three unique feeds, each mapped to a different database server.  Since the Atom Hopper default data adapter is written using [Hibernate](http://hibernate.org) you only need to modify two files in Atom Hopper to achieve the above scenario.
+In the situation above you have three unique feeds, each mapped to a different database server.  Since the Atom Hopper supports many types of data adapters, using the [Hibernate](http://hibernate.org) one you only need to modify two files in Atom Hopper to achieve the above scenario.
 
 * **atom-server.cfg.xml** this file allows you to setup a single feed or multiple feed configurations
 * **application-context.xml** this file is where you setup the configuration to connect to a single or multiple database backends
