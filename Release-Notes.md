@@ -8,7 +8,7 @@ This release is focused on support for a non-RDMS data adapter and full category
 
 The following features have been added and tested for this release:
 
-* None
+* MongoDB data adapter - this adds support for the MongoDB NoSQL database as an additional data adapter
 
 ### Bug Fixes
 
@@ -23,7 +23,7 @@ The following features have been added and tested for this release:
 The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed (non-critical)
-* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching is an experimental feature)
+* (This only affects the Hibernate data adapter) Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching with Hibernate is an experimental feature)
 
 ----
 
