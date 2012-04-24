@@ -12,3 +12,4 @@ Welcome to the Atom Hopper wiki!
 * [Preliminary Performance Metrics](https://github.com/rackspace/atom-hopper/wiki/Testing-and-Performance-Metrics)
 * [FAQ](https://github.com/rackspace/atom-hopper/wiki/FAQ)
 * [Follow Atom Hopper on Twitter](https://twitter.com/#!/atomhopper)
+* [Atom Hopper Blog Articles](http://www.giantflyingsaucer.com/blog/?cat=53)
