@@ -1,6 +1,6 @@
 # Preliminary Performance Metrics
 
-These tests should not be taken as the absolute truth at this point but are some good **preliminary** numbers to look over.
+**Note:** These tests should not be taken as the absolute truth at this point but are some good **preliminary** numbers to look over. This benchmark is only for the Hibernate data adapter, we will update this page when we have initial benchmark numbers for the MongoDB data adapter.
 
 Something to keep in mind: This test used the default settings for the databases (H2, MySQL, Postgresql), Tomcat 7, and Atom Hopper version 0.9.5.  A production deployment of Atom Hopper should be using actual servers and tuned read/write databases in addition to a caching layer.
 
