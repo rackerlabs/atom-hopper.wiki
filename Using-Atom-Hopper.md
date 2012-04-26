@@ -72,8 +72,6 @@ Within the feed head are several links similar to those below:
 
 * The **next** link allows you to page to the next page of ATOM entries. 
 
-A **previous** link may also appear, allowing you to page backwards if there are ATOM entries prior to the entries you're currently viewing.
-
 ###Self Referencing Links with HTTP/HTTPS###
 
 You will notice when the ATOM feed is returned each ATOM entry will have a self-referencing link. The appearance of your self-referencing ATOM entry links will depend upon whether you use HTTP or HTTPS.
