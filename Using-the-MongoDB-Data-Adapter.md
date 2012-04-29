@@ -2,6 +2,8 @@
 
 **Note:** The MongoDB Data Adapter is currently untested and is not production ready at this time.  For production needs please use the Hibernate data adapter.
 
+For better HTTP GET performance make sure to add an index on **DateLastUpdated**.
+
 The MongoDB data adapter ships with Atom hopper version 1.1.0 and above.  You can turn on the MongoDB data adapter easily following these steps:
 
 * Make sure MongoDB is installed and running where it can be seen by Atom Hopper
