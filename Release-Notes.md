@@ -2,7 +2,7 @@
 
 ## Release 1.1.0 (In Progress)
 
-This release is focused on support for a non-RDMS data adapter and full category search support.
+This release is focused on updates to the Next, Previous, and First links in the feed head.  It also includes in-progress support for a non-RDMS data adapter and full category search.
 
 ### New Features
 
