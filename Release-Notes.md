@@ -9,6 +9,13 @@ This release is focused on updates to the Next, Previous, and First links in the
 The following features have been added and tested for this release:
 
 * MongoDB data adapter - this adds support for the MongoDB NoSQL database as an additional data adapter
+* Next, Previous and Last links in the feed header have been updated to work more similar to other ATOM feeds
+
+### Removals
+
+The following have been removed in this release:
+
+* C3P0 connection pooling has been removed
 
 ### Bug Fixes
 
