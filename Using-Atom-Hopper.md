@@ -72,6 +72,10 @@ Within the feed head are several links similar to those below:
 
 * The **next** link allows you to page to the next page of ATOM entries. 
 
+### Atom Hopper version 1.1.0 Changes
+
+----
+
 **Note:** Starting with Atom Hopper version 1.1.0 we have moved to a paging system to navigate through a feed.  You will now see a **previous**, **next**, and **last** set of links when they are applicable.  The feed header in version 1.1.0+ will look like the following:
 
 ```
@@ -81,7 +85,11 @@ Within the feed head are several links similar to those below:
 <link href="http://localhost:8080/namespace/feed/" rel="current" />
 ```
 
-**Note:** For version 1.1.0 of Atom Hopper these following links will be used:
+For version 1.1.0 of Atom Hopper these following links will be used:
+
+* The **self** links to the feed.
+
+* The **current** links to what you currently viewing, it is the link you can use to get back to this same spot in the feed.
 
 * The **last** links to the last page of ATOM entries in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
 
@@ -90,6 +98,8 @@ Within the feed head are several links similar to those below:
 * The **next** link allows you to page to the next page of ATOM entries. When you get to the end of the feed this link will not be present.
 
 * The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
+
+----
 
 ###Self Referencing Links with HTTP/HTTPS###
 
