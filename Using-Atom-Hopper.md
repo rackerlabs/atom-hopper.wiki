@@ -79,10 +79,12 @@ Within the feed head are several links similar to those below:
 **Note:** Starting with Atom Hopper version 1.1.0 we have moved to a paging system to navigate through a feed.  You will now see a **previous**, **next**, and **last** set of links when they are applicable.  The feed header in version 1.1.0+ will look like the following:
 
 ```
-<link href="http://localhost//namespace/feed/?marker=urn:uuid:45ff4c16-aada-4981-a608-bb254329fa77&direction=backward" rel="last" />
-<link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51&direction=backward" rel="next" />
-<link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:32bf4d01-fbdc-4321-a632-ea257132cd29&direction=forward" rel="previous" />
-<link href="http://localhost:8080/namespace/feed/" rel="current" />
+  <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward" rel="previous" />
+  <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:2de9cd50-5665-48f2-be91-d8fe06fdc471&amp;limit=25&amp;search=&amp;direction=backward" rel="next" />
+  <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:580ea828-67a7-4f96-8c69-b4d05e81e0fa&amp;limit=25&amp;search=&amp;direction=backward" rel="last" />
+  <updated>2012-05-04T19:18:02.601Z</updated>
+  <link href="http://localhost:8080/namespace/feed/" rel="current" />
+  <link href="http://localhost:8080/namespace/feed/" rel="self" />
 ```
 
 For version 1.1.0 of Atom Hopper these following links will be used:
