@@ -50,7 +50,7 @@ Note: Category tags are case sensitive.
 
 ###Getting the Feed###
 
-An **HTTP GET** is used to retrieve the ATOM feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for a specific entry, forward and backward paging, category searches, and JSON feed returns.
+An **HTTP GET** is used to retrieve the ATOM feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for a specific entry, forward and backward paging, category searches, and JSON feed returns (experimental).
 
 To get the feed on a default installation perform an HTTP GET against the following URL:
 
@@ -61,9 +61,9 @@ http://localhost:8080/namespace/feed/
 Within the feed head are several links similar to those below:
 
 ```
-<link href="http://localhost/ah-war-0.10.2-SNAPSHOT/namespace/feed/entries/urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel="last" />
-<link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/" rel="current" />
-<link href="http://localhost:8080/ah-war-0.10.2-SNAPSHOT/namespace/feed/?marker=urn%3Auuid%3A75ff4c06-aeda-4981-a608-ea257149ee51" rel="next" />
+<link href="http://localhost//namespace/feed/entries/urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel="last" />
+<link href="http://localhost:8080/namespace/feed/" rel="current" />
+<link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel="next" />
 ```
 
 * The **last** links to the oldest (very first) ATOM entry in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
@@ -71,6 +71,25 @@ Within the feed head are several links similar to those below:
 * The **current** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
 
 * The **next** link allows you to page to the next page of ATOM entries. 
+
+**Note:** Starting with Atom Hopper version 1.1.0 we have moved to a paging system to navigate through a feed.  You will now see a **previous**, **next**, and **last** set of links when they are applicable.  The feed header in version 1.1.0+ will look like the following:
+
+```
+<link href="http://localhost//namespace/feed/?marker=urn:uuid:45ff4c16-aada-4981-a608-bb254329fa77&direction=backward" rel="last" />
+<link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51&direction=backward" rel="next" />
+<link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:32bf4d01-fbdc-4321-a632-ea257132cd29&direction=forward" rel="previous" />
+<link href="http://localhost:8080/namespace/feed/" rel="current" />
+```
+
+**Note:** For version 1.1.0 of Atom Hopper these following links will be used:
+
+* The **last** links to the last page of ATOM entries in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
+
+* The **current** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
+
+* The **next** link allows you to page to the next page of ATOM entries. When you get to the end of the feed this link will not be present.
+
+* The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
 
 ###Self Referencing Links with HTTP/HTTPS###
 
