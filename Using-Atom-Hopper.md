@@ -82,7 +82,6 @@ Within the feed head are several links similar to those below:
   <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward" rel="previous" />
   <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:2de9cd50-5665-48f2-be91-d8fe06fdc471&amp;limit=25&amp;search=&amp;direction=backward" rel="next" />
   <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:580ea828-67a7-4f96-8c69-b4d05e81e0fa&amp;limit=25&amp;search=&amp;direction=backward" rel="last" />
-  <updated>2012-05-04T19:18:02.601Z</updated>
   <link href="http://localhost:8080/namespace/feed/" rel="current" />
   <link href="http://localhost:8080/namespace/feed/" rel="self" />
 ```
