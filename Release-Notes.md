@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 1.1.0 (In Progress)
+## Release 1.1.0 (5/14/2012)
 
 This release is focused on updates to the Next, Previous, and First links in the feed head.  It also includes in-progress support for a non-RDMS data adapter and full category search.
 
