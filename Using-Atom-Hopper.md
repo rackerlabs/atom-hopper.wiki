@@ -251,3 +251,23 @@ You will get a response similar to the following:
 ```
 {"version":"0.10.2-SNAPSHOT","groupId":"org.atomhopper","artifactId":"ah-war"}
 ```
+
+###Ensure that Atom Hopper logging is working###
+
+When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to verify logging is working (assuming your **Log4J** file is formatted correctly and in the **/etc/atomhopper/** folder) by using the following URL (modify the URL to suit your environment):
+
+```
+http://localhost:8080/however-you-have-atomhopper-mapped/logtest
+```
+
+The important thing to note from above is:
+
+```
+/logtest
+```
+
+You will get a response similar to the following:
+
+```
+["The following are messages entered into logging","Test entry for INFO logging","Test entry for WARN logging","Test entry for DEBUG logging","Test entry for ERROR logging"]
+```
