@@ -1,5 +1,32 @@
 # Release Notes
 
+## Release 1.1.1 (In Progress)
+
+This release is focused on adding additional JMeter tests.
+
+### New Features
+
+The following features have been added and tested for this release:
+
+* A new servlet has been created and mapped that points to /logtest in the web.xml file.  This allows a quick test to ensure log files are being updated.
+
+### Bug Fixes
+
+* None
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* (This only affects the Hibernate data adapter) Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching with Hibernate is an experimental feature)
+
+----
+
 ## Release 1.1.0 (5/14/2012)
 
 This release is focused on updates to the Next, Previous, and First links in the feed head.  It also includes in-progress support for a non-RDMS data adapter and full category search.
