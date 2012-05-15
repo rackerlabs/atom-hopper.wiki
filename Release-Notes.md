@@ -8,7 +8,7 @@ This release is focused on adding additional JMeter tests.
 
 The following features have been added and tested for this release:
 
-* A new servlet has been created and mapped that points to /logtest in the web.xml file.  This allows a quick test to ensure log files are being updated.
+* A new servlet has been created and mapped that points to **/logtest** in the **web.xml** file.  This allows a quick test to ensure log files are being updated.
 
 ### Bug Fixes
 
