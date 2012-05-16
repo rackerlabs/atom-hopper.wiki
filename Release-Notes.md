@@ -1,8 +1,8 @@
 # Release Notes
 
-## Release 1.1.1 (In Progress)
+## Release 1.1.1 (5/16/2012)
 
-This release is focused on adding additional JMeter tests.
+This release is focused on adding a new servlet to ensure logging is functioning and configured correctly.
 
 ### New Features
 
