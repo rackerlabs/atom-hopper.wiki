@@ -1,5 +1,30 @@
 # Release Notes
 
+## Release 1.1.2 (In Progress)
+
+### New Features
+
+The following features have been added and tested for this release:
+
+* None
+
+### Bug Fixes
+
+* (FIXED) Issue where an empty POST (no valid ATOM XML) returned an HTTP 500 instead of HTTP 422
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* (This only affects the Hibernate data adapter) Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching with Hibernate is an experimental feature)
+
+----
+
 ## Release 1.1.1 (5/16/2012)
 
 This release is focused on adding a new servlet to ensure logging is functioning and configured correctly.
