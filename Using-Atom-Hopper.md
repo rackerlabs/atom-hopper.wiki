@@ -68,7 +68,7 @@ Within the feed head are several links similar to those below:
 
 * The **last** links to the oldest (very first) ATOM entry in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
 
-* The **current** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
+* The **self** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
 
 * The **next** link allows you to page to the next page of ATOM entries. 
 
@@ -88,13 +88,11 @@ Within the feed head are several links similar to those below:
 
 For version 1.1.0 of Atom Hopper these following links will be used:
 
-* The **self** links to the feed.
-
-* The **current** links to what you currently viewing, it is the link you can use to get back to this same spot in the feed.
+* The **current** links to the feed.
 
 * The **last** links to the last page of ATOM entries in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
 
-* The **current** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
+* The **self** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
 
 * The **next** link allows you to page to the next page of ATOM entries. When you get to the end of the feed this link will not be present.
 
