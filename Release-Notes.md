@@ -6,7 +6,7 @@
 
 The following features have been added and tested for this release:
 
-* None
+* Ability to force links (feed header links and self references in the ATOM entries) to use HTTP or HTTPS, this allows for a configuration where incoming requests are via SSL but get terminated as SSL by a load balancer, etc.
 
 ### Bug Fixes
 
