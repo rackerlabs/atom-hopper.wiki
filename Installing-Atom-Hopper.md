@@ -185,7 +185,7 @@ The **whatsnew** is the namespace and the **products** is the feed.  The corresp
             <author name="Atom Hopper" />
         </defaults>
 
-        <host domain="mydomain.com" />
+        <host domain="mydomain.com" scheme="http" />
 
         <workspace title="Whats New" resource="/whatsnew/">
             <categories-descriptor reference="workspace-categories-descriptor" />
@@ -213,7 +213,7 @@ http://mydomain.com/whatsnew/news/
             <author name="Atom Hopper" />
         </defaults>
 
-        <host domain="mydomain.com" />
+        <host domain="mydomain.com" scheme="http" />
 
         <workspace title="Whats New" resource="/whatsnew/">
             <categories-descriptor reference="workspace-categories-descriptor" />
@@ -230,10 +230,26 @@ http://mydomain.com/whatsnew/news/
     </atom-hopper-config>
 ```
 
-**NOTE:** Make sure to properly set the domain information with the domain or IP address as well as port number where your Atom Hopper server lives.  For example, if my domain is atomhopper.org and the port is 8080 then I would need to set the following:
+## Domain and Scheme configuration
+
+Make sure to set the domain information with the domain or IP address as well as port number where your Atom Hopper server lives.  For example, if my domain is atomhopper.org and the port is 8080 then I would need to set the following:
 
 ```
-<host domain="atomhopper.org:8080" />
+<host domain="atomhopper.org:8080" scheme="http" />
+```
+
+The **scheme** value is either: **http** or **https**.  This is how your ATOM entries self referencing links and feed links will be generated.  The reasoning for this is if you are using a load balancer and it terminates SSL and then passes on the HTTP request you might want your feed and entry links to still point to HTTPS rather than the incoming HTTP.
+
+With HTTP:
+
+```
+<host domain="atomhopper.org:8080" scheme="http" />
+```
+
+With HTTPS:
+
+```
+<host domain="atomhopper.org:8080" scheme="https" />
 ```
 
 ## Database Configuration ##
