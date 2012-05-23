@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 1.1.2 (In Progress)
+## Release 1.1.2 (5/23/2012)
 
 ### New Features
 
@@ -11,6 +11,9 @@ The following features have been added and tested for this release:
 ### Bug Fixes
 
 * (FIXED) Issue where an empty POST (no valid ATOM XML) returned an HTTP 500 instead of HTTP 422
+* (FIXED) Issue where an HTTP 500 occurred when following the previous from the feed head
+* (FIXED) Issue with MongoDB last link when using search criteria, the search criteria was not applied so the paging was off
+* (FIXED) Issue with the feed self link (on feed head request it was defaulting to forward)
 
 ### In-Flight Features
 
