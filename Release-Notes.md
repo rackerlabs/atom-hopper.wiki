@@ -1,5 +1,30 @@
 # Release Notes
 
+## Release 1.1.3 (In Progress)
+
+### New Features
+
+The following features have been added and tested for this release:
+
+* Added example code to the application-context.xml for connecting to MongoDB using a replica set
+
+### Bug Fixes
+
+* None
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* (This only affects the Hibernate data adapter) Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (category searching with Hibernate is an experimental feature)
+
+----
+
 ## Release 1.1.2 (5/23/2012)
 
 ### New Features
