@@ -6,7 +6,8 @@
 
 The following features have been added and tested for this release:
 
-* Added example code to the application-context.xml for connecting to MongoDB using a replica set
+* Added example code to the application-context.xml for connecting to MongoDB using a replica set with authentication
+* Changed MongoDB data adapter to use one collection per feed to keep feeds in their own collection
 
 ### Bug Fixes
 
