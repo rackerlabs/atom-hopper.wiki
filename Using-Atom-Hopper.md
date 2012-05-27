@@ -89,13 +89,13 @@ When viewed in a web browser, the feed will return:
 
 To follow this link from a web browser:
 
-```xml
+```
 http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward
 ```
 
 It must be changed to:
 
-```xml
+```
 http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&limit=25&search=&direction=forward
 ```
 
