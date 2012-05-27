@@ -57,24 +57,6 @@ To get the feed on a default installation perform an HTTP GET against the follow
 http://localhost:8080/namespace/feed/ 
 ```
 
-Within the feed head are several links similar to those below:
-
-```
-<link href="http://localhost//namespace/feed/entries/urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel="last" />
-<link href="http://localhost:8080/namespace/feed/" rel="current" />
-<link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:75ff4c06-aeda-4981-a608-ea257149ee51" rel="next" />
-```
-
-* The **last** links to the oldest (very first) ATOM entry in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
-
-* The **self** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
-
-* The **next** link allows you to page to the next page of ATOM entries. 
-
-### Atom Hopper version 1.1.0 Changes
-
-----
-
 **Note:** Starting with Atom Hopper version 1.1.0 we have moved to a paging system to navigate through a feed.  You will now see a **previous**, **next**, and **last** set of links when they are applicable.  The feed header in version 1.1.0+ will look like the following:
 
 ```
@@ -97,20 +79,27 @@ For version 1.1.0 of Atom Hopper these following links will be used:
 
 * The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
 
-* **Warning:** Note that when viewed in a web browser or web tool such as Poster, each **&** characters in a link is returned as an HTML ampersand character code.  To follow the link in a web browser or web tool such as Poster, you **must** change each HTML ampersand character code to *&*.  When using Atom Hopper from an application, this will not occur.  For example:
+* **Warning:** Note that when viewed in a web browser or web tool such as Poster, each **&** characters in a link is returned as an HTML ampersand character code.  To follow the link in a web browser or web tool such as Poster, you **must** change each HTML ampersand character code to **&**.  When using Atom Hopper from an application, this will not occur.  For example:
 
-```
 When viewed in a web browser, the feed will return:
+
+```xml
   <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward" rel="previous" />
+```
 
 To follow this link from a web browser:
+
+```xml
 http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward
+```
 
 It must be changed to:
-http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&limit=25&search=&direction=forward
 
-This will not occur when using Atom Hopper from an application. 
+```xml
+http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&limit=25&search=&direction=forward
 ```
+
+This should not be a concern though when using an XML parser. 
 
 ----
 
