@@ -97,7 +97,18 @@ For version 1.1.0 of Atom Hopper these following links will be used:
 
 * The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
 
-* **Warning:** Note that the **&** is returned as **&amp;** when viewed in a web browser or web tool such as Poster.  To follow this link in a web browser or web tool such as Poster, you **must** change **&amp;** to *&*.  When using Atom Hopper from an application, this will not occur.
+* **Warning:** Note that the **&** is returned as an HTML ampersand character code when viewed in a web browser or web tool such as Poster.  To follow this link in a web browser or web tool such as Poster, you **must** change the HTML ampersand character code to *&*.  When using Atom Hopper from an application, this will not occur.  For example:
+
+```
+The feed will return:
+  <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward" rel="previous" />
+
+To follow this link from a web browser:
+http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward
+
+It must be changed to:
+http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&limit=25&search=&direction=forward
+```
 
 ----
 
