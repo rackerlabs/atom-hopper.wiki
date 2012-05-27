@@ -97,6 +97,8 @@ For version 1.1.0 of Atom Hopper these following links will be used:
 
 * The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
 
+* Note that the **&** is returned as **&amp;** when viewed in a web browser or web tool such as Poster.  To follow this link in a web browser or web tool such as Poster, you **must** change **&amp;** to *&*.  When using Atom Hopper from an application, this will not occur.
+
 ----
 
 ###Self Referencing Links with HTTP/HTTPS###
