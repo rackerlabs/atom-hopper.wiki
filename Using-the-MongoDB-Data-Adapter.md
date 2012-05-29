@@ -6,7 +6,7 @@ For better HTTP GET performance make sure to add an index on **DateLastUpdated**
 
 The MongoDB data adapter ships with Atom hopper version 1.1.0 and above.  You can turn on the MongoDB data adapter easily following these steps:
 
-* Make sure MongoDB is installed and running where it can be seen by Atom Hopper
+* Make sure MongoDB is installed and running where it can be seen by Atom Hopper.  The default **dbname** is **atomhopper**
 * By default the configuration file **application-context.xml** will use a username/password to connect to MongoDB - you can remove this if you don't need it
 * Go to the location where the Atom Hopper configuration files are located, by default this path is: **/etc/atomhopper**
 * Edit the **application-context.xml** file so it looks similar to the following (edit as needed to suit your particular needs):
@@ -94,3 +94,17 @@ Matches what is specified in the **application-context.xml** file.
 ```
 
 If Atom Hopper is currently running you will need to restart it for the changes to take effect.
+
+For each feed you configure Atom Hopper will create a corresponding collection in MongoDB.  So if you have the following feeds:
+
+```
+http://localhost:8080/namespace/feed1/
+http://localhost:8080/namespace/feed2/
+http://localhost:8080/cloud/servers/status/
+```
+
+Given the above, you will end up with the following collections in MongoDB:
+
+* namespace.feed1
+* namespace.feed2
+* cloud.servers.status
