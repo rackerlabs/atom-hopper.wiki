@@ -1,8 +1,8 @@
 # Preliminary Performance Metrics
 
-**Note:** These tests should not be taken as the absolute truth at this point but are some good **preliminary** numbers to look over. This benchmark is only for the Hibernate data adapter, we will update this page when we have initial benchmark numbers for the MongoDB data adapter.
+**Note:** These tests should not be taken as the absolute truth at this point but are some good **preliminary** numbers to look over. This benchmark is the Hibernate and MongoDB data adapters.
 
-Something to keep in mind: This test used the default settings for the databases (H2, MySQL, Postgresql), Tomcat 7, and Atom Hopper version 0.9.5.  A production deployment of Atom Hopper should be using actual servers and tuned read/write databases in addition to a caching layer.
+Something to keep in mind: This test used the default settings for the databases (H2, MySQL, Postgresql, andMongoDB), Tomcat 7, and Atom Hopper version 0.9.5 (for Hibernate) and Atom Hopper version 1.1.0 for MongoDB.  A production deployment of Atom Hopper should be using actual servers and tuned read/write databases in addition to a caching layer.
 
 The specs of the testing hardware were as follows:
 
@@ -20,8 +20,9 @@ The **POST** tests (inserts) used a 4K payload.
 <tr><td>Postgresql</td><td>1341.0</td><td>13.6</td></tr>
 <tr><td>MySQL</td><td>746.0</td><td>40.3</td></tr>
 <tr><td>H2</td><td>654.0</td><td>6.7 - 50.1 *</td></tr>
+<tr><td>MongoDB</td><td>3327.7</td><td>250.7</td></tr>
 </table>
 
 *H2, MySQL and Postgres performance greatly varied on the size of the database: the larger the database grew, the worse performance became. With 5+ million rows, you should expect some read delays; with 30+ million rows, a read could take up to 6 seconds to return the feed.  Write speeds seemed to be mostly unaffected as the database grew in size.
 
-The best result for **POST** against Postgresql was **1560 requests per second**.  Each test was conducted with JMeter.
+Each test was conducted with JMeter.
