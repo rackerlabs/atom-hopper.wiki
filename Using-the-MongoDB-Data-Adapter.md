@@ -7,6 +7,7 @@ For better HTTP GET performance make sure to add an index on **DateLastUpdated**
 The MongoDB data adapter ships with Atom hopper version 1.1.0 and above.  You can turn on the MongoDB data adapter easily following these steps:
 
 * Make sure MongoDB is installed and running where it can be seen by Atom Hopper
+* By default the configuration file **application-context.xml** will use a username/password to connect to MongoDB - you can remove this if you don't need it
 * Go to the location where the Atom Hopper configuration files are located, by default this path is: **/etc/atomhopper**
 * Edit the **application-context.xml** file so it looks similar to the following (edit as needed to suit your particular needs):
 
@@ -18,18 +19,29 @@ The MongoDB data adapter ships with Atom hopper version 1.1.0 and above.  You ca
        xmlns:mongo="http://www.springframework.org/schema/data/mongo"
        xsi:schemaLocation="http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.0.xsd http://www.springframework.org/schema/data/mongo http://www.springframework.org/schema/data/mongo/spring-mongo-1.0.xsd
           http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
-  <!-- MongoDB -->
-  <mongo:mongo host="localhost" port="27017"/>
-  <bean name="mongoTemplate" class="org.springframework.data.mongodb.core.MongoTemplate">
-    <constructor-arg ref="mongo"/>
-    <constructor-arg name="databaseName" value="atomhopper"/>
-  </bean>
-  <bean name="mongodb-feed-publisher" class="org.atomhopper.mongodb.adapter.MongodbFeedPublisher">
-    <property name="mongoTemplate" ref="mongoTemplate" />
-  </bean>
-  <bean name="mongodb-feed-source" class="org.atomhopper.mongodb.adapter.MongodbFeedSource">
-    <property name="mongoTemplate" ref="mongoTemplate" />
-  </bean>
+    <!-- MongoDB Connection -->
+    <mongo:db-factory  id="mongoDbFactory"
+			dbname="atomhopper"
+            username="atomhopper"
+            password="password"
+            mongo-ref="mongo"/>
+
+    <mongo:mongo replica-set="127.0.0.1:27017">
+        <mongo:options connections-per-host="10"
+                    slave-ok="true"/>
+    </mongo:mongo>
+
+    <bean name="mongoTemplate" class="org.springframework.data.mongodb.core.MongoTemplate">
+        <constructor-arg name="mongoDbFactory" ref="mongoDbFactory"/>
+    </bean>
+
+    <bean name="mongodb-feed-publisher" class="org.atomhopper.mongodb.adapter.MongodbFeedPublisher">
+        <property name="mongoTemplate" ref="mongoTemplate" />
+    </bean>
+
+    <bean name="mongodb-feed-source" class="org.atomhopper.mongodb.adapter.MongodbFeedSource">
+        <property name="mongoTemplate" ref="mongoTemplate" />
+    </bean>
 </beans>
 
 ```
