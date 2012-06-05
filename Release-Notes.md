@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 1.1.4 (In Progress)
+## Release 1.1.4 (6/5/2012)
 
 ### New Features
 
