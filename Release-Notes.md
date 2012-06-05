@@ -6,11 +6,11 @@
 
 The following features have been added and tested for this release:
 
-* None
+* Updated jar dependencies
 
 ### Bug Fixes
 
-* None
+* Fixed issue where connections were not being closed properly in the Hibernate data adapter
 
 ### In-Flight Features
 
