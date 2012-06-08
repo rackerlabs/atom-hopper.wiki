@@ -63,7 +63,7 @@ This would specify that Atom Hopper should listen to port 8090 for the shutdown 
 <a name="RPM" />
 ###RPM Installation Method###
 
-**Note:** To build the actual RPM file you must be on a Fedora or CentOS system.
+**Note:** To build the actual RPM file you must be on a Fedora or CentOS system.  The current configuration is currently set to a custom Tomcat 7 RPM - modify the settings in the POM file as needed to suit your needs.
 
 With this method, a single yum command installs Atom Hopper.
 
@@ -125,7 +125,7 @@ Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.c
 
 ## Web.xml Configuration ##
 
-This section pertains to you only if Atom Hopper will NOT be the only WAR managed by Apache Tomcat 6 or 7. If Atom Hopper is the only WAR then you do not need to do anything.
+This section pertains to you only if Atom Hopper will NOT be the only WAR managed by Apache Tomcat. If Atom Hopper is the only WAR then you do not need to do anything.
 
 Assuming Atom Hopper needs to have its own url-pattern mapping you will also need to set the atomhopper-url-pattern value to ensure your ATOM entry self links are correct. Below is an example of using "atom" as a url-pattern and corresponding setting for atomhopper-url-pattern.
 
