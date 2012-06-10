@@ -33,7 +33,7 @@ Config file for setting up the Hibernate data adapter: **/etc/atomhopper/applica
 
 Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper.log**
 
-**Note:** If you are not going to use H2 as your database then ensure you copy the appropriate JDBC driver into the Apache Tomcat ***lib*** folder.  Then you can make your changes to the **application-context.xml** and point to a different database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
+**Note:** You can make changes to the **application-context.xml** and point to a different database (by default the Hibernate data adapter points to the H2 database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
 <a name="EMBED" />
 ###Embedded Installation Method###
