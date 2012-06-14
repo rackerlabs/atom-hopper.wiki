@@ -1,5 +1,30 @@
 # Release Notes
 
+## Release 1.1.5 (In Progress)
+
+### New Features
+
+The following features have been added and tested for this release:
+
+* None
+
+### Bug Fixes
+
+* Fixed issue where an invalid UUID was returning HTTP 500 rather than HTTP 404
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB data adapter works as expected).
+
+----
+
 ## Release 1.1.4 (6/5/2012)
 
 ### New Features
