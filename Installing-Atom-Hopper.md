@@ -230,6 +230,34 @@ http://mydomain.com/whatsnew/news/
     </atom-hopper-config>
 ```
 
+Perhaps though you would like a URL that looks like this:
+
+```
+http://mydomain.com/members/active/status/events/
+```
+
+The corresponding atom-server.cfg.xml would look like this:
+
+```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://w$
+        <defaults>
+            <author name="Atom Hopper" />
+        </defaults>
+
+        <host domain="mydomain.com" scheme="http" />
+
+        <workspace title="Members" resource="/members/active/status/">
+            <categories-descriptor reference="workspace-categories-descriptor" />
+
+            <feed title="Events" resource="/events">
+                <feed-source reference="hibernate-feed-source" />
+                <publisher reference="hibernate-feed-publisher" />
+            </feed>
+        </workspace>
+    </atom-hopper-config>
+```
+
 ## Domain and Scheme configuration
 
 Make sure to set the domain information with the domain or IP address as well as port number where your Atom Hopper server lives.  For example, if my domain is atomhopper.org and the port is 8080 then I would need to set the following:
