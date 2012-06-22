@@ -284,6 +284,8 @@ With HTTPS:
 
 The **/etc/atomhopper/application-context.xml** file also has the settings for connection pooling as well as some defaults to connect to other databases.  By default Atom Hopper is configured to connect to a local [H2 Database](http://www.h2database.com/); the database will be created if it doesn't exist.  You can easily modify the **application-context.xml** file to support other databases and in fact MySQL and Postgresql databases are already in the file. Simply comment out the H2 section and uncomment either the MySQL or Postgresql section.  Once that is done ensure you have copied the latest MySQL or Postgresql JDBC driver into Apache Tomcat's **lib** folder.
 
+**Note:** By default we enable C3P0 for connection pooling with Hibernate.  You can disable this easily by commenting out the C3P0 section in the **application-context.xml** file.
+
 Here are the default settings in the **/etc/atomhopper/application-context.xml** file with H2 enabled:
 
 ```xml
