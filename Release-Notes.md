@@ -6,11 +6,12 @@
 
 The following features have been added and tested for this release:
 
-* None
+* C3P0 connection pooling is now enabled by default in application-context.xml
 
 ### Bug Fixes
 
 * Fixed issue where an invalid UUID was returning HTTP 500 rather than HTTP 404
+* Fixed issue where no default value is supplied for the scheme (atom-server.cfg.xml). It now defaults to HTTP
 
 ### In-Flight Features
 
