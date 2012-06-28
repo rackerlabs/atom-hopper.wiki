@@ -25,4 +25,6 @@ The **POST** tests (inserts) used a 4K payload.
 
 *H2, MySQL and Postgres performance greatly varied on the size of the database: the larger the database grew, the worse performance became. With 5+ million rows, you should expect some read delays; with 30+ million rows, a read could take up to 6 seconds to return the feed.  Write speeds seemed to be mostly unaffected as the database grew in size.
 
+**Note:** The Postgres and MySQL tests were run without any tweaks or modification to the base install of each database.  We've done tweaks to our Postgres servers and have seen much better numbers than above.
+
 Each test was conducted with JMeter.
