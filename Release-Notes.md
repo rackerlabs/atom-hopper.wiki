@@ -6,7 +6,7 @@
 
 The following features have been added and tested for this release:
 
-* None
+* Added an index to the DateLastUpdated field for the MongoDB adapter
 
 ### Bug Fixes
 
