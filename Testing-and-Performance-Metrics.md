@@ -13,15 +13,17 @@ The specs of the testing hardware were as follows:
 * L3 Cache: 6 MB
 * 7200 RPM Hard Drive
 
-The **POST** tests (inserts) used a 2.5K payload.
+The **POST** tests (inserts) used a 4K payload.
 
 <table>
 <tr><th>Database</th><th>POST (Requests Per Second)</th><th>GET (Requests Per Second)</th></tr>
-<tr><td>Postgresql</td><td>922.5</td><td>161</td></tr>
+<tr><td>Postgresql</td><td>1341.0</td><td>13.6</td></tr>
 <tr><td>MySQL</td><td>746.0</td><td>40.3</td></tr>
 <tr><td>H2</td><td>654.0</td><td>6.7 - 50.1 *</td></tr>
 <tr><td>MongoDB</td><td>5313.6</td><td>10627.2</td></tr>
 </table>
+
+
 
 *H2, MySQL and Postgres performance greatly varied on the size of the database: the larger the database grew, the worse performance became. With 5+ million rows, you should expect some read delays; with 30+ million rows, a read could take up to 6 seconds to return the feed.  Write speeds seemed to be mostly unaffected as the database grew in size.
 
