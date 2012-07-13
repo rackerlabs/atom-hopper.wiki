@@ -23,6 +23,7 @@ Content-Type: **application/atom+xml**
 
 * You can use whatever tool you feel comfortable with to POST this entry to Atom Hopper
 * An HTTP/HTTPS POST is used to insert new ATOM entries into Atom Hopper. You will need to make the appropriate changes to Apache Tomcat (or whatever application server you are using) to support HTTPS/SSL.
+* Control and illegal characters must be escaped, whether [XML](http://www.w3.org/TR/REC-xml/) or [JSON](http://www.ietf.org/rfc/rfc4627.txt).
 
 Once you have posted the above ATOM XML to the correct Atom Hopper endpoint you should receive an **HTTP 201** (Created) response back along with the ATOM XML you posted in the body.
 
