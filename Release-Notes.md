@@ -7,6 +7,7 @@
 The following features have been added and tested for this release:
 
 * Added an index to the DateLastUpdated field for the MongoDB adapter
+* Updated the HibernateSessionManager class to use an updated Hibernate 4.x method rather than the deprecated one it was using
 
 ### Bug Fixes
 
