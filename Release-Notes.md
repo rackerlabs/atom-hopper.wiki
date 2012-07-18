@@ -1,6 +1,8 @@
 # Release Notes
 
-## Release 1.1.6 (In Progress)
+## Release 1.2.0 (In Progress)
+
+This release will provide a feature to reload the config files when they are updated without requiring a restart of Tomcat.
 
 ### New Features
 
@@ -26,7 +28,7 @@ The following bugs are known and will be fixed in future releases:
 
 ----
 
-## Release 1.1.5 (7/3/2012)
+## Release 1.1.5 (7/3/2012 - Bug Fixes)
 
 ### New Features
 
