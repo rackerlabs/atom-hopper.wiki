@@ -1,16 +1,15 @@
 # Release Notes
 
-## Release 1.2.0 (In Progress)
+## Release 1.1.6 (In Progress)
 
-This release will provide a feature to reload the config files when they are updated without requiring a restart of Tomcat.  It also includes several performance improvements.
+This release will provide a couple performance improvements.
 
 ### New Features
 
 The following features have been added and tested for this release:
 
-* Added an index to the DateLastUpdated field for the MongoDB adapter
-* Updated the HibernateSessionManager class to use an updated Hibernate 4.x method rather than the deprecated one it was using
-* Reads no longer use transactions.
+* Updated the HibernateSessionManager class to use an updated Hibernate 4.x method rather than the deprecated one it was using.
+* Database reads no longer use transactions.
 
 ### Bug Fixes
 
