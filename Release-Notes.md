@@ -2,7 +2,7 @@
 
 ## Release 1.1.6 (7/24/2012)
 
-This release will provide a couple performance improvements.
+This release provides a couple performance improvements.
 
 ### New Features
 
