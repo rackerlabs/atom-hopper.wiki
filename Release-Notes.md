@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 1.1.6 (In Progress)
+## Release 1.1.6 (7/24/2012)
 
 This release will provide a couple performance improvements.
 
