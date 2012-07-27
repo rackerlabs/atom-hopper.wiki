@@ -28,10 +28,6 @@ The following bugs are known and will be fixed in future releases:
 ----
 ## Release 1.1.7 (7/27/2012)
 
-This release provides a couple performance improvements.
-
-### New Features
-
 This release removes the logback dependencies from the POM.
 
 ### Bug Fixes
