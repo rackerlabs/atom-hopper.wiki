@@ -26,6 +26,30 @@ The following bugs are known and will be fixed in future releases:
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB data adapter works as expected).
 
 ----
+## Release 1.1.7 (7/27/2012)
+
+This release provides a couple performance improvements.
+
+### New Features
+
+This release removes the logback dependencies from the POM.
+
+### Bug Fixes
+
+* None
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB data adapter works as expected).
+
+----
 ## Release 1.1.6 (7/24/2012)
 
 This release provides a couple performance improvements.
