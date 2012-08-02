@@ -27,7 +27,7 @@ The following bugs are known and will be fixed in future releases:
 
 ----
 
-## Release 1.1.8 (7/27/2012)
+## Release 1.1.8 (7/27/2012 - Bug Fixes)
 
 This release reverts the old Hibernate session manager code as it was causing problems with multiple feeds and multiple databases
 
@@ -47,7 +47,7 @@ The following bugs are known and will be fixed in future releases:
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB data adapter works as expected).
 
 ----
-## Release 1.1.7 (7/27/2012)
+## Release 1.1.7 (7/27/2012 - Bug Fixes)
 
 This release removes the logback dependencies from the POM.
 
@@ -68,7 +68,7 @@ The following bugs are known and will be fixed in future releases:
 
 ----
 
-## Release 1.1.6 (7/24/2012)
+## Release 1.1.6 (7/24/2012 - Performance Improvements)
 
 This release provides a couple performance improvements.
 
