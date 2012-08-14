@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 1.2.0 (In Progress)
+## Release 1.1.9 (In Progress)
 
 This release provides...
 
@@ -8,11 +8,11 @@ This release provides...
 
 The following features have been added and tested for this release:
 
-* 
+* Log4j has been removed and replaced with logback
 
 ### Bug Fixes
 
-* None
+* Fixed two issues with the embedded Jetty server and ports (clarifications on ports)
 
 ### In-Flight Features
 
