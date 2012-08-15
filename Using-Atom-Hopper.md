@@ -78,7 +78,7 @@ For version 1.1.0 of Atom Hopper these following links will be used:
 
 * The **next** link allows you to page to the next page of ATOM entries. When you get to the end of the feed this link will not be present.
 
-* The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
+* The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you are at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
 
 * **Warning:** Note that when viewed in a web browser or web tool such as Poster, each **&** characters in a link is returned as an HTML ampersand character code.  To follow the link in a web browser or web tool such as Poster, you **must** change each HTML ampersand character code to **&**.  When using Atom Hopper from an application, this will not occur.  For example:
 
