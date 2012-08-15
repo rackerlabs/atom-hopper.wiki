@@ -3,14 +3,14 @@
 You can install Atom Hopper by several methods:
 
 * [WAR file](#WAR) (recommended)
-* [embedded version](#EMBED) (for testing and evaluation purposes only)
+* [embedded version](#EMBED) (for development purposes only)
 * Source Code (JAR)
 * [Resource Package Manager](#RPM) (RPM)
 * [Debian Package](#DEB) (DEB)
 
 ## Supported Environments ##
 
-Atom Hopper has been tested on Apple Mac OS X, Linux Centos 6+ and Ubuntu 10+.  
+Atom Hopper has been tested on Apple Mac OS X, Linux Centos 6 and Ubuntu 10, 11 and 12.  
 
 Atom Hopper does not support Microsoft Windows and there are no current plans for it to do so.
 
@@ -20,6 +20,9 @@ Atom Hopper does not support Microsoft Windows and there are no current plans fo
 ###WAR Installation Method (Recommended)###
 
 You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet container such as Apache Tomcat, Eclipse Jetty, Glassfish, etc.  Atom Hopper has been tested on Apache Tomcat and Eclipse Jetty.  Follow the instructions for the HTTP server/servlet container and deploy the Atom Hopper WAR file just as you would any other application.
+
+You can get the Atom Hopper binary WAR file from this location:
+[http://maven.research.rackspacecloud.com/content/repositories/releases/org/atomhopper/atomhopper/](http://maven.research.rackspacecloud.com/content/repositories/releases/org/atomhopper/atomhopper/)
 
 If you wish to use H2 as your database then ensure the following path exists with permissions to read and write with the account you are using to run Apache Tomcat.
 
@@ -38,7 +41,9 @@ Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.propert
 <a name="EMBED" />
 ###Embedded Installation Method###
 
-The embedded version of Atom Hopper is completely self-contained and requires nothing more than Oracle's JRE or the Open JDK version 1.6. Please keep in mind though that the embedded version is meant to be used to quickly get Atom Hopper up and running for testing and evaluation purposes.  For production environments you should use the WAR or RPM version of Atom Hopper.
+The embedded version of Atom Hopper is completely self-contained and requires nothing more than Oracle's JRE or the Open JDK version 1.6. Please keep in mind though that the embedded version is meant to be used to quickly get Atom Hopper up and running for development purposes.  For production environments you should use the WAR or RPM version of Atom Hopper.
+
+If you are using a development environment like [NetBeans](http://netbeans.org) you can easily run the embedded version of Atom Hopper for debugging from within the IDE.
 
 The AtomHopperServer.jar (this is the Jetty embedded version) currently takes the following arguments:
 
