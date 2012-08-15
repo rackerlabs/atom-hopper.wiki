@@ -3,7 +3,7 @@
 You can install Atom Hopper by several methods:
 
 * [WAR file](#WAR) (recommended)
-* [embedded version](#EMBED) (for development purposes only)
+* [Embedded version](#EMBED) (for development purposes only)
 * Source Code (JAR)
 * [Resource Package Manager](#RPM) (RPM)
 * [Debian Package](#DEB) (DEB)
