@@ -34,7 +34,7 @@ Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.c
 
 Config file for setting up the Hibernate data adapter: **/etc/atomhopper/application-context.xml**
 
-Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper.log**
+Config file for setting up the Logback properties: **/etc/atomhopper/logback.xml** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper-logback.log**
 
 **Note:** You can make changes to the **application-context.xml** and point to a different database (by default the Hibernate data adapter points to the H2 database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
@@ -98,9 +98,9 @@ Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.c
 
 Config file for setting up the Hibernate data adapter: **/etc/atomhopper/application-context.xml**
 
-Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties**
+Config file for setting up the Logback properties: **/etc/atomhopper/logback.xml**
 
-Config file for setting up the Log4j properties: **/etc/atomhopper/log4j.properties** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper.log**
+Config file for setting up the Logback properties: **/etc/atomhopper/logback.xml** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper-logback.log**
 
 **Note:** The Atom Hopper RPM is not signed so you might need to override the warning that yum issues when attempting to install the RPM file.  Also, we rename the actual file as **ROOT.war** to simplify our deployment; you should probably change this in the Maven POM file to a name that suits you better.
 
@@ -359,14 +359,14 @@ To enable MySQL instead, simply modify the **/etc/atomhopper/application-context
 
 ## Logging ##
 
-Atom Hopper uses Log4J and by default looks for the **log4j.properties** file in this location:
+Atom Hopper uses Logback and by default looks for the **logback.xml** file in this location:
 
 ```
-/etc/atomhopper/log4j.properties
+/etc/atomhopper/logback.xml
 ```
 
-Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the file **template-log4j.properties** from [here](https://github.com/rackspace/atom-hopper/tree/master/server/src/main/resources) and just change its name to: **log4j.properties**
+Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the file **template-logback.xml** from [here](https://github.com/rackspace/atom-hopper/tree/master/server/src/main/resources) and just change its name to: **logback.xml**
 
-The log file will be located here: **/var/log/atomhopper/atomhopper.log**
+The log file will be located here: **/var/log/atomhopper/atomhopper-logback.log**
 
 _Head on over to the [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper) page now._
