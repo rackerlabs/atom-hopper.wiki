@@ -31,7 +31,7 @@ The Postgres data adapter ships with Atom hopper version 1.2.0 and above.  You c
     </bean>
 
     <bean name="jdbcTemplate" class="org.springframework.data.jdbc.core.JdbcTemplate">
-        <constructor-arg name="datasource" ref="datasource"/>
+        <constructor-arg name="dataSource" ref="dataSource"/>
     </bean>
 
     <bean name="postgres-feed-publisher" class="org.atomhopper.postgres.adapter.PostgresFeedPublisher">
