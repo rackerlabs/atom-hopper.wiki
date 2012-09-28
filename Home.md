@@ -5,6 +5,7 @@ Welcome to the Atom Hopper wiki!
 * [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper)
 * [Using Multiple Databases with Multiple Feeds](https://github.com/rackspace/atom-hopper/wiki/Using-Multiple-Databases-with-Multiple-Feeds)
 * [Using the MongoDB Data Adapter](https://github.com/rackspace/atom-hopper/wiki/Using-the-MongoDB-Data-Adapter)
+* [Using the Postgres Data Adapter](https://github.com/rackspace/atom-hopper/wiki/Using-the-Postgres-Data-Adapter)
 * [Atom Feed and Atom Entry Elements](https://github.com/rackspace/atom-hopper/wiki/Atom-Feed-and-Atom-Entry-Elements)
 * [Atom Hopper DDL Location](https://github.com/rackspace/atom-hopper/wiki/Atom-Hopper-DDL-Location)
 * [Developer Set-Up Guide](https://github.com/rackspace/atom-hopper/wiki/Developer-Set-Up-Guide)
