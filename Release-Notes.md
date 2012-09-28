@@ -13,6 +13,7 @@ The following features have been added and tested for this release:
 ### Bug Fixes
 
 * Fixed two issues with the embedded Jetty server and ports (clarifications on ports)
+* Fixed three issues using criteria in Hibernate Adapter that caused multiple queries to run
 
 ### In-Flight Features
 
