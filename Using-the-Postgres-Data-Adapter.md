@@ -45,12 +45,6 @@ The Postgres data adapter ships with Atom hopper version 1.2.0 and above.  You c
 
 ```
 
-**Note:** You can also set the above configuration file to work with replica sets:
-
-```xml
-<mongo:mongo replica-set="192.168.1.100:27017,192.168.1.101:27017,192.168.1.102:27017"/>
-```
-
 *  Edit the **atom-server.cfg.xml** file (by default the file is located in: **/etc/atomhopper**) so it looks similar to the following (edit as needed to suit your particular needs):
 
 ```xml
