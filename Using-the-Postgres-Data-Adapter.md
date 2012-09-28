@@ -81,7 +81,7 @@ Matches what is specified in the **application-context.xml** file.
 <bean name="postgres-feed-publisher" class="org.atomhopper.postgres.adapter.PostgresFeedPublisher">
   <property name="jdbcTemplate" ref="jdbcTemplate" />
 </bean>
-<bean name="mongodb-feed-source" class="org.atomhopper.postgres.adapter.PostgresFeedSource">
+<bean name="postgres-feed-source" class="org.atomhopper.postgres.adapter.PostgresFeedSource">
   <property name="jdbcTemplate" ref="jdbcTemplate" />
 </bean>
 ```
