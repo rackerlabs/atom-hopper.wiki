@@ -37,7 +37,7 @@ The Postgres data adapter ships with Atom hopper version 1.2.0 and above.  You c
     </bean>
 
     <bean name="postgres-feed-publisher" class="org.atomhopper.postgres.adapter.PostgresFeedPublisher">
-        <property name="jdbcTemplate" ref="mongoTemplate" />
+        <property name="jdbcTemplate" ref="jdbcTemplate" />
     </bean>
 
     <bean name="postgres-feed-source" class="org.atomhopper.postgres.adapter.PostgresFeedSource">
