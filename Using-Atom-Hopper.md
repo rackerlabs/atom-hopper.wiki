@@ -19,7 +19,7 @@ The following is an example of a simple ATOM entry (with three categories):
 
 The above ATOM XML can be sent to Atom Hopper via an **HTTP POST** along with the following HTTP Header:
 
-Content-Type: **application/atom+xml**
+Content-Type: **application/atom+xml;charset=UTF-8**
 
 * You can use whatever tool you feel comfortable with to POST this entry to Atom Hopper
 * An HTTP/HTTPS POST is used to insert new ATOM entries into Atom Hopper. You will need to make the appropriate changes to Apache Tomcat (or whatever application server you are using) to support HTTPS/SSL.
