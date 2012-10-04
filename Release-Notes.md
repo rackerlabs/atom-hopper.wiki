@@ -2,13 +2,11 @@
 
 ## Release 1.2.0 (In Progress)
 
-This release provides...
+This release provides a Postgres data adapter with JDBC support for improved performance.
 
 ### New Features
 
 The following features have been added and tested for this release:
-
-
 * Postgres data adapter - this adds JDBC support for the Postgresql database as an additional data adapter (this is a preview feature, production environments should still be using the Hibernate data adapter)
 * Log4j has been removed and replaced with logback
 
