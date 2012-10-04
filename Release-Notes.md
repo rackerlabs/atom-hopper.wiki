@@ -25,7 +25,7 @@ The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB data adapter works as expected).
-* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting and entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested.
+* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically content with the right single closed quote character (’) causes the error)
 
 ----
 
