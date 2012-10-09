@@ -8,6 +8,7 @@ This release provides a Postgres data adapter with JDBC support for improved per
 
 The following features have been added and tested for this release:
 * Postgres data adapter - this adds JDBC support for the Postgresql database as an additional data adapter (this is a preview feature, production environments should still be using the Hibernate data adapter)
+* Migration data adapter - this adds the ability to migrate from one database schema to another while entries are still being added to the feed.
 * Log4j has been removed and replaced with logback
 
 ### Bug Fixes
