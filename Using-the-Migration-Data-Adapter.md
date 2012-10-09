@@ -67,28 +67,27 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
     </bean>
 
     <bean name="postgres-feed-source" class="org.atomhopper.postgres.adapter.PostgresFeedSource">
-        <property name="jdbcTemplate" ref="jdbcTemplate" />
-        
+        <property name="jdbcTemplate" ref="jdbcTemplate" />  
     </bean>
 
-<bean name="migration-feed-publisher" class="org.atomhopper.migration.adapter.MigrationFeedPublisher">
-  <property name="oldFeedPublisher" ref="hibernate-feed-publisher" />
-  <property name="newFeedPublisher" ref="postgres-feed-publisher" />
-  <property name="writeTo">
-    <value>BOTH</value>
-  </property>
-  <property name="readFrom">
-    <value>OLD</value>
-  </property>
-</bean>
+    <bean name="migration-feed-publisher" class="org.atomhopper.migration.adapter.MigrationFeedPublisher">
+        <property name="oldFeedPublisher" ref="hibernate-feed-publisher" />
+        <property name="newFeedPublisher" ref="postgres-feed-publisher" />
+        <property name="writeTo">
+            <value>BOTH</value>
+        </property>
+        <property name="readFrom">
+            <value>OLD</value>
+        </property>
+    </bean>
 
-<bean name="migration-feed-source" class="org.atomhopper.migration.adapter.MigrationFeedSource">
-  <property name="oldFeedSource" ref="hibernate-feed-source" />
-  <property name="newFeedSource" ref="postgres-feed-source" />
-  <property name="readFrom">
-    <value>OLD</value>
-  </property>
-</bean>
+    <bean name="migration-feed-source" class="org.atomhopper.migration.adapter.MigrationFeedSource">
+        <property name="oldFeedSource" ref="hibernate-feed-source" />
+        <property name="newFeedSource" ref="postgres-feed-source" />
+        <property name="readFrom">
+            <value>OLD</value>
+        </property>
+    </bean>
 </beans>
 
 ```
