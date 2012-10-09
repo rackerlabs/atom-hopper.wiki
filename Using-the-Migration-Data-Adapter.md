@@ -77,7 +77,7 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
   <property name="writeTo">
     <value>BOTH</value>
   </property>
-  <property name "readFrom">
+  <property name="readFrom">
     <value>OLD</value>
   </property>
 </bean>
@@ -85,7 +85,7 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
 <bean name="migration-feed-source" class="org.atomhopper.migration.adapter.MigrationFeedSource">
   <property name="oldFeedSource" ref="hibernate-feed-source" />
   <property name="newFeedSource" ref="postgres-feed-source" />
-  <property name "readFrom">
+  <property name="readFrom">
     <value>OLD</value>
   </property>
 </bean>
@@ -156,14 +156,14 @@ Matches what is specified in the **application-context.xml** file.
     <property name="writeTo">
         <value>BOTH</value>
     </property>
-    <property name "readFrom">
+    <property name="readFrom">
         <value>OLD</value>
     </property>
 </bean>
 <bean name="migration-feed-source" class="org.atomhopper.migration.adapter.MigrationFeedSource">
     <property name="oldFeedSource" ref="hibernate-feed-source" />
     <property name="newFeedSource" ref="postgres-feed-source" />
-    <property name "readFrom">
+    <property name="readFrom">
         <value>OLD</value>
     </property>
 </bean>
