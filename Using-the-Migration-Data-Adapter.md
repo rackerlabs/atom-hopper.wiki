@@ -26,6 +26,7 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
             </map>
         </constructor-arg>
     </bean>
+
     <bean name="hibernate-feed-publisher"
            class="org.atomhopper.hibernate.adapter.HibernateFeedPublisher">
         <property name="feedRepository" ref="feed-repository-bean" />
