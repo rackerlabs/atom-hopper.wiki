@@ -2,7 +2,7 @@
 
 The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You can turn on the Migration data adapter easily following these steps:
 
-* Edit the **application-context.xml** file so it looks similar to the following (edit as needed to suit your particular needs). This example shows someone migrating from a database schema used in the original Hibernate Data Adapter to a database schema used in the new Postgres Data Adapter.
+* Edit the **application-context.xml** file so it looks similar to the following (edit as needed to suit your particular needs). This example shows someone migrating from a database schema used in the original **Hibernate Data Adapter** to a database schema used in the new **Postgres Data Adapter**.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -93,7 +93,7 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
 
 ```
 
-* NOTE: In order for the entries to have the same Id and LastUpdatedDate, the override properties on the feed publisher for both Data Adapters need to be set to true.
+* **NOTE:** In order for the entries to have the same Id and LastUpdatedDate, the override properties on the feed publisher for both Data Adapters **MUST** to be set to true.
 
 ```xml
 <bean name="hibernate-feed-publisher" class="org.atomhopper.hibernate.adapter.HibernateFeedPublisher">
