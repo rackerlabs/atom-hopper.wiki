@@ -273,4 +273,4 @@ Finally, update the **atom-server.cfg.xml** to use the Postgres Data Adapter ins
     </workspace>
 </atom-hopper-config>
 ```
-Restart the server, and migration is complete.
+Restart the server, and migration is complete and the OLD database can be deleted.
