@@ -43,7 +43,7 @@ In order to migrate from one database/schema to another, two separate Data Adapt
 
 **Note:** In order for the entries in both databases to have the same entry Id and created and updated dates, the allowOverrideId and allowOverrideDate properties for the hibernate-feed-pushlisher MUST be set to true.
 
-Now the second Data Adapter will need to be configured in the **application-context.xml" file.
+Now the second Data Adapter will need to be configured in the **application-context.xml** file.
 
 ```xml
     <bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource">
