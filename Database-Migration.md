@@ -1,4 +1,4 @@
-# Database Migration
+# A plan for using the migration adapter to migrate to a new database
 
 This is a strategy for migrating from one database to another using the Migration Data Adapter to allow atom entries to be written to two separate databases.
 
