@@ -7,6 +7,7 @@ Welcome to the Atom Hopper wiki!
 * [Using the MongoDB Data Adapter](https://github.com/rackspace/atom-hopper/wiki/Using-the-MongoDB-Data-Adapter)
 * [Using the Postgres Data Adapter](https://github.com/rackspace/atom-hopper/wiki/Using-the-Postgres-Data-Adapter)
 * [Using the Migration Data Adapter](https://github.com/rackspace/atom-hopper/wiki/Using-the-Migration-Data-Adapter)
+* [Database Migration](https://github.com/rackspace/atom-hopper/wiki/Database-Migration)
 * [Atom Feed and Atom Entry Elements](https://github.com/rackspace/atom-hopper/wiki/Atom-Feed-and-Atom-Entry-Elements)
 * [Atom Hopper DDL Location](https://github.com/rackspace/atom-hopper/wiki/Atom-Hopper-DDL-Location)
 * [Developer Set-Up Guide](https://github.com/rackspace/atom-hopper/wiki/Developer-Set-Up-Guide)
