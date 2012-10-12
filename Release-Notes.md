@@ -28,7 +28,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB and Postgres performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing).
+* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 
 ----
 
