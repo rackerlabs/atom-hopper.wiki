@@ -71,6 +71,17 @@ Example:
 Note: this timestamp is in UTC, denoted by the z (zulu) on the end of the string. 
 
 
+## The "atom:published" Element
+
+The "atom:published" element is a Date construct indicating an instant in time associated with an event early in the life cycle of the entry. Typically, atom:published will be associated with the initial creation or first availability of the resource.
+
+Atom Hopper will generate the timestamp for the entry at the time the entry is received.
+
+Example:
+`<published>2011-09-14T18:50:13.128Z</published>`
+
+Note: this timestamp is in UTC, denoted by the z (zulu) on the end of the string. 
+
 ## Atom Feed Order
 
 Atom Feeds are returned in LIFO (last-in, first-out) order only.
