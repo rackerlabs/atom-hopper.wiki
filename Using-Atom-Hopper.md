@@ -52,6 +52,8 @@ Note: Category tags are case sensitive.
 
 An **HTTP GET** is used to retrieve the ATOM feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for a specific entry, forward and backward paging, category searches, and JSON feed returns (experimental).
 
+* Note: Control and illegal characters must be escaped in the url.
+
 To get the feed on a default installation perform an HTTP GET against the following URL:
 
 ```
