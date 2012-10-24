@@ -1,6 +1,28 @@
 # Release Notes
 
-## Release 1.2.0 (In Progress)
+## Release 1.2.1 (In Progress)
+
+### New Features
+
+The following features have been added and tested for this release:
+* Added atom:published date for entries read from feed
+
+### Bug Fixes
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB and Postgres performance data adapters work as expected).
+* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically content with the right single closed quote character (’) causes the error)
+* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+
+## Release 1.2.0 (10/26/2012 - Postgres Data Adapter, Migration Data Adapter, Bug Fixes)
 
 This release provides a Postgres data adapter with JDBC support for improved performance.
 
