@@ -42,7 +42,7 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
         <property name="feedRepository" ref="feed-repository-bean" />
     </bean>
 
-    <bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource">
+    <bean id="atomHopperDataSource" class="org.apache.commons.dbcp.BasicDataSource">
         <property name="driverClassName" value="org.postgresql.Driver" />
         <property name="url" value="jdbc:postgresql://localhost:5432/atomhoppernew" />
         <property name="username" value="username" />
@@ -54,7 +54,7 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
     </bean>
 
     <bean name="jdbcTemplate" class="org.springframework.data.jdbc.core.JdbcTemplate">
-        <constructor-arg name="dataSource" ref="dataSource"/>
+        <constructor-arg name="dataSource" ref="atomHopperDataSource"/>
     </bean>
 
     <bean name="postgres-feed-publisher" class="org.atomhopper.postgres.adapter.PostgresFeedPublisher">
