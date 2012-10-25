@@ -21,7 +21,7 @@ The Postgres data adapter ships with Atom hopper version 1.2.0 and above.  You c
                            http://www.springframework.org/schema/beans 
                            http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
 
-    <bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource">
+    <bean id="AtomHopperDataSource" class="org.apache.commons.dbcp.BasicDataSource">
         <property name="driverClassName" value="org.postgresql.Driver" />
         <property name="url" value="jdbc:postgresql://localhost:5432/atomhopper" />
         <property name="username" value="postgres" />
@@ -33,7 +33,7 @@ The Postgres data adapter ships with Atom hopper version 1.2.0 and above.  You c
     </bean>
 
     <bean name="jdbcTemplate" class="org.springframework.data.jdbc.core.JdbcTemplate">
-        <constructor-arg name="dataSource" ref="dataSource"/>
+        <constructor-arg name="dataSource" ref="AtomHopperDataSource"/>
     </bean>
 
     <bean name="postgres-feed-publisher" class="org.atomhopper.postgres.adapter.PostgresFeedPublisher">
