@@ -53,12 +53,12 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
         <property name="maxActive" value="50" />
     </bean>
 
-    <bean name="jdbcTemplate" class="org.springframework.data.jdbc.core.JdbcTemplate">
+    <bean name="atomHopperJdbcTemplate" class="org.springframework.jdbc.core.JdbcTemplate">
         <constructor-arg name="dataSource" ref="atomHopperDataSource"/>
     </bean>
 
     <bean name="postgres-feed-publisher" class="org.atomhopper.postgres.adapter.PostgresFeedPublisher">
-        <property name="jdbcTemplate" ref="jdbcTemplate" />
+        <property name="jdbcTemplate" ref="atomHopperJdbcTemplate" />
         <property name="allowOverrideId">
             <value>true</value>
         </property>
@@ -68,7 +68,7 @@ The Migration data adapter ships with Atom hopper version 1.2.0 and above.  You 
     </bean>
 
     <bean name="postgres-feed-source" class="org.atomhopper.postgres.adapter.PostgresFeedSource">
-        <property name="jdbcTemplate" ref="jdbcTemplate" />  
+        <property name="jdbcTemplate" ref="atomHopperJdbcTemplate" />  
     </bean>
 
     <bean name="migration-feed-publisher" class="org.atomhopper.migration.adapter.MigrationFeedPublisher">
