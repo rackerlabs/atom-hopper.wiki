@@ -31,7 +31,9 @@ This release provides a Postgres data adapter with JDBC support for improved per
 ### New Features
 
 The following features have been added and tested for this release:
-* Postgres data adapter - this adds JDBC support for the Postgresql database as an additional data adapter (this is a preview feature, production environments should still be using the Hibernate data adapter)
+* Postgres data adapter - this adds JDBC support for the Postgresql database as an additional data adapter.  This adapter provides:
+** Performance improvement
+** Support for multiple category search 
 * Migration data adapter - this adds the ability to migrate from one database schema to another while entries are still being added to the feed.
 * Added the ability to override the entry id and date values for new ATOM entries
 * Log4j has been removed and replaced with logback
