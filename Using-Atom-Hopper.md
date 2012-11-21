@@ -178,7 +178,7 @@ Entries return one ATOM XML entry which can be used to return a specific entry b
 http://localhost:8080/namespace/feed/entries/urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d 
 ```
 
-###Filter Entries by Category###
+###Filter Entries by Category - Experimental###
 
 **Note:** The category search functionality using the Hibernate data adapter is limited to one search item (one category term) at this time. If the query string is malformed it will be ignored and return all results with no filter.
 
@@ -201,6 +201,8 @@ To perform a search on multiple categories simply append additional categories. 
 ```
 http://localhost:8080/namespace/feed/?search=%2BCAT1%2BCAT5 
 ```
+
+**Note:** Current searching with multiple categories is an "OR" search.  Meaning any entry with containing one or more of the categories specified will be returned. This may change in the future.
 
 ###JSON Feed Returns (Experimental)###
 
