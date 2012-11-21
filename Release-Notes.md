@@ -28,7 +28,7 @@ The following bugs are known and will be fixed in future releases:
 
 The following features have been added and tested for this release:
 * Added atom:published date for entries read from feed
-* Multi-category search switched from an AND to an OR search.  This is temporary and will be updated in a future release to support AND and OR searches.
+* Multi-category search switched from an AND to an OR search.  **This is temporary and will be updated in a future release to support AND and OR searches.**
 
 ### Bug Fixes
 
