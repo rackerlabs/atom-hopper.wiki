@@ -17,10 +17,10 @@ The following features have been added and tested for this release:
 The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed (non-critical)
-* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB and Postgres performance data adapters work as expected).
-* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically content with the right single closed quote character (’) causes the error)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres performance data adapters work as expected).
+* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
 * Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
-* URL's with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
+* URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 
 ## Release 1.2.1 (11/20/2012)
 
@@ -41,10 +41,10 @@ The following features have been added and tested for this release:
 The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed (non-critical)
-* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB and Postgres performance data adapters work as expected).
-* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically content with the right single closed quote character (’) causes the error)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres performance data adapters work as expected).
+* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
 * Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
-* URL's with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
+* URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 
 
 ## Release 1.2.0 (10/29/2012 - Postgres & Migration Data Adapter, Bug Fixes)
@@ -75,8 +75,8 @@ The following features have been added and tested for this release:
 The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed (non-critical)
-* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB and Postgres performance data adapters work as expected).
-* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically content with the right single closed quote character (’) causes the error)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres performance data adapters work as expected).
+* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
 * Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 
 ----
