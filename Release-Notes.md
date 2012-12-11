@@ -1,5 +1,34 @@
 # Release Notes
 
+## Release 1.2.5
+
+### New Features
+
+The following features have been added and tested for this release:
+
+### Bug Fixes
+
+* Fixed New JDBC Adapter to not miss entries while paging if they have the same datelastupdated timestamp.
+
+### In-Flight Features
+
+* None
+
+### Known Bugs
+
+The following bugs are known and will be fixed in future releases:
+
+* The author value for the feed is not displayed (non-critical)
+* Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres and JDBC performance data adapters work as expected).
+* When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
+* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
+* Multi-node, high volume use can result in duplicate timestamps, except in the JDBC adapter.
+
+### Notes
+
+* Build 1.2.4 skipped due to build failure.
+
 ## Release 1.2.3
 
 ### New Features
