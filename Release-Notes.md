@@ -1,6 +1,6 @@
 # Release Notes
 
-## Release 1.2.5
+## Release 1.2.5 (12/11/2011)
 
 ### New Features
 
