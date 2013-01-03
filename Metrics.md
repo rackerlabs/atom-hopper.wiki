@@ -1,3 +1,5 @@
+Atom Hopper uses [Yammer Metrics](http://metrics.codahale.com/) to capture metrics.
+
 ## Metrics captured in Atom Hopper and published via JMX ##
 
 ### Counters ###
