@@ -16,3 +16,4 @@ Welcome to the Atom Hopper wiki!
 * [FAQ](https://github.com/rackspace/atom-hopper/wiki/FAQ)
 * [Follow Atom Hopper on Twitter](https://twitter.com/#!/atomhopper)
 * [Atom Hopper Blog Articles](http://www.giantflyingsaucer.com/blog/?cat=53)
+* [Metrics](https://github.com/rackspace/atom-hopper/wiki/Metrics)
