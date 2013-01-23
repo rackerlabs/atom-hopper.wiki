@@ -21,6 +21,8 @@ The following bugs are known and will be fixed in future releases:
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
+----
+
 ## Release 1.2.6 (1/23/2013)
 
 ### New Features
