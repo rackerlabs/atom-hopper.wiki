@@ -47,6 +47,8 @@ The following bugs are known and will be fixed in future releases:
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
+----
+
 ## Release 1.2.5 (12/11/2012)
 
 ### New Features
@@ -75,6 +77,8 @@ The following bugs are known and will be fixed in future releases:
 ### Notes
 
 * Build 1.2.4 skipped due to build failure.
+
+----
 
 ## Release 1.2.3
 
@@ -108,6 +112,8 @@ The following bugs are known and will be fixed in future releases:
 
 * Build 1.2.2 skipped due to build failure.
 
+----
+
 ## Release 1.2.1 (11/20/2012)
 
 ### New Features
@@ -132,6 +138,7 @@ The following bugs are known and will be fixed in future releases:
 * Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 
+----
 
 ## Release 1.2.0 (10/29/2012 - Postgres & Migration Data Adapter, Bug Fixes)
 
@@ -187,6 +194,7 @@ The following bugs are known and will be fixed in future releases:
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter, the MongoDB data adapter works as expected).
 
 ----
+
 ## Release 1.1.7 (7/27/2012 - Bug Fixes)
 
 This release removes the logback dependencies from the POM.
