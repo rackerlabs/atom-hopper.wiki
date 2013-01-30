@@ -1,6 +1,6 @@
+This page describes the design of extended category filtering, which is **not yet implemented**.
 
-
-Requirements:
+# Requirements:
 
             1) Need to allow AND searches
 
