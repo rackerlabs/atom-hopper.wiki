@@ -8,15 +8,13 @@ The Atom Protocol uses the response status codes defined in HTTP to indicate the
 
 The following codes may be returned by Atom Hopper:
 <table>
-<tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request</th><th>Example Response </th><th>Test ID</th><th>Notes</th></tr>
-<tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Collection URI.</td><td>200 + Atom Feed Document</td><td> Passed</td><td> </td></tr>
-<tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Member URI.</td><td>200 + Member Representation </td><td>Passed </td><td> </td>
-<tr><td>Successful</td><td>201</td><td>Created</td><td>POST to Collection URI with Member Representation.</td><td>Location: Member Entry URI</td><td> </td><td> </td></tr>
-<tr><td>Successful</td><td>204</td><td>No Content</td><td> </td><td> </td><td> </td><td>Valid response, but only for DELETE. </td></tr>
-<tr><td>Redirection</td><td>304</td><td>Not Modified</td><td> </td><td> </td><td> </td><td>Valid response. We don't do PUT, so not sure here.  </td></tr>
-<tr><td>Client Error</td><td>405</td><td>Method Not Allowed</td><td> </td><td> </td><td> </td><td>Valid response.&nbsp; A PUT or DELETE trigger possibly.  </td></tr>
-<tr><td>Client Error</td><td>422</td><td> </td><td>Typically this error occurs when malformed ATOM XML is passed to Atom Hopper. It can also occur when no ATOM XML was passed in. </td><td> </td><td>Passed</td><td>Valid response.  Syntax errors in body may trigger this. </td></tr>
-<tr><td>Server Error</td><td>500</td><td>Internal Server Error</td><td>POST while database is offline. </td><td> </td><td>Passed</td><td>This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. </td></tr>
+<tr><th>Code Category</th><th>Code</th><th>Code Description</th><th>Example Request</th><th>Example Response </th><th>Notes</th></tr>
+<tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Collection URI.</td><td>200 + Atom Feed Document</td><td> </td></tr>
+<tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Member URI.</td><td>200 + Member Representation </td><td> </td>
+<tr><td>Successful</td><td>201</td><td>Created</td><td>POST to Collection URI with Member Representation.</td><td>Location: Member Entry URI</td><td> </td></tr>
+<tr><td>Client Error</td><td>405</td><td>Method Not Allowed</td><td> </td><td> </td><td>Valid response.&nbsp; A PUT or DELETE trigger possibly.  </td></tr>
+<tr><td>Client Error</td><td>422</td><td> </td><td>Typically this error occurs when malformed ATOM XML is passed to Atom Hopper. It can also occur when no ATOM XML was passed in. </td><td> </td><td>Valid response.  Syntax errors in body may trigger this. </td></tr>
+<tr><td>Server Error</td><td>500</td><td>Internal Server Error</td><td>POST while database is offline. </td><td> </td><td>This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. </td></tr>
 
 </table>
 
@@ -27,12 +25,14 @@ The following codes will never be returned by Atom Hopper:
 <tr><td>Informational</td><td>101</td><td>Switching Protocols</td></tr>
 <tr><td>Successful</td><td>202</td><td>Accepted</td></tr>
 <tr><td>Successful</td><td>203</td><td>Non-Authoritative Information</td></tr>
+<tr><td>Successful</td><td>204</td><td>No Content (Would be valid response, but only for DELETE, which Atom Hopper doesn't support.) </td></tr>
 <tr><td>Successful</td><td>205</td><td>Reset Content</td></tr>
 <tr><td>Successful</td><td>206</td><td>Partial Content</td></tr>
 <tr><td>Redirection</td><td>300</td><td>Multiple Choices</td></tr>
 <tr><td>Redirection</td><td>301</td><td>Moved Permanently</td></tr>
 <tr><td>Redirection</td><td>302</td><td>Found</td></tr>
 <tr><td>Redirection</td><td>303</td><td>See Other</td></tr>
+<tr><td>Redirection</td><td>304</td><td>Not Modified (Would be valid response, but only for PUT, which Atom Hopper doesn't support.  </td></tr>
 <tr><td>Redirection</td><td>305</td><td>Use Proxy</td></tr>
 <tr><td>Redirection</td><td>306</td><td>(Unused)</td></tr>
 <tr><td>Redirection</td><td>307</td><td>Temporary Redirect</td></tr>
