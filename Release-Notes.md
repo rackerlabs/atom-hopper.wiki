@@ -7,6 +7,7 @@
 
 The following features have been added and tested for this release:
 * Adding complex search ability (LDAP format)
+* JDBC adapter refactored to use a mock last link marker in the head call.
 
 ### Bug Fixes
 
