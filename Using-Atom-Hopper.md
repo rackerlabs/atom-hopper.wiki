@@ -75,6 +75,7 @@ For version 1.1.0 of Atom Hopper these following links will be used:
 * The **current** links to the feed.
 
 * The **last** links to the last page of ATOM entries in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
+**NOTE** The JDBC adapter uses a mock last link marker.  This is done to help move some of the heavier queries off the feed head call.
 
 * The **self** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
 
