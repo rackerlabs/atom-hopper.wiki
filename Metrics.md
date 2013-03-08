@@ -30,3 +30,30 @@ Note: In all the timers below the value of XXX is one of "tiny, small, medium an
 <pre>Time it takes to process a get last page request (with and without search categories)</pre>
 * db-get-last-page-XXXX, db-get-last-page-with-cats-XXX
 <pre>Time it takes to retrieve the last page entries from the database (with and without search categories)</pre>
+
+## Configuring an Atom Feed to Capture Timer Data ##
+
+The timers above can be turned on/off in the JDBC Adapter by editing the configuration in the **application-context.xml** file and setting the enableTimers property to true. Here's an example:
+
+```xml
+    <bean name="jdbc-feed-publisher" class="org.atomhopper.jdbc.adapter.JdbcFeedPublisher">
+        <property name="jdbcTemplate" ref="atomHopperJdbcTemplate" />
+        <property name="allowOverrideId">
+            <value>true</value>
+        </property>
+        <property name="allowOverrideDate">
+            <value>true</value>
+        </property>
+        <property name="enableTimers">
+            <value>true</value>
+        </property>
+    </bean>
+
+    <bean name="jdbc-feed-source" class="org.atomhopper.jdbc.adapter.JbdcFeedSource">
+        <property name="jdbcTemplate" ref="atomHopperJdbcTemplate" />  
+        <property name="enableTimers">
+            <value>true</value>
+        </property>
+    </bean>
+```
+
