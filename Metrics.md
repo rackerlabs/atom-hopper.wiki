@@ -1,6 +1,11 @@
 Atom Hopper uses [Yammer Metrics](http://metrics.codahale.com/) to capture metrics.
 
-## Metrics captured in Atom Hopper and published via JMX ##
+## Metrics captured in Atom Hopper##
+
+Metrics can be accessed through JMX or at
+```
+http://localhost:8080/atommetrics
+```
 
 ### Counters ###
 
