@@ -1,4 +1,4 @@
-###Configuring Atom Hopper to use the Postgres Data Adapter###
+###Configuring Atom Hopper to use the JDBC Data Adapter###
 
 **Note:** The JDBC Data Adapter is currently untested and is not production ready at this time.  For production needs please use the Hibernate data adapter.
 
@@ -92,3 +92,77 @@ Matches what is specified in the **application-context.xml** file.
 ```
 
 If Atom Hopper is currently running you will need to restart it for the changes to take effect.
+
+###Doing Advanced Filtering by Category with the JDBC Adapter###
+
+**Note:** The advanced search capability in JDBC data adapter ships with Atom hopper version 1.2.8 and above.
+
+Advanced filters (i.e. those requiring AND, OR and NOT and their combinations) by category is supported for LDAP style search parameters.
+
+**Single category Filter:** 
+
+The following is an example of searching on a category entered as **CAT1**:
+
+```
+http://localhost:8080/namespace/feed/?search=(cat=CAT1)
+```
+
+**Multiple Category AND Filter:** 
+
+The following is an example of searching on a category entered as **CAT1** and **CAT2**:
+
+```
+http://localhost:8080/namespace/feed/?search=(%26(cat=CAT1)(cat=CAT2))
+```
+
+**Note:** The %26 is the urlencoded value of the **&** operator. So the decoded search string above is (&(cat=CAT1)(cat=CAT2))
+
+Additionally you can use the word "AND" in place of the **&** operator in the above call like this:
+
+```
+http://localhost:8080/namespace/feed/?search=(AND(cat=CAT1)(cat=CAT2))
+```
+
+**Multiple Category OR Filter:** 
+
+The following is an example of searching on a category entered as **CAT1** or **CAT2**:
+
+```
+http://localhost:8080/namespace/feed/?search=(%7C(cat=CAT1)(cat=CAT2))
+```
+
+**Note:** The %7C is the urlencoded value of the **|** operator. So the decoded search string above is (|(cat=CAT1)(cat=CAT2))
+
+Additionally you can use the word "OR" in place of the **|** operator in the above call like this:
+
+```
+http://localhost:8080/namespace/feed/?search=(OR(cat=CAT1)(cat=CAT2))
+```
+
+**Single Category NOT Filter:** 
+
+The following is an example of searching on a category entered as not **CAT1**:
+
+```
+http://localhost:8080/namespace/feed/?search=(!(cat=CAT1))
+```
+
+Additionally you can use the word "NOT" in place of the **!** operator in the above call like this:
+
+```
+http://localhost:8080/namespace/feed/?search=(NOT(cat=CAT1))
+```
+
+**Multiple Category COMBINED Filter:** 
+
+The following is an example of searching on a category entered as **CAT1** and (**CAT2** or **CAT3**) but not **CAT4**:
+```
+http://localhost:8080/namespace/feed/?search=(%26(cat=CAT1)(%7C(cat=CAT2)(cat=CAT3))(!(cat=CAT4)))
+```
+**Note:** The %26 is the urlencoded value of the **&** operator and the %7C is the urlencoded value of the **|** operator. So the decoded search string above is (&(cat=CAT1)(|(cat=CAT2)(cat=CAT3))(!(cat=CAT4)))
+
+
+Additionally you can use the word "AND" in place of the **&** operator and the word "OR" in place of the **|** operator in the above call like this:
+```
+http://localhost:8080/namespace/feed/?search=(AND(cat=CAT1)(OR(cat=CAT2)(cat=CAT3))(NOT(cat=CAT4)))
+```
