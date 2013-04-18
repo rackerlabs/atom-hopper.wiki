@@ -93,7 +93,7 @@ Matches what is specified in the **application-context.xml** file.
 
 If Atom Hopper is currently running you will need to restart it for the changes to take effect.
 
-###Doing Advanced Filtering by Category with the JDBC Adapter###
+###Advanced Filtering by Category with the JDBC Adapter###
 
 **Note:** The advanced search capability in JDBC data adapter ships with Atom hopper version 1.2.8 and above.
 
@@ -155,7 +155,7 @@ http://localhost:8080/namespace/feed/?search=(NOT(cat=CAT1))
 
 **Multiple Category COMBINED Filter:** 
 
-The following is an example of searching on a category entered as **CAT1** and (**CAT2** or **CAT3**) but not **CAT4**:
+The following is an example of searching on a category entered as **CAT1** and ( **CAT2** or **CAT3** ) but not **CAT4**:
 ```
 http://localhost:8080/namespace/feed/?search=(%26(cat=CAT1)(%7C(cat=CAT2)(cat=CAT3))(!(cat=CAT4)))
 ```
