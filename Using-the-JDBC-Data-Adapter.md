@@ -167,7 +167,8 @@ Additionally you can use the word "AND" in place of the **&** operator and the w
 http://localhost:8080/namespace/feed/?search=(AND(cat=CAT1)(OR(cat=CAT2)(cat=CAT3))(NOT(cat=CAT4)))
 ```
 
-And here's an example of using an [LDAP library](https://www.unboundid.com/products/ldap-sdk/) to create the search strings. **Note:** The string will still need to be url encoded because of the '&' and '|' characters.
+###Building Search Strings Using an LDAP Library###
+Here's an example of using an [LDAP library](https://www.unboundid.com/products/ldap-sdk/) to create the search strings. **Note:** The string will still need to be url encoded because of the '&' and '|' characters.
 ```
 import com.unboundid.ldap.sdk.Filter;
 
