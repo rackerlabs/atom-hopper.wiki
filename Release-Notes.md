@@ -5,6 +5,7 @@
 ### New Features
 
 The following features have been added and tested for this release:
+* Added Regular Expression Support for Feeds within a namespace.
 
 ### Bug Fixes
 
