@@ -189,10 +189,10 @@ public static void main(String[] args) {
      System.out.println(orFilter.toString()); // (|(cat=CAT1)(cat=CAT2))
      System.out.println(notFilter.toString()); // (!(cat=CAT1))
 
-     Filter andForComplex = Filter.createANDFilter(cat2,cat3);
+     Filter orForComplex = Filter.createORFilter(cat2,cat3);
      Filter notForComplex = Filter.createNOTFilter(cat4);
-     Filter complex = Filter.createANDFilter(cat1, andForComplex, notForComplex);
+     Filter complex = Filter.createANDFilter(cat1, orForComplex, notForComplex);
 
-     System.out.println(complex.toString()); // (&(cat=CAT1)(&(cat=CAT2)(cat=CAT3))(!(cat=CAT4)))
+     System.out.println(complex.toString()); // (&(cat=CAT1)(|(cat=CAT2)(cat=CAT3))(!(cat=CAT4)))
 }
 ```
