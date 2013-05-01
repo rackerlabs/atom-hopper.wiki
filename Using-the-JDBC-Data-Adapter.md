@@ -166,3 +166,32 @@ Additionally you can use the word "AND" in place of the **&** operator and the w
 ```
 http://localhost:8080/namespace/feed/?search=(AND(cat=CAT1)(OR(cat=CAT2)(cat=CAT3))(NOT(cat=CAT4)))
 ```
+
+And here's an example of using an [LDAP library](https://www.unboundid.com/products/ldap-sdk/) to create the search strings. **Note:** The string will still need to be url encoded because of the '&' and '|' characters.
+```
+import com.unboundid.ldap.sdk.Filter;
+
+public static void main(String[] args) {
+
+     Filter cat1 = Filter.createEqualityFilter("cat", "CAT1");
+     Filter cat2 = Filter.createEqualityFilter("cat", "CAT2");
+     Filter cat3 = Filter.createEqualityFilter("cat", "CAT3");
+     Filter cat4 = Filter.createEqualityFilter("cat", "CAT4");
+
+     System.out.println(cat1.toString()); // (cat=CAT1)
+
+     Filter andFilter = Filter.createANDFilter(cat1, cat2);
+     Filter orFilter = Filter.createORFilter(cat1, cat2);
+     Filter notFilter = Filter.createNOTFilter(cat1);
+
+     System.out.println(andFilter.toString()); // (&(cat=CAT1)(cat=CAT2))
+     System.out.println(orFilter.toString()); // (|(cat=CAT1)(cat=CAT2))
+     System.out.println(notFilter.toString()); // (!(cat=CAT1))
+
+     Filter andForComplex = Filter.createANDFilter(cat2,cat3);
+     Filter notForComplex = Filter.createNOTFilter(cat4);
+     Filter complex = Filter.createANDFilter(cat1, andForComplex, notForComplex);
+
+     System.out.println(complex.toString()); // (&(cat=CAT1)(&(cat=CAT2)(cat=CAT3))(!(cat=CAT4)))
+}
+```
