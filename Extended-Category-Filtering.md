@@ -1,4 +1,4 @@
-**Note:** This page describes the design of extended category filtering, which is implemented in JDBC data adapter that ships with Atom hopper version 1.2.8 and above.
+**Note:** This page describes the design of extended category filtering, which is implemented in JDBC Data Adapter that ships with Atom hopper version 1.2.8 and above.
 
 # Requirements:
 1. Need to allow AND category searches
