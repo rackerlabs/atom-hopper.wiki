@@ -1,4 +1,4 @@
-This page describes the design of extended category filtering, which is **not yet implemented**.
+**Note:** This page describes the design of extended category filtering, which is implemented in JDBC data adapter that ships with Atom hopper version 1.2.8 and above.
 
 # Requirements:
 1. Need to allow AND category searches
@@ -19,23 +19,18 @@ Returns all entries that have both cat1 AND cat2 categories:
 `search=(&(cat=cat1)(cat=cat2))`
 or
 `search=(AND(cat=cat1)(cat=cat2))`
-or
-`search=(and(cat=cat1)(cat=cat2))`
 
 ## OR Search Example
 Returns all entries that have cat1 OR cat2 categories:
 `search=(|(cat=cat1)(cat=cat2))`
 or
 `search=(OR(cat=cat1)(cat=cat2))`
-or
-`search=(or(cat=cat1)(cat=cat2))`
+
 ## NOT Search Example
 Returns all entries that do NOT have cat1 category:
 `search=(!(cat=cat1))`
 or
 `search=(NOT(cat=cat1))`
-or
-`search=(not(cat=cat1))`
 
 ## Complex Search Example
 Returns all entries that have:
@@ -44,8 +39,6 @@ Category (cat 1 OR cat 2) AND have category (cat3 OR cat4) and do NOT have categ
 `search=(&(|(cat=cat1)(cat=cat2))(|(cat=cat3)(cat=cat4))(!(|(cat=cat5)(cat=cat6))))`
 or
 `search=(AND(OR(cat=cat1)(cat=cat2))(OR(cat=cat3)(cat=cat4))(NOT(OR(cat=cat5)(cat=cat6))))`
-or
-`search=(and(or(cat=cat1)(cat=cat2))(or(cat=cat3)(cat=cat4))(not(or(cat=cat5)(cat=cat6))))`
  
 ## Advantages
 1. Since we're using a standard LDAP format for our searches, we can use an open source library to parse the search string.
