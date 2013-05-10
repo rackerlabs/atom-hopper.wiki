@@ -24,17 +24,15 @@ You may take the Atom Hopper WAR file and deploy it to an HTTP server/servlet co
 You can get the Atom Hopper binary WAR file from this location:
 [http://maven.research.rackspacecloud.com/content/repositories/releases/org/atomhopper/atomhopper/](http://maven.research.rackspacecloud.com/content/repositories/releases/org/atomhopper/atomhopper/)
 
-If you wish to use H2 as your database then ensure the following path exists with permissions to read and write with the account you are using to run Apache Tomcat.
-
-Atom Hopper H2 database: **/opt/atomhopper**
-
 The following three paths (and files) must exist with permissions to read with the account you are using to run Apache Tomcat:
 
-Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**
-
-Config file for setting up the Hibernate data adapter: **/etc/atomhopper/application-context.xml**
-
-Config file for setting up the Logback properties: **/etc/atomhopper/logback.xml** and the resulting log file will be located here: **/var/log/atomhopper/atomhopper-logback.log**
+1. Config file for setting up namespaces and feeds: **/etc/atomhopper/atom-server.cfg.xml**.
+There's a [sample in the Atomhopper source tree](https://raw.github.com/rackerlabs/atom-hopper/master/atomhopper/src/main/resources/META-INF/atom-server.cfg.xml).
+1. Config file for setting up the Hibernate data adapter: **/etc/atomhopper/application-context.xml**.
+There's a [sample in the source tree](https://raw.github.com/rackerlabs/atom-hopper/master/atomhopper/src/main/webapp/META-INF/application-context.xml).
+The sample uses the H2 database engine so ensure that the **/opt/atomhopper** path exists with permissions to read and write with the account you are using to run Apache Tomcat.
+1. Config file for setting up the Logback properties: **/etc/atomhopper/logback.xml**.
+There's a [sample in the source tree](https://raw.github.com/rackerlabs/atom-hopper/master/atomhopper/src/main/webapp/META-INF/template-logback.xml).  It configures logback to log to **/var/log/atomhopper/atomhopper-logback.log** so you'll need to ensure that that path exists with permissions to read and write with the account you are using to run Apache Tomcat.
 
 **Note:** You can make changes to the **application-context.xml** and point to a different database (by default the Hibernate data adapter points to the H2 database.  If Atom Hopper is already running, you will need to re-start Tomcat for the changes to take effect.
 
