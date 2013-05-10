@@ -363,7 +363,7 @@ Atom Hopper uses Logback and by default looks for the **logback.xml** file in th
 /etc/atomhopper/logback.xml
 ```
 
-Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the file **template-logback.xml** from [here](https://github.com/rackspace/atom-hopper/tree/master/server/src/main/resources) and just change its name to: **logback.xml**
+Make sure this file exists and is readable by the user running the Atom Hopper instance.  You can copy the [template-logback.xml sample template](https://raw.github.com/rackerlabs/atom-hopper/master/atomhopper/src/main/webapp/META-INF/template-logback.xml) and just change its name to: **logback.xml**
 
 The log file will be located here: **/var/log/atomhopper/atomhopper-logback.log**
 
