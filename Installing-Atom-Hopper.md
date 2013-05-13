@@ -367,4 +367,4 @@ Make sure this file exists and is readable by the user running the Atom Hopper i
 
 The log file will be located here: **/var/log/atomhopper/atomhopper-logback.log**
 
-_Head on over to the [Using Atom Hopper](https://github.com/rackspace/atom-hopper/wiki/Using-Atom-Hopper) page now._
+_Head on over to the [Using Atom Hopper](https://github.com/rackerlabs/atom-hopper/wiki/Using-Atom-Hopper) page now._
