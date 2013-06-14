@@ -142,7 +142,7 @@ With HTTP POST:
       <td>format</td><td>Returns the feed in JSON format (Experimental)</td><td>json</td><td>(none)</td>
   </tr>
   <tr>
-      <td>search</td><td>Allows filtering of feed for only events of specified category.</td><td>json</td><td>(none)</td>
+      <td>search</td><td>Allows filtering of feed for only events of specified category.</td><td>String</td><td>(none)</td>
   </tr>
 </table>
 
