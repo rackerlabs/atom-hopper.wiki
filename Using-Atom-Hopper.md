@@ -1,5 +1,3 @@
-##Using Atom Hopper##
-
 ###Adding a New Entry###
 
 The following is an example of a simple ATOM entry (with three categories):
