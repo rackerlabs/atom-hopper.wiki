@@ -180,7 +180,9 @@ Entries return one ATOM XML entry which can be used to return a specific entry b
 http://localhost:8080/namespace/feed/entries/urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d 
 ```
 
-###Filter Entries by Category - Experimental###
+###Filter Entries by Category### 
+
+The JDBC Data Adapter supports advanced filtering by category, including OR, NOT, and AND criteria. See details and examples at the "Advanced Filtering by Category with the JDBC Adapter" section of [Using-the-JDBC-Data-Adapter](https://github.com/rackerlabs/atom-hopper/wiki/Using-the-JDBC-Data-Adapter).
 
 **Note:** The category search functionality using the Hibernate data adapter is limited to one search item (one category term) at this time. If the query string is malformed it will be ignored and return all results with no filter.
 
