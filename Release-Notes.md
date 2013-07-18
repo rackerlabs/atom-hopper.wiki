@@ -1,13 +1,22 @@
 # Release Notes
 
-## Release 1.2.9 (In Progress)
+## Release 1.2.10 (7/18/2013)
+
+The following features have been added and tested for this release:
+* Add Previous and Next links as HTTP "Link" header
+
+## Release 1.2.9 (5/28/2013)
 
 ### New Features
 
 The following features have been added and tested for this release:
 * Added Regular Expression Support for Feeds within a namespace.
+* JDBC Adapter: Switch to use Tomcat connection pool
+* JDBC Adapter: Return 409 for duplicate entries
 
 ### Bug Fixes
+* Fix bug where responses do not have a proper Content-Type
+* RPM package fixes
 
 ### Known Bugs
 
