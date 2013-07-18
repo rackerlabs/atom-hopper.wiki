@@ -1,5 +1,9 @@
 # Release Notes
 
+## Release 1.2.11 (IN PROGRESS)
+
+### New Features
+
 ## Release 1.2.10 (7/18/2013)
 
 The following features have been added and tested for this release:
