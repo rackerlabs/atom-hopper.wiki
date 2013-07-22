@@ -1,5 +1,3 @@
-# Release Notes
-
 ## Release 1.2.11 (IN PROGRESS)
 
 ### New Features
