@@ -1,6 +1,14 @@
-## Release 1.2.11 (IN PROGRESS)
+## Release 1.2.13 (IN PROGRESS)
 
-### New Features
+## Release 1.2.12 (9/3/2013)
+
+The following performance improvement has been added and tested for the JDBC Adapter in this release:
+* add new optional parameter for JdbcFeedSource: feedHeadDelayInSeconds. This parameter allows Atom Hopper JDBC Adapter to return only entries that are feedHeadDelayInSeconds older than current timestamp. In a busy multi-threaded and multi-process database, timestamp and id are not guaranteed to be in order. I.e: entries with earlier timestamp may get inserted later and the same is with id. This parameter allows Atom Hopper to only return list of entries whose order will not likely to change by late inserts.
+
+## Release 1.2.11 (7/29/2013)
+
+The following stability improvement has been added and tested for the JDBC Adapter in this release:
+* add Around Advice that knows how to retry connection failures from Tomcat connection pools to the database backend.
 
 ## Release 1.2.10 (7/18/2013)
 
