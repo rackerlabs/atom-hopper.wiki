@@ -35,7 +35,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres and JDBC performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
@@ -57,7 +57,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres and JDBC performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
@@ -80,7 +80,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres and JDBC performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
@@ -106,7 +106,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres and JDBC performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
@@ -133,7 +133,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres and JDBC performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
@@ -167,7 +167,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
@@ -198,7 +198,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 
 ----
@@ -214,7 +214,7 @@ The following features have been added and tested for this release:
  * Performance improvement
  * Support for multiple category search 
 * Migration data adapter - this adds the ability to migrate from one database schema to another while entries are still being added to the feed.
-* Added the ability to override the entry id and date values for new ATOM entries
+* Added the ability to override the entry id and date values for new Atom entries
 * Log4j has been removed and replaced with logback
 
 ### Bug Fixes
@@ -233,7 +233,7 @@ The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
-* Multiple 'Content' elements can be inserted in an ATOM entry and posted. This appears to be a bug in Apache Abdera (not fully validating the ATOM Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
+* Multiple 'Content' elements can be inserted in an Atom entry and posted. This appears to be a bug in Apache Abdera (not fully validating the Atom Entry when parsing). We've entered a bug into Abdera's issue tracker: [https://issues.apache.org/jira/browse/ABDERA-307](https://issues.apache.org/jira/browse/ABDERA-307)
 
 ----
 
@@ -392,11 +392,11 @@ The following bugs are known and will be fixed in future releases:
 
 The following features have been added and tested for this release:
 
-* Ability to force links (feed header links and self references in the ATOM entries) to use HTTP or HTTPS, this allows for a configuration where incoming requests are via SSL but get terminated as SSL by a load balancer, etc.
+* Ability to force links (feed header links and self references in the Atom entries) to use HTTP or HTTPS, this allows for a configuration where incoming requests are via SSL but get terminated as SSL by a load balancer, etc.
 
 ### Bug Fixes
 
-* (FIXED) Issue where an empty POST (no valid ATOM XML) returned an HTTP 500 instead of HTTP 422
+* (FIXED) Issue where an empty POST (no valid Atom XML) returned an HTTP 500 instead of HTTP 422
 * (FIXED) Issue where an HTTP 500 occurred when following the previous from the feed head
 * (FIXED) Issue with MongoDB last link when using search criteria, the search criteria was not applied so the paging was off
 * (FIXED) Issue with the feed self link (on feed head request it was defaulting to forward)
@@ -450,7 +450,7 @@ This release is focused on updates to the Next, Previous, and First links in the
 The following features have been added and tested for this release:
 
 * MongoDB data adapter - this adds support for the MongoDB NoSQL database as an additional data adapter (this is a preview feature, production environments should still be using the Hibernate data adapter)
-* Next, Previous and Last links in the feed header have been updated to work more similar to other ATOM feeds - this changes how you move through ATOM entries in a feed and is more "page" based now.
+* Next, Previous and Last links in the feed header have been updated to work more similar to other Atom feeds - this changes how you move through Atom entries in a feed and is more "page" based now.
 
 ### Removals
 
@@ -485,7 +485,7 @@ This release was focused on a bug fix.
 
 ### Bug Fixes
 
-* (FIXED) Issue where multiple databases with same feed name were causing ATOM entries to persist to the same database
+* (FIXED) Issue where multiple databases with same feed name were causing Atom entries to persist to the same database
 
 ### In-Flight Features
 
@@ -533,11 +533,11 @@ This release was focused on testing and bug fixes.
 
 The following features have been added and tested for this release:
 
-* In the feed head "oldest-entry" link has been renamed to "last" to be more ATOM compliant
+* In the feed head "oldest-entry" link has been renamed to "last" to be more Atom compliant
 * Added "updated" element to the feed head
 * Added "self" link to the feed head
 * General code clean-up and adding of new tests
-* ATOM feed generated by Atom Hopper is now compliant according to the W3C validator
+* Atom feed generated by Atom Hopper is now compliant according to the W3C validator
 * Renamed the RPM and WAR artifact to have "atomhopper" in the name rather than "ah-war"
 * The limit on the feed entries returned must be an integer between 1 and 1000, will default to 25
 * Documentation is now provided via a PDF
@@ -631,7 +631,7 @@ The following features have been added and tested for this release:
 
 ### Bug Fixes
 
-* (FIXED) The self referencing ATOM entry link doesn't support HTTPS configurations
+* (FIXED) The self referencing Atom entry link doesn't support HTTPS configurations
 
 ### In-Flight Features
 
@@ -705,7 +705,7 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 0.9.7 (1/6/2012)
 
-Release 0.9.7 is mainly focused on removing the ascending feed order configuration (not compliant with the ATOM spec) and getting the RPM ready for field testing.
+Release 0.9.7 is mainly focused on removing the ascending feed order configuration (not compliant with the Atom spec) and getting the RPM ready for field testing.
 
 ### New Features
 
@@ -741,7 +741,7 @@ The following features have been added and tested for this release:
 
 ### Bug Fixes
 
-* (FIXED) Changing the servlet URL Pattern value from the default of /\* causes the ATOM entry self links to be incorrect
+* (FIXED) Changing the servlet URL Pattern value from the default of /\* causes the Atom entry self links to be incorrect
 * (FIXED) When getting the feed page from the Hibernate data adapter there was no query criteria on the feed name (affects scenarios with multiple feeds)
 * (FIXED) Criteria to query on feed name was not being applied to the getFeedPage method
 
@@ -769,7 +769,7 @@ Improved database read/write speed of Atom entries.&nbsp; Tested against H2, MyS
 The following bugs are known and will be fixed in future releases:
 
 * The author value for the feed is not displayed
-* Changing the Servlet URL Pattern value from the default of /\* causes the ATOM entry self links to be incorrect
+* Changing the Servlet URL Pattern value from the default of /\* causes the Atom entry self links to be incorrect
 
 ----
 ## Release 0.9.4 (11/23/2011)
@@ -787,7 +787,7 @@ Updates: Minor issue fixed with a single operator on the query string but no sea
 ----
 ## Release 0.9.1 (9/30/2011)
 
-Updates to Release 0.9. Includes: bug fixes, weak eTag support, the ability to add categories and query/filter on those categories, ordering the ATOM feed (LIFO, FIFO), support for JSON feed returns, and the update of the default Jetty server (for the standalone version) to the final Jetty 8.x release.
+Updates to Release 0.9. Includes: bug fixes, weak eTag support, the ability to add categories and query/filter on those categories, ordering the Atom feed (LIFO, FIFO), support for JSON feed returns, and the update of the default Jetty server (for the standalone version) to the final Jetty 8.x release.
 
 ----
 ## Release 0.9.0 (9/16/2011)
