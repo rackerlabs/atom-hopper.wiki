@@ -1,6 +1,6 @@
 ###Adding a New Entry###
 
-The following is an example of a simple ATOM entry (with three categories):
+The following is an example of a simple Atom entry (with three categories):
 
 ```xml
 <entry xmlns="http://www.w3.org/2005/Atom">
@@ -20,16 +20,16 @@ The above ATOM XML can be sent to Atom Hopper via an **HTTP POST** along with th
 Content-Type: **application/atom+xml**
 
 * You can use whatever tool you feel comfortable with to POST this entry to Atom Hopper
-* An HTTP/HTTPS POST is used to insert new ATOM entries into Atom Hopper. You will need to make the appropriate changes to Apache Tomcat (or whatever application server you are using) to support HTTPS/SSL.
+* An HTTP/HTTPS POST is used to insert new Atom entries into Atom Hopper. You will need to make the appropriate changes to Apache Tomcat (or whatever application server you are using) to support HTTPS/SSL.
 * Control and illegal characters must be escaped, whether [XML](http://www.w3.org/TR/REC-xml/) or [JSON](http://www.ietf.org/rfc/rfc4627.txt).
 
-Once you have posted the above ATOM XML to the correct Atom Hopper endpoint you should receive an **HTTP 201** (Created) response back along with the ATOM XML you posted in the body.
+Once you have posted the above Atom XML to the correct Atom Hopper endpoint you should receive an **HTTP 201** (Created) response back along with the Atom XML you posted in the body.
 
 ###Adding One or More Categories###
 
 Atom Hopper can query based upon **Categories** (see further below for an example).
 
-To add categories to an ATOM entry you must include the category element along with a **term** attribute:
+To add categories to an Atom entry you must include the category element along with a **term** attribute:
 
 **Single Category**
 
@@ -48,7 +48,7 @@ Note: Category tags are case sensitive.
 
 ###Getting the Feed###
 
-An **HTTP GET** is used to retrieve the ATOM feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for a specific entry, forward and backward paging, category searches, and JSON feed returns (experimental).
+An **HTTP GET** is used to retrieve the Atom feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for a specific entry, forward and backward paging, category searches, and JSON feed returns (experimental).
 
 * Note: Control and illegal characters must be escaped in the url.
 
@@ -72,14 +72,14 @@ For version 1.1.0 of Atom Hopper these following links will be used:
 
 * The **current** links to the feed.
 
-* The **last** links to the last page of ATOM entries in the database for the specified feed.  This can be useful for finding the first ATOM entry ever inserted for a given feed.
+* The **last** links to the last page of Atom entries in the database for the specified feed.  This can be useful for finding the first Atom entry ever inserted for a given feed.
 **NOTE:** The JDBC adapter uses a mock last link marker.  This is done to help move some of the heavier queries off the feed head call.
 
-* The **self** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new ATOM entries have been entered, then those will appear as well.
+* The **self** link brings back the entry you're currently viewing.  Keep in mind: in the example above we are hitting the feed with no options; if any new Atom entries have been entered, then those will appear as well.
 
-* The **next** link allows you to page to the next page of ATOM entries. When you get to the end of the feed this link will not be present.
+* The **next** link allows you to page to the next page of Atom entries. When you get to the end of the feed this link will not be present.
 
-* The **previous** link allows you to page to the previous page of ATOM entries. This link is always present in the feed header and if you are at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
+* The **previous** link allows you to page to the previous page of Atom entries. This link is always present in the feed header and if you are at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
 
 * **Warning:** Note that when viewed in a web browser or web tool such as Poster, each **&** characters in a link is returned as an HTML ampersand character code.  To follow the link in a web browser or web tool such as Poster, you **must** change each HTML ampersand character code to **&**.  When using Atom Hopper from an application, this will not occur.  For example:
 
@@ -107,7 +107,7 @@ This should not be a concern though when using an XML parser.
 
 ###Self Referencing Links with HTTP/HTTPS###
 
-You will notice when the ATOM feed is returned each ATOM entry will have a self-referencing link. The appearance of your self-referencing ATOM entry links will depend upon whether you use HTTP or HTTPS.
+You will notice when the Atom feed is returned each Atom entry will have a self-referencing link. The appearance of your self-referencing Atom entry links will depend upon whether you use HTTP or HTTPS.
 
 With HTTPS POST:
 
@@ -128,7 +128,7 @@ With HTTP POST:
     <th>Parameter Name</th><th>Description</th><th>Data Type/Acceptable Values</th><th>Default</th>
   </tr>
   <tr>
-    <td>marker</td><td>The unique id of an ATOM entry</td><td>Valid ID</td><td>(none)</td>
+    <td>marker</td><td>The unique id of an Atom entry</td><td>Valid ID</td><td>(none)</td>
   </tr>
   <tr>
     <td>direction</td><td>The direction from the current marker (or entry) to start getting more entries from</td><td>forward | backward</td><td>forward</td>
@@ -172,9 +172,9 @@ http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-28
 
 ###Getting a Single Entry###
 
-**Note:** The uuid keyword is the unique ID of the ATOM entry and will be entered by Atom Hopper.
+**Note:** The uuid keyword is the unique ID of the Atom entry and will be entered by Atom Hopper.
 
-Entries return one ATOM XML entry which can be used to return a specific entry by itself.
+Entries return one Atom XML entry which can be used to return a specific entry by itself.
 
 ```
 http://localhost:8080/namespace/feed/entries/urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d 
@@ -216,9 +216,9 @@ You can receive a feed in [JSON](http://json.org/) format by doing the following
 http://localhost:8080/namespace/feed/?format=json
 ```
 
-We use the [Abdera JSON Writer](https://cwiki.apache.org/ABDERA/json-serialization.html) to translate simple ATOM entries to JSON. Make sure to fully test this with your ATOM entries to ensure the JSON is properly matched.
+We use the [Abdera JSON Writer](https://cwiki.apache.org/ABDERA/json-serialization.html) to translate simple Atom entries to JSON. Make sure to fully test this with your Atom entries to ensure the JSON is properly matched.
 
-**Note:** If you want to embed JSON into an ATOM XML entry then make sure to wrap the JSON content in an XML CDATA section.
+**Note:** If you want to embed JSON into an Atom XML entry then make sure to wrap the JSON content in an XML CDATA section.
 
 ###Weak ETag Support###
 
@@ -226,13 +226,13 @@ Atom Hopper supports weak entity tags (ETags).
 An ETag identitifies a specific version of a feed. When the content of the feed changes, a different ETag is assigned. This is an efficient way of checking whether a previously-processed feed has changed.
 Weak ETags are sent back in the HTTP header with a name of ETag.  
 
-A weak ETag for a feed containing more than one ATOM entry looks like this:
+A weak ETag for a feed containing more than one Atom entry looks like this:
 
 ```
 W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:def3ba91-799f-4347-833e-d9a97d3359dc"
 ```
 
-A weak ETag for a feed with only one ATOM entry looks like this:
+A weak ETag for a feed with only one Atom entry looks like this:
 ```
 W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76"
 ```
