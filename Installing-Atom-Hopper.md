@@ -139,12 +139,12 @@ Assuming Atom Hopper needs to have its own url-pattern mapping you will also nee
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
     <display-name>Atom Hopper Server</display-name>
-    <description>ATOM</description>
+    <description>Atom</description>
 
 <!-- stuff omitted for brevity -->
 
         <!--
-            Use the atomhopper-url-pattern to match the url-pattern so ATOM entries
+            Use the atomhopper-url-pattern to match the url-pattern so Atom entries
             use valid self URLs.
 
             Ex: <url-pattern>/atom/*</url-pattern>
@@ -173,7 +173,7 @@ Assuming Atom Hopper needs to have its own url-pattern mapping you will also nee
 
 ## Namespace and Feed Configuration
 
-You will need to define one or more paths for your incoming and outgoing ATOM based data.  As an example let's say I wanted to create an ATOM feed about new product announcements at [Rackspace](http://www.rackspace.com).  I would like my URL to look like the following:
+You will need to define one or more paths for your incoming and outgoing Atom based data.  As an example let's say I wanted to create an Atom feed about new product announcements at [Rackspace](http://www.rackspace.com).  I would like my URL to look like the following:
 
 ```
 http://mydomain.com/whatsnew/products/
