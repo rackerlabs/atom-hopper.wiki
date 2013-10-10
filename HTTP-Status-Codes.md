@@ -13,7 +13,7 @@ The following codes may be returned by Atom Hopper:
 <tr><td>Successful</td><td>200</td><td>OK</td><td>GET to Member URI.</td><td>200 + Member Representation </td><td> </td>
 <tr><td>Successful</td><td>201</td><td>Created</td><td>POST to Collection URI with Member Representation.</td><td>Location: Member Entry URI</td><td> </td></tr>
 <tr><td>Client Error</td><td>405</td><td>Method Not Allowed</td><td> </td><td> </td><td>Valid response.&nbsp; A PUT or DELETE trigger possibly.  </td></tr>
-<tr><td>Client Error</td><td>422</td><td> </td><td>Typically this error occurs when malformed ATOM XML is passed to Atom Hopper. It can also occur when no ATOM XML was passed in. </td><td> </td><td>Valid response.  Syntax errors in body may trigger this. </td></tr>
+<tr><td>Client Error</td><td>422</td><td> </td><td>Typically this error occurs when malformed Atom XML is passed to Atom Hopper. It can also occur when no Atom XML was passed in. </td><td> </td><td>Valid response.  Syntax errors in body may trigger this. </td></tr>
 <tr><td>Server Error</td><td>500</td><td>Internal Server Error</td><td>POST while database is offline. </td><td> </td><td>This is returned for the network failure scenario - if the database server is rebooted, Atom Hopper will return a 500 until the database is ready again.  When the database comes online, Atom Hopper begins to save entries again. </td></tr>
 
 </table>
