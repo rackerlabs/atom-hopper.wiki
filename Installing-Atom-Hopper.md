@@ -261,6 +261,48 @@ The corresponding atom-server.cfg.xml would look like this:
     </atom-hopper-config>
 ```
 
+### Defining an archive feed
+
+Atom Hopper can also support archive feeds according to the [RFC 5005, Feed Paging and Archiving ](http://tools.ietf.org/html/rfc5005#section-4) specification.
+
+An archive feed requires the following configurations within atom-server.cfg.xml:
+
+* =archived="true"= - Declares feed as an archive feed. 
+* =<current-feed href="/feed" />= - Declares the "current" link URL for the archive feed.  (A URL containing the latest events in the feed which is archived)
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://atomhopper.org/atom/hopper-config/v1.0 ./../../config/atom-hopper-config.xsd">
+    <defaults>
+        <author name="Atom Hopper" />
+    </defaults>
+
+    <host domain="domain.com" scheme="http" />
+    <workspace title="Testing Namespce" resource="/test/">
+        <defaults>
+            <author name="Atom Hopper in Workspace" />
+        </defaults>
+
+        <categories-descriptor reference="workspace-categories-descriptor" />
+
+        <feed title="Testing Feed" resource="/feed" archived="false">
+            <feed-source reference="feed-source-adapter" />
+
+            <publisher reference="net.jps.atom.adapter.InMemoryPublisher">
+                <parameter name="net.jps.atom.adapter.db.show_sql" value="true" />
+            </publisher>
+            <archive-feed href="/archive" />
+        </feed>
+
+        <feed title="Testing Feed Archive" resource="/archive/" archived="true">
+            <feed-source reference="feed-archive-adapter" />
+            <current-feed href="/feed" />
+        </feed>
+    </workspace>
+</atom-hopper-config>
+```
+
+
 ## Domain and Scheme configuration
 
 Make sure to set the domain information with the domain or IP address as well as port number where your Atom Hopper server lives.  For example, if my domain is atomhopper.org and the port is 8080 then I would need to set the following:
