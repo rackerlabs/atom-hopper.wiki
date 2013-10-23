@@ -105,7 +105,7 @@ This should not be a concern though when using an XML parser.
 
 ### Getting an Archived Feed
 
-An archived feed is access with the same URL format as a regular feed, but the feed XML is constructed slightly differently.
+An archived feed is accessed with the same URL format as a regular feed, but the feed XML is constructed slightly differently.
 
 The header for an archive feed will look like the following:
 ```xml
