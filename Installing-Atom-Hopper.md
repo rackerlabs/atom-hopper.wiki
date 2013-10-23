@@ -1,4 +1,4 @@
-# Installing Atom Hopper
+``# Installing Atom Hopper
 
 You can install Atom Hopper by several methods:
 
@@ -267,7 +267,7 @@ Atom Hopper can also support archive feeds according to the [RFC 5005, Feed Pagi
 
 An archive feed requires the following configurations within atom-server.cfg.xml:
 
-* =archived="true"= - Declares feed as an archive feed. 
+* ``archived="true"`` - Declares feed as an archive feed. 
 * =<current-feed href="/feed" />= - Declares the "current" link URL for the archive feed.  (A URL containing the latest events in the feed which is archived)
 
 ```xml
