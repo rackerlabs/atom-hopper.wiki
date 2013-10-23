@@ -268,7 +268,7 @@ Atom Hopper can also support archive feeds according to the [RFC 5005, Feed Pagi
 An archive feed requires the following configurations within ``atom-server.cfg.xml``:
 
 * ``archived="true"`` - Declares feed as an archive feed. 
-* ``<current-feed href="[URL]" />`` - Declares the "current" link URL for the archive feed (The corresponding feed for this archive feed).  This can either be a complete URL (E.g., http://feed.com/archive) or just the path if the feed is hosted on the same server.
+* ``<current-feed href="[URL]" />`` - Declares the "current" link URL for the corresponding feed for this archive feed.  (The corresponding feed which has the most recent events & is continually upddated).  This can either be a complete URL (E.g., http://feed.com/archive) or just the path if the feed is hosted on the same server.
 
 Corresponding configuration file:
 
