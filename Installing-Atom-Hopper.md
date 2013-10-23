@@ -270,6 +270,8 @@ An archive feed requires the following configurations within ``atom-server.cfg.x
 * ``archived="true"`` - Declares feed as an archive feed. 
 * ``<current-feed href="[URL]" />`` - Declares the "current" link URL for the archive feed (The corresponding feed for this archive feed).  This can either be a complete URL (E.g., http://feed.com/archive) or just the path if the feed is hosted on the same server.
 
+Corresponding configuration file:
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://atomhopper.org/atom/hopper-config/v1.0 ./../../config/atom-hopper-config.xsd">
@@ -308,6 +310,8 @@ To reference an archive feed from a feed, the URL to the archive feed is declare
 
 * ``<archive-feed href="/archive" />`` - Declares the "next-archive" link URL which will exist in the last page of the feed.  This can either be a complete URL (E.g., http://feed.com/archive) or just the path if the feed is hosted on the same server.
 
+Corresponding configuration file:
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <atom-hopper-config xmlns="http://atomhopper.org/atom/hopper-config/v1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://atomhopper.org/atom/hopper-config/v1.0 ./../../config/atom-hopper-config.xsd">
@@ -339,6 +343,8 @@ To reference an archive feed from a feed, the URL to the archive feed is declare
     </workspace>
 </atom-hopper-config>
 ```
+
+
 
 ## Domain and Scheme configuration
 
