@@ -103,6 +103,29 @@ http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-97
 
 This should not be a concern though when using an XML parser. 
 
+### Getting an Archived Feed
+
+An archived feed is access with the same URL format as a regular feed, but the feed XML is constructed slightly differently.
+
+The header for an archive feed will look like the following:
+``xml
+<link href="http://localhost:8080/archive/glance/events/ORD1/?timestamp=2013-10-23T20:45:50.888+0000&uuid=b1ee2b02-b3a9-48c2-bae5-80146f55dd87&direction=backward&limit=100" rel="self" />
+<link href="http://localhost:8080/glance/events" rel="current" />
+<link href="http://localhost:8080/archive/glance/events/ORD1/?timestamp=2013-10-23T20:40:04.125+0000&uuid=07eb3cd1-6c87-40e3-9645-6d1788ad8de2&direction=backward&limit=100" rel="next-archive" />
+<link href="http://localhost:8080/archive/glance/events/ORD1/?timestamp=2013-10-23T20:45:50.912+0000&uuid=57a59556-af53-4414-baed-17efe2fe8594&direction=forward&limit=100" rel="prev-archive" />
+``
+
+
+
+The following links will be used:
+
+* The **current** links to the corresponding regular feed (the one corresponding to the archive feed).
+* The **self** link brings back the entry you're currently viewing. 
+* The **next-archive** link allows you to page to the next page of Atom entries. When you get to the end of the feed this link will not be present.
+* The **prev-archive** link allows you to page to the previous page of Atom entries. 
+
+The feed will also contain an ``<fh:archive>`` node, denoting it as an archive.
+
 ----
 
 ###Self Referencing Links with HTTP/HTTPS###
