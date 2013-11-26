@@ -1,5 +1,17 @@
-###Adding a New Entry###
+<hr/>
+##### Table of Contents
+[Adding a New Entry](#add-new-entry)<br/>
+= [Adding One or More Categories](#add-one-or-more-categories)<br/> 
+[Getting the Feed](#get-feed)<br/>
+= [Response Format](#response-format)<br/>
+= [Parsing Atom Links](#parse-links)<br/>
+= [Getting an Archived Feed](#get-archived)<br/>
+= [Self Referencing Links with HTTP/HTTPS](#self-referencing-links)<br/>
+[Query Parameters](#query-params)<br/>
+<hr/>
 
+<a name="#add-new-entry"/>
+###Adding a New Entry###
 The following is an example of a simple Atom entry (with three categories):
 
 ```xml
@@ -25,7 +37,8 @@ Content-Type: **application/atom+xml**
 
 Once you have posted the above Atom XML to the correct Atom Hopper endpoint you should receive an **HTTP 201** (Created) response back along with the Atom XML you posted in the body.
 
-###Adding One or More Categories###
+<a name="#add-one-or-more-categories"/>
+####Adding One or More Categories####
 
 Atom Hopper can query based upon **Categories** (see further below for an example).
 
@@ -45,10 +58,10 @@ To add categories to an Atom entry you must include the category element along w
 ```
 Note: Category tags are case sensitive.
 
-
+<a name="#get-feed"/>
 ###Getting the Feed###
 
-An **HTTP GET** is used to retrieve the Atom feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for a specific entry, forward and backward paging, category searches, and JSON feed returns (experimental).
+An **HTTP GET** is used to retrieve the Atom feed (or a single entry) from Atom Hopper. The HTTP GET request supports asking for the most recent entries in a feed (also called the feed head), a specific entry, forward and backward paging, category searches.
 
 * Note: Control and illegal characters must be escaped in the url.
 
@@ -58,9 +71,9 @@ To get the feed on a default installation perform an HTTP GET against the follow
 http://localhost:8080/namespace/feed/ 
 ```
 
-**Note:** Starting with Atom Hopper version 1.1.0 we have moved to a paging system to navigate through a feed.  You will now see a **previous**, **next**, and **last** set of links when they are applicable.  The feed header in version 1.1.0+ will look like the following:
+**Note:** Starting with Atom Hopper version 1.1.0 we have moved to a paging system to navigate through a feed.  You will now see a **previous**, **next**, and **last** set of links when they are applicable.  The feed header in version 1.1.0+ will look like the following, assuming HTTP client sends the "Accept: application/xml" header:
 
-```
+```xml
   <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-9791819cc82f&amp;limit=25&amp;search=&amp;direction=forward" rel="previous" />
   <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:2de9cd50-5665-48f2-be91-d8fe06fdc471&amp;limit=25&amp;search=&amp;direction=backward" rel="next" />
   <link href="http://localhost:8080/namespace/feed/?marker=urn:uuid:580ea828-67a7-4f96-8c69-b4d05e81e0fa&amp;limit=25&amp;search=&amp;direction=backward" rel="last" />
@@ -81,7 +94,19 @@ For version 1.1.0 of Atom Hopper these following links will be used:
 
 * The **previous** link allows you to page to the previous page of Atom entries. This link is always present in the feed header and if you are at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled).
 
-* **Warning:** Note that when viewed in a web browser or web tool such as Poster, each **&** characters in a link is returned as an HTML ampersand character code.  To follow the link in a web browser or web tool such as Poster, you **must** change each HTML ampersand character code to **&**.  When using Atom Hopper from an application, this will not occur.  For example:
+<a name="#response-format"/>
+####Response Format####
+By default, if HTTP client sends the header "Accept: */*", Atom Hopper will return an XML document as a response. It is recommended that HTTP client explicitly sends the "application/xml" in the Accept header.
+
+Atom Hopper also supports the experimental JSON response format. HTTP client can send "application/json" in the Accept header to get JSON response format.
+
+<a name="#parse-links"/>
+####Parsing Atom Links####
+Per [W3C HTML spec](http://www.w3.org/TR/html4/appendix/notes.html#h-B.2.2), it is illegal to not escape '&' in a URL in HTML document. The above link speaks of having the '&' inside HTML document, particularly the anchor element (<A>) with href attribute.
+
+If HTTP client sends in "Accept: */*" or "Accept: application/xml", Atom Hopper response will be an XML document. Here, the same rule will apply. The <link> element with href attribute will contain a URL and all the XML special characters will be escaped.
+
+**Warning:** Note that when viewed in a web browser or web tool such as Poster, each **&** characters in a link is returned as an HTML ampersand character code.  To follow the link in a web browser or web tool such as Poster, you **must** change each HTML ampersand character code to **&**.  When using Atom Hopper from an application, this will not occur.  For example:
 
 When viewed in a web browser, the feed will return:
 
@@ -103,7 +128,8 @@ http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-97
 
 This should not be a concern though when using an XML parser. 
 
-### Getting an Archived Feed
+<a name="#get-archived"/>
+#### Getting an Archived Feed
 
 An archived feed is accessed with the same URL format as a regular feed, but the feed XML is constructed slightly differently.
 
@@ -127,7 +153,8 @@ The feed will also contain an ``<fh:archive>`` node, denoting it as an archive.
 
 ----
 
-###Self Referencing Links with HTTP/HTTPS###
+<a name="#self-referencing-links"/>
+####Self Referencing Links with HTTP/HTTPS####
 
 You will notice when the Atom feed is returned each Atom entry will have a self-referencing link. The appearance of your self-referencing Atom entry links will depend upon whether you use HTTP or HTTPS.
 
