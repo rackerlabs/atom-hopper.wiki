@@ -11,9 +11,14 @@
   == [Paging Forward and Backward](#paging-forward-backward)<br/>
   == [Getting a Single Entry](#get-an-entry)<br/>
   == [Filtering Entry by Category](#filter-by-category)<br/>
+  == [JSON Feed Response (Experimental)](#json-experimental-response)<br/>
+  == [Weak ETag Support](#week-etag)<br/>
+**[Administering Atom Hopper](#admin-atomhopper)**<br/>
+  == [Getting Atom Hopper Version Information](#get-atomhopper-version)<br/>
+  == [Checking Atom Hopper Logging](#check-atomhopper-logging)<br/>
 <hr/>
 
-<a name="#add-new-entry"/>
+<a name="add-new-entry"/>
 ###Adding a New Entry###
 An HTTP POST is used to insert new Atom entries into Atom Hopper. The following is an example of a simple Atom entry (with three categories):
 
@@ -40,7 +45,7 @@ The above Atom XML can be sent to Atom Hopper via an **HTTP POST** along with th
 
 Once you have posted the above Atom XML to the correct Atom Hopper endpoint you should receive an **HTTP 201** (Created) response back along with the Atom XML you posted in the body.
 
-<a name="#add-one-or-more-categories"/>
+<a name="add-one-or-more-categories"/>
 ####Adding One or More Categories####
 
 Atom Hopper can query based upon **Categories** (see further below for an example). To add categories to an Atom entry you must include the category element along with a **term** attribute:
@@ -59,14 +64,14 @@ Atom Hopper can query based upon **Categories** (see further below for an exampl
 ```
 **Note:** Category tags are case sensitive.
 
-<a name="#get-feed"/>
+<a name="get-feed"/>
 ###Getting the Feed###
 
 An **HTTP GET** is used to retrieve the Atom feed or a single entry from Atom Hopper. The HTTP GET request supports asking for the most recent entries in a feed (also called the Feed Head), a specific/single atom entry, forward and backward paging, and category searches.
 
 **Note:** Control and illegal characters must be escaped in the url.
 
-<a name="#get-feed-head"/>
+<a name="get-feed-head"/>
 ####Getting the Feed Head####
 To get the feed on a default installation perform an HTTP GET against the following URL:
 
@@ -103,7 +108,7 @@ The semantics of the links are described below:
 
 * The **previous** link allows you to page to the previous page of Atom entries. This link is always present in the feed header and if you are at the top of the feed and you follow this link it will return an empty feed (assuming no need entries have come in since you last polled). The entries in the **previous** page would be newer than those in the current page.
 
-<a name="#parse-links"/>
+<a name="parse-links"/>
 ####Parsing Feed Links####
 Per [W3C HTML spec](http://www.w3.org/TR/html4/appendix/notes.html#h-B.2.2), it is illegal to not escape **&** in a URL in HTML document. The [W3C HTML spec](http://www.w3.org/TR/html4/appendix/notes.html#h-B.2.2) speaks of escaping the character **&** inside HTML document, particularly the anchor element (&lt;A&gt;) with **href** attribute.
 
@@ -142,7 +147,7 @@ http://localhost:8080/namespace/feed/?marker=urn:uuid:676f3860-447c-40a3-8f61-97
 
 This should not be a concern though when using an XML parser. The XML parser will un-escape all XML special characters.
 
-<a name="#self-referencing-links"/>
+<a name="self-referencing-links"/>
 ####Self Referencing Links with HTTP/HTTPS####
 You will notice when the Atom XML document is returned each Atom entry will have a self-referencing link. The appearance of your self-referencing Atom entry links will depend upon whether you use HTTP or HTTPS.
 
@@ -174,7 +179,7 @@ With HTTP POST:
 </feed>
 ```
 
-<a name="#get-archived"/>
+<a name="get-archived"/>
 #### Getting an Archived Feed
 
 An archived feed is accessed with the same URL format as a regular feed, but the feed XML is constructed slightly differently.
@@ -200,7 +205,7 @@ The semantics of the links are described below:
 
 The feed will also contain an ``<fh:archive>`` XML element, denoting it as an archive feed.
 
-<a name="#query-params"/>
+<a name="query-params"/>
 ####Atom Hopper Query Parameters####
 The following are the query parameters that Atom Hopper understands:
 
@@ -212,7 +217,7 @@ The following are the query parameters that Atom Hopper understands:
 | format         | Returns the feed in specified format (Experimental) | json | none |
 | search         | Allows filtering of feed for only events of specified category | String | none |
 
-<a name="#paging-forward-backward"/>
+<a name="paging-forward-backward"/>
 ####Paging Forward and Backward####
 The **direction** parameter is what you use to control whether you want to page through the feed forward (going from older to newer entries) or backward (going from newer to older entries). The possible values of **direction** parameter are obviously either _forward_ or _backward_.  If the **marker** parameter is used, then the direction should be specified or it will default to forward.
 
@@ -238,7 +243,7 @@ This example shows a marker set and the limit set to 50, paging backward
 http://localhost:8080/namespace/feed/?marker=urn:uuid:8439541b-b40e-4c23-b290-2820bd64257d&direction=backward&limit=50
 ```
 
-<a name="#get-an-entry"/>
+<a name="get-an-entry"/>
 ####Getting a Single Entry####
 As described in the [Self Referencing Links](#self-referencing-links) section, an Atom entry contains a link to itself:
 
@@ -257,7 +262,7 @@ If you send Atom Hopper an HTTP GET request with the link URL of an entry, such 
 
 **Note:** The urn:uuid keyword is the unique ID of the Atom entry and will be entered by Atom Hopper.
 
-<a name="#filter-by-category"/>
+<a name="filter-by-category"/>
 ####Filtering Entries by Category####
 
 The JDBC Data Adapter supports advanced filtering by category, including OR, NOT, and AND criteria. See details and examples at the "Advanced Filtering by Category with the JDBC Adapter" section of [Using-the-JDBC-Data-Adapter](https://github.com/rackerlabs/atom-hopper/wiki/Using-the-JDBC-Data-Adapter).
@@ -274,7 +279,7 @@ The following is an example of searching on a category entered as **CAT1**:
 http://localhost:8080/namespace/feed/?search=%2BCAT1 
 ```
 
-**Note:** The %2B is the urlencoded value of the **+** operator.
+**Note:** The %2B is the url encoded value of the **+** operator.
 
 **Multiple categories:**
 
@@ -284,10 +289,10 @@ To perform a search on multiple categories simply append additional categories. 
 http://localhost:8080/namespace/feed/?search=%2BCAT1%2BCAT5 
 ```
 
-**Note:** Current searching with multiple categories is an "OR" search.  Meaning any entry with containing one or more of the categories specified will be returned. This may change in the future.
+**Note:** Current searching with multiple categories is an "OR" search. Any entry with containing one or more of the categories specified will be returned. This style of search is deprecated for the JDBC Adapter. 
 
-<a name="#json-experimental-response"/>
-###JSON Feed Returns (Experimental)###
+<a name="json-experimental-response"/>
+####JSON Feed Response (Experimental)####
 
 You can receive a feed in [JSON](http://json.org/) format by doing the following:
 
@@ -295,14 +300,20 @@ You can receive a feed in [JSON](http://json.org/) format by doing the following
 http://localhost:8080/namespace/feed/?format=json
 ```
 
+You can also send your HTTP GET request with an **Accept** header like this:
+```
+Accept: application/json
+```
+
 We use the [Abdera JSON Writer](https://cwiki.apache.org/ABDERA/json-serialization.html) to translate simple Atom entries to JSON. Make sure to fully test this with your Atom entries to ensure the JSON is properly matched.
 
 **Note:** If you want to embed JSON into an Atom XML entry then make sure to wrap the JSON content in an XML CDATA section.
 
-###Weak ETag Support###
+<a name="week-etag"/>
+####Weak ETag Support####
 
-Atom Hopper supports weak entity tags (ETags).  
-An ETag identitifies a specific version of a feed. When the content of the feed changes, a different ETag is assigned. This is an efficient way of checking whether a previously-processed feed has changed.
+Atom Hopper supports weak entity tags (ETags). An ETag identifies a specific version of a feed. When the content of the feed changes, a different ETag is assigned. This is an efficient way of checking whether a previously-processed feed has changed.
+
 Weak ETags are sent back in the HTTP header with a name of ETag.  
 
 A weak ETag for a feed containing more than one Atom entry looks like this:
@@ -316,47 +327,47 @@ A weak ETag for a feed with only one Atom entry looks like this:
 W/"urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76:urn:uuid:21d39ce9-940b-4277-baa3-7daa3f209e76"
 ```
 
-There are a couple scenarios where an eTag will not be returned:
+There are a couple scenarios where an ETag will not be returned:
 
 1. If the feed is empty
 2. If you use a marker and set the direction as forward and no entries exists after that marker
 
-###Getting the Atom Hopper Version Information###
+<a name="admin-atomhopper"/>
+###Administering Atom Hopper###
+Atom Hopper supports several administration URLs:
 
-When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to find out what version of Atom Hopper you are running by using the following URL (modify the URL to suit your environment):
+<a name="get-atomhopper-version">
+####Getting the Atom Hopper Version Information####
 
-```
-http://localhost:8080/however-you-have-atomhopper-mapped/buildinfo
-```
-
-The important thing to note from above is:
-
-```
-/buildinfo
-```
-
-You will get a response similar to the following:
+When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well), you can perform an HTTP GET to find out what version of Atom Hopper you are running by using the following URL (modify the URL to suit your environment):
 
 ```
-{"version":"0.10.2-SNAPSHOT","groupId":"org.atomhopper","artifactId":"ah-war"}
+http://localhost:8080/context/buildinfo
 ```
+Where **context/buildinfo** is whatever context you configure the `AtomHopperVersionServlet` to map to. You normally set this up in the `web.xml` of the Atom Hopper WAR file. 
 
-###Ensure that Atom Hopper logging is working###
-
-When Atom Hopper has been deployed via a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to verify logging is working (assuming your **Log4J** file is formatted correctly and in the **/etc/atomhopper/** folder) by using the following URL (modify the URL to suit your environment):
-
-```
-http://localhost:8080/however-you-have-atomhopper-mapped/logtest
-```
-
-The important thing to note from above is:
+The `AtomHopperVersionServlet` will return a response similar to the following:
 
 ```
-/logtest
+{"version":"1.2.15-SNAPSHOT","groupId":"org.atomhopper","artifactId":"ah-war"}
 ```
 
-You will get a response similar to the following:
+<a name="check-atomhopper-logging"/>
+####Check Atom Hopper Logging####
+
+When Atom Hopper is deployed as a WAR file (the RPM installs a WAR as well) then you can perform an HTTP GET to verify logging is working (assuming your **Log4J** file is formatted correctly and in the **/etc/atomhopper/** folder) by using the following URL (modify the URL to suit your environment):
+
+```
+http://localhost:8080/context/logtest
+```
+Where **context/logtest** is whatever context you configure the `AtomHopperLogCheckServlet` to map to. You normally set this up in the `web.xml` of the Atom Hopper WAR file.
+
+The `AtomHopperLogCheckServlet` returns a response similar to the following:
 
 ```
 ["The following are messages entered into logging","Test entry for INFO logging","Test entry for WARN logging","Test entry for DEBUG logging","Test entry for ERROR logging"]
 ```
+
+<a name="get-atomhopper-metrics"/>
+####Viewing Atom Hopper Metrics####
+Atom Hopper can be configured to collect metrics. To configure and access Atom Hopper metrics, please consult the [Atom Hopper Metrics](https://github.com/rackerlabs/atom-hopper/wiki/Metrics) page.
