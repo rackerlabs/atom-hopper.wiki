@@ -16,6 +16,7 @@
 **[Administering Atom Hopper](#admin-atomhopper)**<br/>
   == [Getting Atom Hopper Version Information](#get-atomhopper-version)<br/>
   == [Checking Atom Hopper Logging](#check-atomhopper-logging)<br/>
+  == [Viewing Atom Hopper Metrics](#view-atomhopper-metrics)<br/>
 <hr/>
 
 <a name="add-new-entry"/>
@@ -368,6 +369,6 @@ The `AtomHopperLogCheckServlet` returns a response similar to the following:
 ["The following are messages entered into logging","Test entry for INFO logging","Test entry for WARN logging","Test entry for DEBUG logging","Test entry for ERROR logging"]
 ```
 
-<a name="get-atomhopper-metrics"/>
+<a name="view-atomhopper-metrics"/>
 ####Viewing Atom Hopper Metrics####
 Atom Hopper can be configured to collect metrics. To configure and access Atom Hopper metrics, please consult the [Atom Hopper Metrics](https://github.com/rackerlabs/atom-hopper/wiki/Metrics) page.
