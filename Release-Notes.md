@@ -1,21 +1,62 @@
-## Release 1.2.13 (IN PROGRESS)
+### Release 1.2.18
+12/10/2013 - The following new feature has been added:
 
-## Release 1.2.12 (9/3/2013)
+### JDBC Adapters
+* add a new boolean parameter: enableLoggingOnShortPage. If set to true, then the adapter will log a warning statement to the log file when the adapter returns a page whose number of entries is less than the requested limit parameter.
 
-The following performance improvement has been added and tested for the JDBC Adapter in this release:
+### Core
+* add a new class that can report Tomcat connection pool metrics to Graphite. To use this class, you must configure it as a bean in application-context.xml
+
+## Release 1.2.17
+11/18/2013 - The following bug fix has been added:
+
+### All Adapters
+* fix an issue when building pages with incorrect Archived link format
+
+## Release 1.2.16
+10/29/2013 - The following new feature has been added:
+
+### All Adapters
+* implementation of Archived entries, per RFC 5005
+
+## Release 1.2.15
+10/1/2013 - The following performance improvement has been added:
+
+### JDBC Adapter
+* apply feedHeadDelayInSeconds parameter also when building pages with direction=forward
+
+## Release 1.2.14
+9/18/2013 - The following bug fix has been added:
+
+### JDBC Adapter
+* fix an issue when configuring feedHeadDelayInSeconds parameter with values other than default values, the values were not honored.
+
+## Release 1.2.13
+9/13/2013 - The following performance improvement has been added:
+
+### All Adapters
+* when calculating the "last" page, remove the code that counts for all the entries. In some backend storage, doing count for all entries is an expensive operation and we think it's unnecessary. It was previously done due to some interpretation of the spec. But the spec did not explicitly mention to do count when building the "last" page.
+
+## Release 1.2.12
+9/3/2013 - The following performance improvement has been added:
+
+### JDBC Adapter
 * add new optional parameter for JdbcFeedSource: feedHeadDelayInSeconds. This parameter allows Atom Hopper JDBC Adapter to return only entries that are feedHeadDelayInSeconds older than current timestamp. In a busy multi-threaded and multi-process database, timestamp and id are not guaranteed to be in order. I.e: entries with earlier timestamp may get inserted later and the same is with id. This parameter allows Atom Hopper to only return list of entries whose order will not likely to change by late inserts.
 
 ## Release 1.2.11 (7/29/2013)
+7/29/2013 - The following stability improvement has been added:
 
-The following stability improvement has been added and tested for the JDBC Adapter in this release:
+### JDBC Adapter
 * add Around Advice that knows how to retry connection failures from Tomcat connection pools to the database backend.
 
-## Release 1.2.10 (7/18/2013)
+## Release 1.2.10
+7/18/2013 - The following features have been added and tested for this release:
 
-The following features have been added and tested for this release:
+### All Adapters
 * Add Previous and Next links as HTTP "Link" header
 
-## Release 1.2.9 (5/28/2013)
+## Release 1.2.9
+5/28/2013 - The following changes have been made
 
 ### New Features
 
@@ -31,7 +72,6 @@ The following features have been added and tested for this release:
 ### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
-
 * The author value for the feed is not displayed (non-critical)
 * Category searches only work with one category search parameter and return duplicate entries when multiple categories are searched upon (this only affects the Hibernate data adapter; the MongoDB and Postgres and JDBC performance data adapters work as expected).
 * When using the default database schema with Postgresql using a LOB datatype for the entrybody, posting an entry with unicode characters in the content element without explicitly setting the Content-Type header with the UTF-8 charset can cause parsing errors when that entry is requested. (Specifically, content with the right single closed quote character (’) causes the error)
