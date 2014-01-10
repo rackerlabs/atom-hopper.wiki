@@ -1,4 +1,4 @@
-### Release 1.2.18
+## Release 1.2.18
 12/10/2013 - The following new feature has been added:
 
 ### JDBC Adapters
