@@ -1,75 +1,109 @@
 ## Release 1.2.18
-12/10/2013 - The following new feature has been added:
+12/10/2013 - The following changes have been added:
 
-### JDBC Adapters
+#### New Features
+
+##### JDBC Adapters
 * add a new boolean parameter: enableLoggingOnShortPage. If set to true, then the adapter will log a warning statement to the log file when the adapter returns a page whose number of entries is less than the requested limit parameter.
 
-### Core
+##### Core
 * add a new class that can report Tomcat connection pool metrics to Graphite. To use this class, you must configure it as a bean in application-context.xml
 
-## Release 1.2.17
-11/18/2013 - The following bug fix has been added:
+----
 
-### All Adapters
+## Release 1.2.17
+11/18/2013 - The following changes have been added:
+
+#### Bug Fixes
+
+##### All Adapters
 * fix an issue when building pages with incorrect Archived link format
 
-## Release 1.2.16
-10/29/2013 - The following new feature has been added:
+----
 
-### All Adapters
+## Release 1.2.16
+10/29/2013 - The following changes have been added:
+
+#### New Features
+
+##### All Adapters
 * implementation of Archived entries, per RFC 5005
 
-## Release 1.2.15
-10/1/2013 - The following performance improvement has been added:
+----
 
-### JDBC Adapter
+## Release 1.2.15
+10/1/2013 - The following changes have been added:
+
+#### Performance Improvements
+
+##### JDBC Adapter
 * apply feedHeadDelayInSeconds parameter also when building pages with direction=forward
 
-## Release 1.2.14
-9/18/2013 - The following bug fix has been added:
+----
 
-### JDBC Adapter
+## Release 1.2.14
+9/18/2013 - The following changes have added:
+
+#### Bug Fixes
+
+##### JDBC Adapter
 * fix an issue when configuring feedHeadDelayInSeconds parameter with values other than default values, the values were not honored.
 
-## Release 1.2.13
-9/13/2013 - The following performance improvement has been added:
+----
 
-### All Adapters
+## Release 1.2.13
+9/13/2013 - The following changes have been added:
+
+#### Performance Improvements
+
+##### All Adapters
 * when calculating the "last" page, remove the code that counts for all the entries. In some backend storage, doing count for all entries is an expensive operation and we think it's unnecessary. It was previously done due to some interpretation of the spec. But the spec did not explicitly mention to do count when building the "last" page.
 
-## Release 1.2.12
-9/3/2013 - The following performance improvement has been added:
+----
 
-### JDBC Adapter
+## Release 1.2.12
+9/3/2013 - The following changes have been added:
+
+#### Performance Improvements
+
+##### JDBC Adapter
 * add new optional parameter for JdbcFeedSource: feedHeadDelayInSeconds. This parameter allows Atom Hopper JDBC Adapter to return only entries that are feedHeadDelayInSeconds older than current timestamp. In a busy multi-threaded and multi-process database, timestamp and id are not guaranteed to be in order. I.e: entries with earlier timestamp may get inserted later and the same is with id. This parameter allows Atom Hopper to only return list of entries whose order will not likely to change by late inserts.
 
-## Release 1.2.11 (7/29/2013)
-7/29/2013 - The following stability improvement has been added:
+----
 
-### JDBC Adapter
+## Release 1.2.11 (7/29/2013)
+7/29/2013 - The following changes have been added:
+
+#### Stability Improvements
+
+##### JDBC Adapter
 * add Around Advice that knows how to retry connection failures from Tomcat connection pools to the database backend.
 
-## Release 1.2.10
-7/18/2013 - The following features have been added and tested for this release:
+----
 
-### All Adapters
+## Release 1.2.10
+7/18/2013 - The following changes have been added and tested for this release:
+
+#### New Features
+
+##### All Adapters
 * Add Previous and Next links as HTTP "Link" header
 
+----
+
 ## Release 1.2.9
-5/28/2013 - The following changes have been made
+5/28/2013 - The following changes have been made:
 
-### New Features
-
-The following features have been added and tested for this release:
+#### New Features
 * Added Regular Expression Support for Feeds within a namespace.
 * JDBC Adapter: Switch to use Tomcat connection pool
 * JDBC Adapter: Return 409 for duplicate entries
 
-### Bug Fixes
+#### Bug Fixes
 * Fix bug where responses do not have a proper Content-Type
 * RPM package fixes
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 * The author value for the feed is not displayed (non-critical)
@@ -83,14 +117,14 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.2.8 (4/18/2013)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 * Adding complex search ability (LDAP format) to the JDBC Adapter
 
-### Bug Fixes
+#### Bug Fixes
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -105,15 +139,15 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.2.7 (3/8/2013)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 * Adding Yammer Metrics timers to JDBC Adapter
 * JDBC adapter refactored to use a mock last link marker in the head call for improved performance on GET of feed head.
 
-### Bug Fixes
+#### Bug Fixes
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -128,18 +162,18 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.2.6 (1/23/2013)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 * Adding Metrics JMX Counters to track number of entries posted per feed.
 * Changed WAR name from ROOT.war to ATOMHOPPER.war in rpm package.
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed New JDBC Adapter to not miss entries while paging if they have the same datelastupdated timestamp.
 * Fixed 500 error when adding an entry with a duplicate entry id.
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -154,11 +188,11 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.2.5 (12/11/2012)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed New JDBC Adapter to not miss entries while paging if they have the same datelastupdated timestamp.
 
@@ -166,7 +200,7 @@ The following features have been added and tested for this release:
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -177,7 +211,7 @@ The following bugs are known and will be fixed in future releases:
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
-### Notes
+#### Notes
 
 * Build 1.2.4 skipped due to build failure.
 
@@ -185,22 +219,22 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.2.3
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Addition of a new JDBC Adapter that contains a new auto-incrementing ID column.
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed URL encoding, so that only the correct characters are encoded.
 * Fixed missing location header.
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -211,7 +245,7 @@ The following bugs are known and will be fixed in future releases:
 * URLs with invalid characters cause a 500 internal server error, rather than a 4XX response. This only occurs when certain characters are in the URI, such as 'localhost:8080/\}'
 * Multi-node, high volume use can result in duplicate timestamps, which can result in missing entries during paging, except with the JDBC Adapter.
 
-### Notes
+#### Notes
 
 * Build 1.2.2 skipped due to build failure.
 
@@ -219,19 +253,19 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.2.1 (11/20/2012)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 * Added atom:published date for entries read from feed
 * Multi-category search switched from an AND to an OR search.  **This is temporary and will be updated in a future release to support AND and OR searches.**
 
-### Bug Fixes
+#### Bug Fixes
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -247,7 +281,7 @@ The following bugs are known and will be fixed in future releases:
 
 This release provides a Postgres data adapter with JDBC support for improved performance.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 * Postgres data adapter - this adds JDBC support for the Postgresql database as an additional data adapter.  This adapter provides:
@@ -257,16 +291,16 @@ The following features have been added and tested for this release:
 * Added the ability to override the entry id and date values for new Atom entries
 * Log4j has been removed and replaced with logback
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed two issues with the embedded Jetty server and ports (clarifications on ports)
 * Fixed three issues using criteria in Hibernate Adapter that caused multiple queries to run
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -281,15 +315,15 @@ The following bugs are known and will be fixed in future releases:
 
 This release reverts the old Hibernate session manager code as it was causing problems with multiple feeds and multiple databases
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -302,15 +336,15 @@ The following bugs are known and will be fixed in future releases:
 
 This release removes the logback dependencies from the POM.
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -323,18 +357,18 @@ The following bugs are known and will be fixed in future releases:
 
 This release provides a couple performance improvements.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Updated the HibernateSessionManager class to use an updated Hibernate 4.x method rather than the deprecated one it was using.
 * Database reads no longer use transactions.
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
@@ -349,13 +383,13 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.1.5 (7/3/2012 - Bug Fixes)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * C3P0 connection pooling is now enabled by default in application-context.xml
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed issue where an invalid UUID was returning HTTP 500 rather than HTTP 404
 * Fixed issue where no default value is supplied for the scheme (atom-server.cfg.xml). It now defaults to HTTP
@@ -364,7 +398,7 @@ The following features have been added and tested for this release:
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -375,21 +409,21 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.1.4 (6/5/2012)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Updated jar dependencies
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed issue where connections were not being closed properly in the Hibernate data adapter
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -400,7 +434,7 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.1.3 (5/31/2012)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
@@ -409,15 +443,15 @@ The following features have been added and tested for this release:
 * Added connection pooling settings for C3P0
 * Add both the MySQL and Postgresql drivers to be included within the WAR
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -428,24 +462,24 @@ The following bugs are known and will be fixed in future releases:
 
 ## Release 1.1.2 (5/23/2012)
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Ability to force links (feed header links and self references in the Atom entries) to use HTTP or HTTPS, this allows for a configuration where incoming requests are via SSL but get terminated as SSL by a load balancer, etc.
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) Issue where an empty POST (no valid Atom XML) returned an HTTP 500 instead of HTTP 422
 * (FIXED) Issue where an HTTP 500 occurred when following the previous from the feed head
 * (FIXED) Issue with MongoDB last link when using search criteria, the search criteria was not applied so the paging was off
 * (FIXED) Issue with the feed self link (on feed head request it was defaulting to forward)
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -458,21 +492,21 @@ The following bugs are known and will be fixed in future releases:
 
 This release is focused on adding a new servlet to ensure logging is functioning and configured correctly.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * A new servlet has been created and mapped that points to **/logtest** in the **web.xml** file.  This allows a quick test to ensure log files are being updated.
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -485,28 +519,28 @@ The following bugs are known and will be fixed in future releases:
 
 This release is focused on updates to the Next, Previous, and First links in the feed head.  It also includes in-progress support for a non-RDMS data adapter and full category search.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * MongoDB data adapter - this adds support for the MongoDB NoSQL database as an additional data adapter (this is a preview feature, production environments should still be using the Hibernate data adapter)
 * Next, Previous and Last links in the feed header have been updated to work more similar to other Atom feeds - this changes how you move through Atom entries in a feed and is more "page" based now.
 
-### Removals
+#### Removals
 
 The following have been removed in this release:
 
 * C3P0 connection pooling has been removed
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -519,19 +553,19 @@ The following bugs are known and will be fixed in future releases:
 
 This release was focused on a bug fix.
 
-### New Features
+#### New Features
 
 * None
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) Issue where multiple databases with same feed name were causing Atom entries to persist to the same database
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -544,19 +578,19 @@ The following bugs are known and will be fixed in future releases:
 
 This release was focused on a bug fix.
 
-### New Features
+#### New Features
 
 * None
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) Issue where the feed header links are getting &amp; values incrementally added
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -569,7 +603,7 @@ The following bugs are known and will be fixed in future releases:
 
 This release was focused on testing and bug fixes.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
@@ -582,16 +616,16 @@ The following features have been added and tested for this release:
 * The limit on the feed entries returned must be an integer between 1 and 1000, will default to 25
 * Documentation is now provided via a PDF
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) Issue where invalid values could be in limit parameter and cause HTTP 500 errors rather than HTTP 400
 * (FIXED) Issue where you could pass a UUID that is not valid in the current namespace/feed and it would still be returned
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -604,7 +638,7 @@ The following bugs are known and will be fixed in future releases:
 
 This release is mainly focused on adding the read oldest entry ID functionality to the Atom Hopper code, testing and bug fixes.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
@@ -615,16 +649,16 @@ The following features have been added and tested for this release:
 * General RPM clean-up (several scriptlets removed)
 * Update parent POM with latest H2 release
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) Issue with forward paging not ordering the entries correctly
 * (FIXED) Issue with the current marker not being present in backward paging
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -636,21 +670,21 @@ The following bugs are known and will be fixed in future releases:
 
 This release is mainly focused on testing and bug fixes.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Changed the file permissions on the RPM build to 644 from 755
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) Issue when using the same feed name with differing namespaces
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -662,22 +696,22 @@ The following bugs are known and will be fixed in future releases:
 
 This release is mainly focused on packaging updates and bug fixes.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Added a clean up script to remove old entries
 * GitHub ReadMe and Wiki were updated with latest information
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) The self referencing Atom entry link doesn't support HTTPS configurations
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -688,21 +722,21 @@ The following bugs are known and will be fixed in future releases:
 
 This release is mainly focused on packaging updates and bug fixes.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Moved the application.context.xml file to /etc/atom-hopper to keep all config files in a consistent location.
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -727,15 +761,15 @@ The following features have been added and tested for this release:
 * Added documentation back into build
 * Synched POM versions (for Jenkins build machine)
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -747,22 +781,22 @@ The following bugs are known and will be fixed in future releases:
 
 Release 0.9.7 is mainly focused on removing the ascending feed order configuration (not compliant with the Atom spec) and getting the RPM ready for field testing.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * Removed ASC order configuration
 * Modified the RPM to match the custom built Apache Tomcat 7 RPM
 
-### Bug Fixes
+#### Bug Fixes
 
 * None
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -773,23 +807,23 @@ The following bugs are known and will be fixed in future releases:
 
 Release 0.9.6 is mainly focused on bug fixes.
 
-### New Features
+#### New Features
 
 The following features have been added and tested for this release:
 
 * No new features are planned for this release.
 
-### Bug Fixes
+#### Bug Fixes
 
 * (FIXED) Changing the servlet URL Pattern value from the default of /\* causes the Atom entry self links to be incorrect
 * (FIXED) When getting the feed page from the Hibernate data adapter there was no query criteria on the feed name (affects scenarios with multiple feeds)
 * (FIXED) Criteria to query on feed name was not being applied to the getFeedPage method
 
-### In-Flight Features
+#### In-Flight Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
@@ -800,11 +834,11 @@ The following bugs are known and will be fixed in future releases:
 
 Improved database read/write speed of Atom entries.&nbsp; Tested against H2, MySQL and Postgresql databases.&nbsp; Some [preliminary benchmarks](https://github.com/rackspace/atom-hopper/wiki/Testing-and-Performance-Metrics) have been completed.
 
-### New Features
+#### New Features
 
 * None
 
-### Known Bugs
+#### Known Bugs
 
 The following bugs are known and will be fixed in future releases:
 
