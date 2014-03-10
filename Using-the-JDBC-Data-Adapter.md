@@ -1,4 +1,14 @@
-###Configuring Atom Hopper to use the JDBC Data Adapter###
+<hr/>
+##### Table of Contents
+**[Configuring Atom Hopper to use JDBC Data Adapter](#configure-ah-jdbc-adapter)**<br/>
+**[Searching Entries By Timestamp](#search-by-timestamp)**<br/>
+**[Advanced Filtering by Category with the JDBC Adapter](#advance-filtering)**<br/>
+**[Building Search Strings Using an LDAP Library](#build-ldap-search)**<br/>
+
+<hr/>
+
+<a name="configure-ah-jdbc-adapter"/>
+###Configuring Atom Hopper to use JDBC Data Adapter###
 
 **Note:** The JDBC Data Adapter is currently untested and is not production ready at this time.  For production needs please use the Hibernate data adapter.
 
@@ -93,6 +103,28 @@ Matches what is specified in the **application-context.xml** file.
 
 If Atom Hopper is currently running you will need to restart it for the changes to take effect.
 
+<a name="search-by-timestamp"/>
+###Searching Entries By Timestamp###
+If you would like to get entries starting at a certain timestamp, you can use the **startingAt** query parameter. The parameter takes an ISO 8601 Date and Time format (see http://en.wikipedia.org/wiki/ISO_8601). The parameter value **must** contain a timezone. For example: ```2014-03-10T06:00:00Z``` is a valid value for **startingAt** parameter, but ```2014-03-10T10:00:00``` is not a valid one.
+
+The **startingAt** parameter can not be used together with the **marker** parameter.
+
+If the **startingAt** parameter is used without a **direction** parameter, then direction FORWARD is assumed. 
+
+Examples:
+* To fetch entries whose timestamp is newer than 2014-03-10 00:00:00 UTC, you can use the following URL:
+
+```
+http://localhost:8080/namespace/feed/?startingAt=2014-03-10T00:00:00Z
+```
+
+* To fetch entries whose timestamp is older than 2014-03-10 00:00:00 UTC, you can use this:
+
+```
+http://localhost:8080/namespace/feed/?startingAt=2014-03-10T00:00:00Z&direction=backward
+```
+
+<a name="advance-filtering"/>
 ###Advanced Filtering by Category with the JDBC Adapter###
 
 **Note:** The advanced search capability in JDBC data adapter ships with Atom hopper version 1.2.8 and above.
@@ -167,6 +199,7 @@ Additionally you can use the word "AND" in place of the **&** operator and the w
 http://localhost:8080/namespace/feed/?search=(AND(cat=CAT1)(OR(cat=CAT2)(cat=CAT3))(NOT(cat=CAT4)))
 ```
 
+<a name="build-ldap-search"/>
 ###Building Search Strings Using an LDAP Library###
 Here's an example of using an [LDAP library](https://www.unboundid.com/products/ldap-sdk/) to create the search strings. **Note:** The string will still need to be url encoded because of the '&' and '|' characters.
 ```
