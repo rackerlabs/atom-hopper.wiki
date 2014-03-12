@@ -105,23 +105,23 @@ If Atom Hopper is currently running you will need to restart it for the changes 
 
 <a name="search-by-timestamp"/>
 ###Searching Entries By Timestamp###
-If you would like to get entries starting at a certain timestamp, you can use the **startingAt** query parameter. The parameter takes an ISO 8601 Date and Time format (see http://en.wikipedia.org/wiki/ISO_8601). The parameter value **must** contain a timezone. For example: ```2014-03-10T06:00:00Z``` is a valid value for **startingAt** parameter, but ```2014-03-10T10:00:00``` is not a valid one.
+As of version 1.2.19, if you would like to get entries starting at a certain timestamp, you can use the **startingAt** query parameter. The parameter takes an ISO 8601 Date and Time format (see http://en.wikipedia.org/wiki/ISO_8601). The parameter value **must** contain a timezone. For example: ```2014-03-10T06:00:00.000Z``` is a valid value for **startingAt** parameter, but ```2014-03-10T10:00:00.000``` is not a valid one.
 
 The **startingAt** parameter can not be used together with the **marker** parameter.
 
 If the **startingAt** parameter is used without a **direction** parameter, then direction FORWARD is assumed. 
 
 Examples:
-* To fetch entries whose timestamp is newer than 2014-03-10 00:00:00 UTC, you can use the following URL:
+* To fetch entries whose timestamp is newer than 2014-03-10 00:00:00.000 UTC, you can use the following URL:
 
 ```
-http://localhost:8080/namespace/feed/?startingAt=2014-03-10T00:00:00Z
+http://localhost:8080/namespace/feed/?startingAt=2014-03-10T00:00:00.000Z
 ```
 
-* To fetch entries whose timestamp is older than 2014-03-10 00:00:00 UTC, you can use this:
+* To fetch entries whose timestamp is older than 2014-03-10 00:00:00.000 UTC, you can use this:
 
 ```
-http://localhost:8080/namespace/feed/?startingAt=2014-03-10T00:00:00Z&direction=backward
+http://localhost:8080/namespace/feed/?startingAt=2014-03-10T00:00:00.000Z&direction=backward
 ```
 
 <a name="advance-filtering"/>
