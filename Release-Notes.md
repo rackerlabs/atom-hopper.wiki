@@ -8,6 +8,8 @@
 ##### Core
 * Update logback to version 1.1.1
 
+----
+
 ## Release 1.2.18
 12/10/2013 - The following changes have been added:
 
