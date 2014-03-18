@@ -1,3 +1,13 @@
+## Release 1.2.19 (In Progress)
+
+#### New Features
+
+##### JDBC Adapters
+* add a new query parameter: **startingAt** to enable searching entries starting at a certain timestamp. For details on the semantic and format of this parameter, please consult the wiki page: https://github.com/rackerlabs/atom-hopper/wiki/Using-the-JDBC-Data-Adapter#search-by-timestamp
+
+##### Core
+* Update logback to version 1.1.1
+
 ## Release 1.2.18
 12/10/2013 - The following changes have been added:
 
