@@ -57,9 +57,9 @@ The JDBC data adapter ships with Atom hopper version 1.2.3 and above.  You can t
 </beans>
 ```
 NOTE: 
-If you are deploying Atom Hopper in Tomcat, you can use Tomcat's JDBC pool by replacing all occurrences of "org.apache.commons.dbcp.BasicDataSource" to "org.apache.tomcat.jdbc.pool.DataSource". 
+If you are deploying Atom Hopper in Tomcat, you can use Tomcat's JDBC pool by replacing all occurrences of **org.apache.commons.dbcp.BasicDataSource** to **org.apache.tomcat.jdbc.pool.DataSource**. 
 
-If you are deploying Atom Hopper in a container other than Tomcat, you may want to use the JDBC pool provided by the container by replacing all occurrences of "org.apache.commons.dbcp.BasicDataSource" to the appropriate class. 
+If you are deploying Atom Hopper in a container other than Tomcat, you may want to use the JDBC pool provided by the container by replacing all occurrences of **org.apache.commons.dbcp.BasicDataSource** to the appropriate class. 
 
 Alternatively, you can keep the above configuration as it, using Apache's commons-dbcp pool. You will have to copy the appropriate commons-dbcp-_version_.jar into the Atom Hopper's ```WEB-INF/lib``` directory.
 
