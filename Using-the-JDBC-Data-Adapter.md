@@ -10,8 +10,6 @@
 <a name="configure-ah-jdbc-adapter"/>
 ###Configuring Atom Hopper to use JDBC Data Adapter###
 
-**Note:** The JDBC Data Adapter is currently untested and is not production ready at this time.  For production needs please use the Hibernate data adapter.
-
 For better HTTP GET performance make sure to use the [JDBC ddl](https://github.com/rackerlabs/atom-hopper/blob/master/adapters/jdbc/src/main/resources/ddl/jdbc/atomhopper-fresh-schema-ddl-postgres.sql)
 
 The JDBC data adapter ships with Atom hopper version 1.2.3 and above.  You can turn on the JDBC data adapter easily following these steps:
@@ -57,8 +55,13 @@ The JDBC data adapter ships with Atom hopper version 1.2.3 and above.  You can t
         <property name="jdbcTemplate" ref="atomHopperJdbcTemplate" />
     </bean>
 </beans>
-
 ```
+NOTE: 
+If you are deploying Atom Hopper in Tomcat, you can use Tomcat's JDBC pool by replacing all occurrences of "org.apache.commons.dbcp.BasicDataSource" to "org.apache.tomcat.jdbc.pool.DataSource". 
+
+If you are deploying Atom Hopper in a container other than Tomcat, you may want to use the JDBC pool provided by the container by replacing all occurrences of "org.apache.commons.dbcp.BasicDataSource" to the appropriate class. 
+
+Alternatively, you can keep the above configuration as it, using Apache's commons-dbcp pool. You will have to copy the appropriate commons-dbcp-_version_.jar into the Atom Hopper's ```WEB-INF/lib``` directory.
 
 *  Edit the **atom-server.cfg.xml** file (by default the file is located in: **/etc/atomhopper**) so it looks similar to the following (edit as needed to suit your particular needs):
 
