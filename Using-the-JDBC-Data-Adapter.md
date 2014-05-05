@@ -40,7 +40,7 @@ The JDBC data adapter ships with Atom hopper version 1.2.3 and above.  You can t
         <property name="maxActive" value="50" />
         <property name="validationQuery" value="SELECT 1" />
         <property name="testWhileIdle" value="true" />
-        <property name="timeBetweenEvitctionRunsMillis" value="10000" />
+        <property name="timeBetweenEvictionRunsMillis" value="10000" />
     </bean>
 
     <bean name="atomHopperJdbcTemplate" class="org.springframework.jdbc.core.JdbcTemplate">
