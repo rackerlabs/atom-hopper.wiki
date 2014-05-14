@@ -1,4 +1,29 @@
+## Release 1.2.22 (In Progress)
+05/??/2014 - The following changes have been added:
+
+#### New Features
+
+##### JDBC Adapter
+* add a new feature where pre-configured categories can be saved to their designated columns, instead of to the **categories** column of type Postgres array.
+
+## Release 1.2.21
+05/12/2014 - The following changes have been added:
+
+#### Bug Fixes
+
+##### JDBC Adapter
+* fix issues with timezone conversion on Australian CentOS/Linux systems returning EST for timezone short name, causing the **startingAt** query to be incorrectly handled.
+
+## Release 1.2.20
+03/25/2014 - The following changes have been added:
+
+#### Bug Fixes
+
+##### JDBC Adapter
+* fix issues of wrongly calculating the entry found with the specified timestamp, causing the **startingAt** query to return incorrect entries
+
 ## Release 1.2.19 (In Progress)
+03/18/2014 - The following changes have been added:
 
 #### New Features
 
@@ -15,7 +40,7 @@
 
 #### New Features
 
-##### JDBC Adapters
+##### JDBC Adapter
 * add a new boolean parameter: enableLoggingOnShortPage. If set to true, then the adapter will log a warning statement to the log file when the adapter returns a page whose number of entries is less than the requested limit parameter.
 
 ##### Core
