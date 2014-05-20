@@ -6,7 +6,7 @@
 ##### JDBC Adapter
 * add a new feature where pre-configured categories can be saved to their designated database columns, instead of to the **categories** column of type Postgres array. Using designated database columns to save these categories improves search response time.
 
-#### Removed
+#### Other Updates
 * The LogTest servlet has been removed
 
 ## Release 1.2.21
