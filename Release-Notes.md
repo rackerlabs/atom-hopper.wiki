@@ -1,3 +1,6 @@
+## Release 1.2.23 (In Progress)
+TBD
+
 ## Release 1.2.22
 05/16/2014 - The following changes have been added:
 
