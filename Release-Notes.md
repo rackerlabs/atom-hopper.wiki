@@ -1,10 +1,13 @@
-## Release 1.2.22 (In Progress)
-05/??/2014 - The following changes have been added:
+## Release 1.2.22
+05/16/2014 - The following changes have been added:
 
 #### New Features
 
 ##### JDBC Adapter
-* add a new feature where pre-configured categories can be saved to their designated columns, instead of to the **categories** column of type Postgres array.
+* add a new feature where pre-configured categories can be saved to their designated database columns, instead of to the **categories** column of type Postgres array. Using designated database columns to save these categories improves search response time.
+
+#### Removed
+* The LogTest servlet has been removed
 
 ## Release 1.2.21
 05/12/2014 - The following changes have been added:
