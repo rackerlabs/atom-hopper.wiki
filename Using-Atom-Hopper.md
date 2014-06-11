@@ -11,7 +11,7 @@
   == [Paging Forward and Backward](#paging-forward-backward)<br/>
   == [Getting a Single Entry](#get-an-entry)<br/>
   == [Filtering Entry by Category](#filter-by-category)<br/>
-  == [JSON Feed Response (Experimental)](#json-experimental-response)<br/>
+  == [JSON Feed Response (SHOULD NOT BE USED FOR PRODUCTION)](#json-experimental-response)<br/>
   == [Weak ETag Support](#week-etag)<br/>
 **[Administering Atom Hopper](#admin-atomhopper)**<br/>
   == [Getting Atom Hopper Version Information](#get-atomhopper-version)<br/>
