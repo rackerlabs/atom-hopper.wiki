@@ -293,7 +293,9 @@ http://localhost:8080/namespace/feed/?search=%2BCAT1%2BCAT5
 **Note:** Current searching with multiple categories is an "OR" search. Any entry with containing one or more of the categories specified will be returned. This style of search is deprecated for the JDBC Adapter. 
 
 <a name="json-experimental-response"/>
-####JSON Feed Response (Experimental)####
+####JSON Feed Response (SHOULD NOT BE USED FOR PRODUCTION)####
+
+**THE FOLLOWING FEATURE SHOULD NOT BE USED FOR PRODUCTION**
 
 You can receive a feed in [JSON](http://json.org/) format by doing the following:
 
