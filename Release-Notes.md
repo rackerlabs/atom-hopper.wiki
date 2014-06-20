@@ -1,5 +1,13 @@
-## Release 1.2.23 (In Progress)
+## Release 1.2.24 (In Progress)
 TBD
+
+## Release 1.2.23 (In Progress)
+06/20/2014 - The following changes have been added:
+
+#### New Features
+* externalize AdapterResponseInterceptor, so one can now configure a list of response interceptor from the atom-server.cfg.xml file. For examples of this configuration, please take a look at: https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/test/resources/META-INF/atom-server.cfg.xml#L68
+
+* enrich Entity Tag (ETag) processing. You can now configure Atom Hopper with a different ETag processor that appends additional configured tag based on some header values. For examples on how to configure this, take a look at: https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/main/resources/META-INF/application-context.xml#L55
 
 ## Release 1.2.22
 05/16/2014 - The following changes have been added:
