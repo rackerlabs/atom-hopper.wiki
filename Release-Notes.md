@@ -1,13 +1,27 @@
-## Release 1.2.24 (In Progress)
+## Release 1.2.26 (In Progress)
 TBD
 
-## Release 1.2.23 (In Progress)
+## Release 1.2.25
+07/07/2014 - The following changes have been added:
+
+#### New Features
+* provide a feature flag to SelectiveURIJSONFilter class to turn on/off the hashing of HTTP Entity Tag (ETag) header
+
+## Release 1.2.24
+07/07/2014 - The following changes have been added:
+
+#### New Features
+* externalize Provider interceptor, so one can now configure a list of Provider interceptor, so one can one can now configure a list of Provider interceptor, similar to the HTTP Servlet filters. Provider interceptor must implement org.apache.abdera.protocol.server.Filter interface. A Provider interceptor can be used, for example, to provide a feed page in JSON format. 
+
+Note that this is a **breaking change** from previous Atom Hopper release. Previously, returning a feed page in JSON format is automatically done when the proper Accept header is sent by client or if format=json query parameter is sent. Now, one **must** configure Atom Hopper installation in order to get this behavior. For examples on how to configure this, take a look at: [application-context.xml](https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/main/resources/META-INF/application-context.xml#L65) and [atom-server.cfg.xml](https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/test/resources/META-INF/atom-server.cfg.xml#L11)
+
+## Release 1.2.23
 06/20/2014 - The following changes have been added:
 
 #### New Features
-* externalize AdapterResponseInterceptor, so one can now configure a list of response interceptor from the atom-server.cfg.xml file. For examples of this configuration, please take a look at: https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/test/resources/META-INF/atom-server.cfg.xml#L68
+* externalize Adapter Response Interceptor configuration, so one can now configure a list of response interceptor from the atom-server.cfg.xml file. Adapter Response Interceptor can be used, for example, to build HTTP Entity Tag (ETag) header. Adapter Response Interceptors must implement org.atomhopper.abdera.filter.AdapterResponseInterceptor interface. For examples of this configuration, please take a look at: [atom-server.cfg.xml](https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/test/resources/META-INF/atom-server.cfg.xml#L74)
 
-* enrich Entity Tag (ETag) processing. You can now configure Atom Hopper with a different ETag processor that appends additional configured tag based on some header values. For examples on how to configure this, take a look at: https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/main/resources/META-INF/application-context.xml#L55
+* enrich Entity Tag (ETag) processing. You can now configure Atom Hopper with a different ETag processor that appends additional configured tag based on some header values. For examples on how to configure this, take a look at: [application-context.xml](https://github.com/rackerlabs/atom-hopper/blob/master/test-suite/src/main/resources/META-INF/application-context.xml#L55)
 
 ## Release 1.2.22
 05/16/2014 - The following changes have been added:
