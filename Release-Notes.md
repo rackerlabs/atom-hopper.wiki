@@ -1,5 +1,29 @@
-## Release 1.2.26 (In Progress)
+## Release 1.2.29 (In Progress)
 TBD
+
+## Release 1.2.28
+09/02/2014 - The following changes have been added:
+
+#### Bug Fixes
+
+##### JDBC Adapter
+* added a check so that if adapters are mis-configured without the "delimiter" property when "prefixColumnMap" property is used, it will throw exception
+
+## Release 1.2.27
+08/18/2014 - The following changes have been added:
+
+#### Bug Fixes
+
+##### JDBC Adapter
+* invalid characters in the category search used to return 500, now will return 400
+
+## Release 1.2.26
+08/13/2014 - The following changes have been added:
+
+#### Bug Fixes
+
+##### JDBC Adapter
+* search '%2B' used to return 500, now will return 400
 
 ## Release 1.2.25
 07/07/2014 - The following changes have been added:
