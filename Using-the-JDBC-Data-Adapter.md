@@ -12,7 +12,7 @@
 
 For better HTTP GET performance make sure to use the [JDBC ddl](https://github.com/rackerlabs/atom-hopper/blob/master/adapters/jdbc/src/main/resources/ddl/jdbc/atomhopper-fresh-schema-ddl-postgres.sql).
 
-**Note**: Please note that the JDBC Data Adapter is currently in the phase of ongoing development.
+**Note**: Please note that the JDBC Data Adapter is currently in the stage of ongoing development.
 
 The JDBC data adapter ships with Atom hopper version 1.2.3 and above.  You can turn on the JDBC data adapter easily following these steps:
 
