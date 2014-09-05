@@ -11,7 +11,9 @@ In the situation above you have three unique feeds, each mapped to a different d
 * **atom-server.cfg.xml** this file allows you to setup a single feed or multiple feed configurations
 * **application-context.xml** this file is where you setup the configuration to connect to a single or multiple database backends
 
-If I wanted to setup the above scenario my two configuration files would look like the following:
+**Note**: Please be aware that currently existing defects are being fixed with the hibernate Data Adapter and no new features are being added.
+
+If I want to set up the above scenario my two configuration files will look like the following:
 
 **atom-server.cfg.xml**
 
