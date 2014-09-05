@@ -1,7 +1,9 @@
 ###Configuring Atom Hopper to use the Migration Data Adapter###
 
 The Migration data adapter ships with Atom hopper version 1.2.0 and above. 
+
 **Note**: Please note that the Migration Data Adapter is currently in the stage of ongoing development.
+
 You can turn on the Migration data adapter easily following these steps:
 
 * Edit the **application-context.xml** file so it looks similar to the following (edit as needed to suit your particular needs). This example shows someone migrating from a database schema used in the original **Hibernate Data Adapter** to a database schema used in the new **Postgres Data Adapter**.
