@@ -1,0 +1,5 @@
+I thought this afternoon that it was too long ago that I've got a day's outfit. So I think just that I wanted to show my new [winter jacket](http://www.supers-saler.com/womensclothingjackets-c-336_1193_1324.html) until I had just been in the car when I went up to my sister and took my two nieces today from kindergarten and school with my mother. Game cozy! Not because the weather in any way invited to the jacket on the more northern edges, but I did get just took a few pictures before it was too hot, and before my niece 5 years crept with the rest;)
+
+The jacket is from Bestsellers newer fire YAS, I bought one of their stock sales from [super saler](http://www.supers-saler.com/) last week, where I was fortunate to be invited by my friend who works with them. It was for 300 kr for the jacket and a super happy Sanne, because it is just such a jacket, I've been missing - a warmer jacket in a neutral color, like the little subtle details and then capped. What more could you ask for? I also think that it fits very well in the fall and winter trends that both offers down and wool.
+
+Can you sleep well?
