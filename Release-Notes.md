@@ -1,5 +1,11 @@
 ## Release 1.2.29 (In Progress)
-TBD
+10/1/2014 - The following changes have been added:
+
+#### Bug Fixes
+
+#### RegexBuilder
+* The RegexBuilder was removing the backslash(eg:'\d{1,2}') from the resource attribute value of workspace configuration element and feed element in the atom-server.cfg.xml. This was avoiding a valid request path to pass the filter chain. Added a fix to solve the issue.
+
 
 ## Release 1.2.28
 09/02/2014 - The following changes have been added:
