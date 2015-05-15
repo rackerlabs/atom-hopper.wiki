@@ -1,5 +1,5 @@
 ## Release 1.2.30 (In Progress)
-10/1/2014 - The following changes have been added:
+05/15/2015 - The following changes have been added:
 
 #### Bug Fixes
 
