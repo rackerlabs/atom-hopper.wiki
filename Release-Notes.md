@@ -6,7 +6,7 @@
 #### RegexBuilder
 * When retrieving feed entrires from a datastore the id element of the feed is missing a colon. Made changes so that the id of the feed will be of the form urn:uuid:&lt;uuid&gt;.
 
-## Release 1.2.29 (In Progress)
+## Release 1.2.29
 10/1/2014 - The following changes have been added:
 
 #### Bug Fixes
