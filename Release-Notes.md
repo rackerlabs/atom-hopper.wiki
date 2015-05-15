@@ -1,3 +1,11 @@
+## Release 1.2.30 (In Progress)
+10/1/2014 - The following changes have been added:
+
+#### Bug Fixes
+
+#### RegexBuilder
+* When retrieving feed entrires from a datastore the id element of the feed is missing a colon. Made changes so that the id of the feed will be of the form urn:uuid:<uuid>.
+
 ## Release 1.2.29 (In Progress)
 10/1/2014 - The following changes have been added:
 
