@@ -1,10 +1,18 @@
-## Release 1.2.30 (In Progress)
+## Release 1.2.31
+07/21/2015 - The following changes have been added:
+
+#### Bug Fixes
+
+#### JDBC Adapter
+* When processing categories, the category terms get incorrectly converted to all lower case, causing issues with some category terms that contain alpha numeric ID, whose values are mapped to first class columns in the Database and used for searches/queries. To preserve backwards compatibility, this issue is fixed only for categories whose terms are mapped to first class columns in DB. I.e: those categories are no longer converted to all lower case. The other categories will remain converted to all lower case.
+
+## Release 1.2.30
 05/15/2015 - The following changes have been added:
 
 #### Bug Fixes
 
-#### RegexBuilder
-* When retrieving feed entrires from a datastore the id element of the feed is missing a colon. Made changes so that the id of the feed will be of the form urn:uuid:&lt;uuid&gt;.
+#### Regex Builder
+* When retrieving feed entries from a datastore the id element of the feed is missing a colon. Made changes so that the id of the feed will be of the form urn:uuid:&lt;uuid&gt;.
 
 ## Release 1.2.29
 10/1/2014 - The following changes have been added:
