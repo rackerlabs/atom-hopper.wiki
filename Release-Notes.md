@@ -1,5 +1,11 @@
-## Release 1.2.32 (In Progress)
+## Release 1.2.33 (IN PROGRESS)
 TBD
+
+## Release 1.2.32 
+09/17/2015 - The following changes have been added:
+
+#### General
+* Upgrade to JDK 1.8
 
 ## Release 1.2.31
 07/21/2015 - The following changes have been added:
