@@ -1,11 +1,17 @@
-## Release 1.2.33 (IN PROGRESS)
+## Release 1.2.34 (IN PROGRESS)
 TBD
 
-## Release 1.2.32 
+## Release 1.2.33 
 09/17/2015 - The following changes have been added:
 
 #### General
 * Upgrade to JDK 1.8
+
+## Release 1.2.32 
+08/10/2015 - The following changes have been added:
+
+#### Bug Fixes
+* Modify HeaderValueFeedEntityTagProcessor to handle multiple header values that are comma separated
 
 ## Release 1.2.31
 07/21/2015 - The following changes have been added:
